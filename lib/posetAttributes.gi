@@ -382,7 +382,7 @@ InstallMethod(IsP2,
 InstallMethod(IsP3,
 	[IsPoset],
 	function(poset)
-	local maxChains, r, ranks, i , j, truthList,cGens, overlap, overlapcomplement, nMC, orbit, repsList, compList;
+	local maxChains, r, ranks, i , j, truthList,cG, cGens, overlap, overlapcomplement, nMC, orbit, repsList, compList;
 	if Rank(poset)=false then return false; fi;
 	if IsP1(poset)=false or IsP2(poset)=false then return false;fi;
  	if IsP4(poset)=false then return IsP3(poset,true);fi;
@@ -391,7 +391,9 @@ InstallMethod(IsP3,
 	nMC:=Length(maxChains);
 	r:=Rank(poset);
 	truthList:=[];
-	cGens:=GeneratorsOfGroup(ConnectionGroup(poset));
+	cG:=ConnectionGroup(poset);
+	if Size(cG)=1 then return true; fi;
+	cGens:=GeneratorsOfGroup(cG);
 	repsList:=List(Orbits(AutomorphismGroup(poset)),First);
 	if Length(Orbits(ConnectionGroup(poset)))<>1 then return false;fi;
 	for i in repsList do

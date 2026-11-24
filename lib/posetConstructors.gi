@@ -37,7 +37,6 @@ InstallMethod(PosetFromPartialOrder,
 	function(reln)
 	local fam, poset, myreln, n;
 	if IsPartialOrderBinaryRelation(reln)=false then Error("Sorry, that's not a partial order.\n");
-# 	return; 
 		fi;
 	myreln:=POConvertToBROnPoints(reln);
 	n:=Length(Successors(myreln));

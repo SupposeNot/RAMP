@@ -69,7 +69,9 @@ DeclareProperty("IsFlaggable",IsPoset);
 #! @Arguments poset
 #! @Description This checks whether or not the faces of an IsP1 poset may be described uniquely in terms of the poset's atoms.
 #!
-#! The terminology as used here is approximately that of Ziegler's __Lectures on Polytopes__ where a lattice is atomic if every element is the join of atoms, however we drop the requirement that the poset be a lattice.
+#! The terminology as used here is approximately that of Ziegler's __Lectures on Polytopes__ or Stanley's __Enumerative Combinatorics Volume 1__ where a lattice is atomic if every element is the join of atoms, however we drop the requirement that the poset be a lattice.
+#!
+#! The current implementation in RAMP only supports finite posets.
 DeclareProperty("IsAtomic", IsPoset);
 #! @BeginExampleSession
 #! gap> po:=BinaryRelationOnPoints([[2,3],[4,5],[4,5],[6],[6],[]]);;

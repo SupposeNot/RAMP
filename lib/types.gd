@@ -21,7 +21,7 @@ DeclareProperty("IsRotaryManiplex", IsManiplex);
 
 
 #Poset stuff
-DeclareCategory("IsPoset", IsObject);
+DeclareCategory("IsPoset", IsObject and IsAttributeStoringRep);
 DeclareRepresentation("IsPosetOfFlags", IsComponentObjectRep and IsAttributeStoringRep,["faces_list_by_rank"]);
 DeclareRepresentation("IsPosetOfAtoms", IsComponentObjectRep and IsAttributeStoringRep,["faces_list_of_atoms"]);
 DeclareRepresentation("IsPosetOfIndices", IsComponentObjectRep and IsAttributeStoringRep, ["domain"]); 
