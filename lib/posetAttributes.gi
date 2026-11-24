@@ -422,7 +422,6 @@ InstallOtherMethod(IsP3,
 	function(poset,string)
 	local repsList, chainsLists, flag, chain, flagChain, flags, faces, face, gRanks, cGens, component, chainIntersection, ranks;
 	if string<>"Flaggable" then Error("If you have a string as an alternative second input, it must be the word Flaggable."); 
-# 		return; 
 		fi;
 	repsList:=List(Orbits(AutomorphismGroup(poset)),First);
 	ranks:=[2..Rank(poset)+2];
@@ -517,7 +516,7 @@ InstallMethod(IsP4,
 		return false;
 	fi;
 	ranks:=[0..r-1];
-	for i in [2..r] do
+	for i in [1..r] do
 		faceslow:=DuplicateFreeList(List(flags,x->x[i]));
 		faceshigh:=DuplicateFreeList(List(flags,x->x[i+2]));
 		facesmid:=DuplicateFreeList(List(flags,x->x[i+1]));

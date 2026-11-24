@@ -93,26 +93,37 @@ InstallMethod(DisplayString,
 # 	Display(face);
 # 	end);
 
+# InstallMethod(ViewString,
+# 	[IsFace],
+# 	function(face)
+# 	local string, elobj;
+# 	string:="An element of a poset";
+# 	if HasElementObject(face) then
+# 		elobj:=ElementObject(face);
+# 		if HasFlagList(elobj) then Append(string, " made up of flags");fi;
+# 		if HasAtomList(elobj) then Append(string, " made up of atoms");fi;
+# 		if HasIndex(elobj) then Append(string," with index"); fi;
+# 	else
+# 		if HasFlagList(face) then Append(string, " made of flags");fi;
+# 		if HasAtomList(face) then Append(string, " made up of atoms");fi;
+# 		if HasIndex(face) then Append(string," with index"); fi;
+# 	fi;
+# 	return string;
+# 	end);
+
 InstallMethod(ViewString,
 	[IsFace],
 	function(face)
-	local string, elobj;
-	string:="An element of a poset";
-	if HasElementObject(face) then
-		elobj:=ElementObject(face);
-		if HasFlagList(elobj) then Append(string, " made up of flags");fi;
-		if HasAtomList(elobj) then Append(string, " made up of atoms");fi;
-		if HasIndex(elobj) then Append(string," with index"); fi;
-	else
-		if HasFlagList(face) then Append(string, " made of flags");fi;
-		if HasAtomList(face) then Append(string, " made up of atoms");fi;
-		if HasIndex(face) then Append(string," with index"); fi;
-	fi;
-# 	Append(string,".");
-	return string;
+	local obj, parts;
+	if HasElementObject(face) then obj:=ElementObject(face); else obj:=face; fi;
+	parts:=[];
+	if HasIndex(obj) then Add(parts, Concatenation("index ", String(Index(obj)))); fi;
+	if HasAtomList(obj) then Add(parts, Concatenation("atoms ", String(AtomList(obj)))); fi;
+	if HasFlagList(obj) then Add(parts, Concatenation(String(FlagList(obj)), " flags")); fi;
+	if parts=[] and HasElementObject(face) then Add(parts, ViewString(obj)); fi;
+	if parts=[] then return "<poset element>"; fi;
+	return Concatenation("<poset element: ", JoinStringsWithSeparator(parts, ", "), ">");
 	end);
-
-
 
 
 # Some test objects:
