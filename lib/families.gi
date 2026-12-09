@@ -247,6 +247,22 @@ InstallMethod(120Cell,
 	SetExtraRelators(p, []);
 	return p;
 	end);
+InstallMethod(GreatStellated120Cell,
+	[],
+	function()
+	local gens, z, p;
+	gens := ShallowCopy(GeneratorsOfGroup(AutomorphismGroupPermGroup(120Cell())));
+	# z is the central inversion of a dodecahedral facet. Replacing the
+	# last reflection by its conjugate below changes type [5,3,3] to [5,3,5]
+	# while retaining the full group. 
+	z := (gens[1]*gens[2]*gens[3])^5;
+	gens[4] := gens[4]^(z*gens[4]);
+	p := AbstractRegularPolytopeNC(Group(gens));
+	SetString(p, "GreatStellated120Cell()");
+	SetSchlafliSymbol(p, [5,3,5]);
+	return p;
+	end);
+
 InstallMethod(Hemi120Cell,
 	[],
 	function()

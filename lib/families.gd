@@ -178,6 +178,27 @@ DeclareOperation("120Cell", []);
 #! @EndExampleSession
 
 #! @Returns IsPolytope
+#! @Description Returns the abstract great stellated 120-cell, of type `{5, 3, 5}` with 14400 flags. Geometrically its Schlaefli symbol is `{5/2, 3, 5}`. Its geometric dual, the grand 120-cell `{5, 3, 5/2}`, is combinatorially isomorphic to it, so `Grand120Cell()` is a synonym. The abstract polytope is self-dual, with dodecahedral facets and icosahedral vertex figures.
+DeclareOperation("GreatStellated120Cell", []);
+#! @BeginExampleSession
+#! gap> P := GreatStellated120Cell();;
+#! gap> Size(P);
+#! 14400
+#! gap> Fvector(P);
+#! [ 120, 720, 720, 120 ]
+#! gap> SchlafliSymbol(P);
+#! [ 5, 3, 5 ]
+#! gap> IsSelfDual(P);
+#! true
+#! gap> P = Grand120Cell();
+#! true
+#! @EndExampleSession
+
+#! @Returns IsPolytope
+#! @Description Synonym for `GreatStellated120Cell()`. The two geometric duals define the same abstract polytope.
+DeclareSynonym("Grand120Cell", GreatStellated120Cell);
+
+#! @Returns IsPolytope
 #! @Description Returns the hemi-120-cell, `{5, 3, 3}_15`.
 DeclareOperation("Hemi120Cell", []);
 #! @BeginExampleSession
