@@ -35,6 +35,16 @@ Writes the data in <A>maniplexes</A> to the designated file,
  </Description>
 </ManSection>
 
+<ManSection>
+  <Func Arg="maniplexes, filename, attributeNames" Name="AppendManiplexesToFile" />
+ <Description>
+Appends the data in <A>maniplexes</A> to the designated file,
+ including the defining information and the values of the attributes in
+ <A>attributeNames</A>. Does not check for duplicate entries, nor that you have entered the attribute names in a manner consistent with the existing data in the file.
+ This calls <Code>DatabaseString</Code> on each maniplex in <A>maniplexes</A> to get
+ the file representation.
+ </Description>
+</ManSection>
 
 <ManSection>
   <Func Arg="filename" Name="ManiplexesFromFile" />
@@ -51,7 +61,6 @@ Reads the maniplexes from <A>filename</A> in the data directory
  </Description>
 </ManSection>
 
-
 <ManSection>
   <Func Arg="sizerange" Name="DegeneratePolyhedra" />
  <Returns>IsList
@@ -63,7 +72,7 @@ Gives all degenerate polyhedra (of type <Math>\{2, q\}</Math> and <Math>\{p, 2\}
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:56-63-->
 <Example><![CDATA[
 gap> DegeneratePolyhedra(24);
 [ AbstractRegularPolytope([ 2, 2 ]), AbstractRegularPolytope([ 2, 3 ]), 
@@ -72,7 +81,6 @@ gap> DegeneratePolyhedra(24);
   AbstractRegularPolytope([ 5, 2 ]), AbstractRegularPolytope([ 2, 6 ]), 
   AbstractRegularPolytope([ 6, 2 ]) ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="sizerange" Name="FlatRegularPolyhedra" />
@@ -86,7 +94,7 @@ Gives all nondegenerate flat regular polyhedra with
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:72-81-->
 <Example><![CDATA[
 gap> FlatRegularPolyhedra([10..24]);
 [ AbstractRegularPolytope([ 2, 3 ]), AbstractRegularPolytope([ 3, 2 ]), 
@@ -97,7 +105,6 @@ gap> FlatRegularPolyhedra([10..24]);
   ReflexibleManiplex([ 3, 4 ], "(r2*r1)^2*r1^2*r0*r1*r2*r1*r0,(r2*r1)^3*(r1*r0)^2*r1*r2*(r1*r0)^2"\
 ), AbstractRegularPolytope([ 2, 6 ]), AbstractRegularPolytope([ 6, 2 ]) ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="sizerange" Name="RegularToroidalPolyhedra44" />
@@ -110,13 +117,12 @@ Gives all regular toroidal polyhedra of type <Math>\{4,4\}</Math>
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:89-93-->
 <Example><![CDATA[
 gap> RegularToroidalPolyhedra44([60..100]);
 [ AbstractRegularPolytope([ 4, 4 ], "(r0 r1 r2)^4"), 
   AbstractRegularPolytope([ 4, 4 ], "(r0 r1 r2 r1)^3") ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="sizerange" Name="RegularToroidalPolyhedra36" />
@@ -129,13 +135,12 @@ Gives all regular toroidal polyhedra of type <Math>\{3,6\}</Math>
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:101-105-->
 <Example><![CDATA[
 gap> RegularToroidalPolyhedra36([100..150]);
 [ AbstractRegularPolytope([ 3, 6 ], "(r0 r1 r2)^6"), 
   AbstractRegularPolytope([ 3, 6 ], "(r0 r1 r2 r1 r2)^4") ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="sizerange" Name="SmallRegularPolyhedraFromFile" />
@@ -151,7 +156,7 @@ Gives all regular polyhedra with sizes in <A>sizerange</A> flags
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:116-123-->
 <Example><![CDATA[
 gap> SmallRegularPolyhedraFromFile(64);
 [ Simplex(3), AbstractRegularPolytope([ 3, 6 ], "(r2*r0*r1)^2*(r0*r2*r1)^2 "), CrossPolytope(3), 
@@ -160,7 +165,6 @@ gap> SmallRegularPolyhedraFromFile(64);
   AbstractRegularPolytope([ 3, 5 ], "(r2*r0*r1)^3*(r0*r2*r1)^2 "), 
   AbstractRegularPolytope([ 5, 3 ], "(r0*r2*r1)^3*(r2*r0*r1)^2 ") ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="sizerange" Name="SmallRegularPolyhedra" />
@@ -173,7 +177,7 @@ Gives all regular polyhedra with sizes in <A>sizerange</A> flags.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:131-137-->
 <Example><![CDATA[
 gap> L1 := SmallRegularPolyhedra(500);;
 gap> L2 := SmallRegularPolyhedra(1000 : nondegenerate);;
@@ -181,7 +185,6 @@ gap> L3 := SmallRegularPolyhedra(2000 : nondegenerate, nonflat);;
 gap> Length(SmallRegularPolyhedra(64));
 53
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="sizerange" Name="SmallDegenerateRegular4Polytopes" />
@@ -193,14 +196,13 @@ Gives all degenerate regular 4-polytopes with sizes in <A>sizerange</A> flags.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:144-149-->
 <Example><![CDATA[
 gap>  SmallDegenerateRegular4Polytopes([64]);
 [ AbstractRegularPolytope([ 4, 2, 4 ]), AbstractRegularPolytope([ 2, 8, 2 ]), 
   regular 4-polytope of type [ 4, 4, 2 ] with 64 flags, 
   ReflexibleManiplex([ 2, 4, 4 ], "(r2*r1*r2*r3)^2,(r1*r2*r3*r2)^2") ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="sizerange" Name="SmallRegular4Polytopes" />
@@ -212,12 +214,11 @@ Gives all regular 4-polytopes with sizes in <A>sizerange</A> flags.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:156-159-->
 <Example><![CDATA[
 gap> SmallRegular4Polytopes([100]);
 [ AbstractRegularPolytope([ 5, 2, 5 ]) ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="sizerange" Name="SmallChiralPolyhedra" />
@@ -229,7 +230,7 @@ Gives all chiral polyhedra with sizes in <A>sizerange</A> flags.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:170-176-->
 <Example><![CDATA[
 gap> SmallChiralPolyhedra(100);
 [ AbstractRotaryPolytope([ 4, 4 ], "s1*s2^-2*s1^2*s2^-1,(s1^-1*s2^-1)^2"), 
@@ -237,7 +238,6 @@ gap> SmallChiralPolyhedra(100);
   AbstractRotaryPolytope([ 3, 6 ], "s2^-1*s1*s2^-2*s1^-1*s2*s1^-1*s2^-2,(s1^-1*s2^-1)^2"), 
   AbstractRotaryPolytope([ 6, 3 ], "s1*s2^-1*s1^2*s2*s1^-1*s2*s1^2,(s2*s1)^2") ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="sizerange" Name="SmallChiral4Polytopes" />
@@ -249,14 +249,13 @@ Gives all chiral 4-polytopes with sizes in <A>sizerange</A> flags.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:184-189-->
 <Example><![CDATA[
 gap> SmallChiral4Polytopes([200..250]);
 [ AbstractRotaryPolytope([ 3, 4, 4 ], "s3^-1*s2^-2*s1^-1*s3*s1,s2^-1*s3^-2*s2^2*s3,(s2^-1*s3^-1)^2,(s1^-1*s2^-1)^2"), 
   AbstractRotaryPolytope([ 4, 4, 3 ], "s1*s2^2*s3*s1^-1*s3^-1,s2*s1^2*s2^-2*s1^-1,(s2*s1)^2,(s3*s2)^2"), 
   AbstractRotaryPolytope([ 4, 4, 4 ], "s2*s3^-2*s2^2*s3^-1,s3*s2*s1^-1*s3^2*s1,s3^-1*s2^-2*s1^-1*s3*s1,(s2^-1*s3^-1)^2,s1^-1*s2^-2*s1^2*s2,(s1^-1*s2^-1)^2") ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="sizerange" Name="SmallReflexible3Maniplexes" />
@@ -270,7 +269,6 @@ Gives all regular 3-maniplexes with sizes in <A>sizerange</A> flags.
  </Description>
 </ManSection>
 
-
 <ManSection>
   <Func Arg="sizerange" Name="SmallChiral3Maniplexes" />
  <Returns>IsList
@@ -280,7 +278,6 @@ Gives all chiral 3-maniplexes with sizes in <A>sizerange</A> flags.
  Currently supports a <Code>maxsize</Code> of 12000 or less.
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Func Arg="n, sizerange[, filt1, filt2, ...]" Name="SmallReflexibleManiplexes" />
@@ -292,11 +289,11 @@ First finds a list of all reflexible maniplexes of rank <A>n</A>
  and returns the result. Each filter is either a function-value pair or a boolean
  function. In the first case, we keep only those maniplexes such that applying the
  given function returns the given value. In the second case, we keep only those
- maniplexes such that the given boolean function returns <Code>true</Code>.
+ maniplexes such that the given boolean function returns <Keyword>true</Keyword>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:219-227-->
 <Example><![CDATA[
 gap> L := SmallReflexibleManiplexes(3, [100..200], IsPolytopal, [NumberOfVertices, 6]);;
 gap> Size(L);
@@ -306,7 +303,6 @@ true
 gap> List(L, NumberOfVertices);
 [ 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6 ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="I, sizerange" Name="SmallTwoOrbitPolyhedra" />
@@ -318,16 +314,14 @@ Gives all two-orbit polyhedra in class <Math>2_I</Math> with sizes in <A>sizeran
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/database.gd:234-238-->
 <Example><![CDATA[
 gap> L := SmallTwoOrbitPolyhedra([0], 100);
 [ TwoOrbit3ManiplexClass2_0([ 10, 4 ], "  r0*a21*a101*a21^-1, r0*a21^-1*a101*r0*a101*a21 "),
  TwoOrbit3ManiplexClass2_0([ 14, 3 ], "  r0*a21*a101*a21^-1, r0*a101*a21*(a101*r0)^2*a21^-1 ") ]
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Databases_Section_System_internal_representations">
 <Heading>System internal representations</Heading>
@@ -344,7 +338,7 @@ Given a maniplex <A>M</A>, returns a string representation of
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/strings.gd:11-17-->
 <Example><![CDATA[
 gap> DatabaseString(Cube(3));
 "Cube(3)#6#48"
@@ -352,7 +346,6 @@ gap> M := ReflexibleManiplex(Group((1,2),(2,3),(3,4)));;
 gap> DatabaseString(M);
 "<object>#4#24"
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="maniplexString" Name="ManiplexFromDatabaseString" Label="for IsString"/>
@@ -366,7 +359,7 @@ Given a string <A>maniplexString</A>, representing a maniplex stored
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/strings.gd:26-33-->
 <Example><![CDATA[
 gap> ManiplexFromDatabaseString("Cube(3)#6#48") = Cube(3);
 true
@@ -375,7 +368,6 @@ gap> ManiplexFromDatabaseString(DatabaseString(M));
 Syntax error: expression expected in stream:1
 _EVALSTRINGTMP:=<object>;
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="str" Name="InterpolatedString" Label="for IsString"/>
@@ -391,7 +383,7 @@ Given a string, replaces each instance of "&#36;variable" with
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/strings.gd:45-54-->
 <Example><![CDATA[
 gap> n := 5;;
 gap> InterpolatedString("2 + 3 = $n");
@@ -403,9 +395,19 @@ gap> InterpolatedString("$n and $nn are different");
 "5 and 17 are different"
 ]]></Example>
 
+<ManSection>
+  <Oper Arg="maniplex, attributeString" Name="PremaniplexAttrStringOrEmpty" Label="for IsPremaniplex,IsString"/>
+ <Returns>IsString
+</Returns>
+ <Description>
+Given a maniplex and a string containing an attribute, will return the
+ value of the attribute as a string, or an empty string if the attribute cannot be
+ computed for the object. A helper function used in the creation of object names for
+ premaniplexes.
+ </Description>
+</ManSection>
 
 </Section>
-
 
 </Chapter>
 

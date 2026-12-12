@@ -33,14 +33,13 @@ Returns whether <A>h</A> is a quotient of <A>g</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:33-38-->
 <Example><![CDATA[
 gap> IsQuotient(Cube(3),HemiCube(3));
 true
 gap> IsQuotient(UniversalSggi([4,3]),AutomorphismGroup(HemiCube(3)));
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2, i, j" Name="IsRootedQuotient" Label="for IsManiplex, IsManiplex, IsInt, IsInt"/>
@@ -52,14 +51,13 @@ Returns whether there is a maniplex homomorphism from <A>M1</A> to <A>M2</A>
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:47-52-->
 <Example><![CDATA[
 gap> IsRootedQuotient(Pyramid(8), Pyramid(4), 1, 1);
 true
 gap> IsRootedQuotient(Pyramid(8), Pyramid(4), 1, 2);
 false
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2" Name="IsRootedQuotient" Label="for IsManiplex, IsManiplex"/>
@@ -71,14 +69,13 @@ Returns whether there is a maniplex homomorphism from <A>M1</A> to <A>M2</A>
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:59-64-->
 <Example><![CDATA[
 gap> IsRootedQuotient(ToroidalMap44([4,4]), ToroidalMap44([4,0]));
 true
 gap> IsRootedQuotient(ToroidalMap44([1,2]), ToroidalMap44([2,1]));
 false
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2" Name="IsCover" Label="for IsPremaniplex, IsPremaniplex"/>
@@ -89,12 +86,11 @@ Returns whether <A>M2</A> is a cover of <A>M1</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:70-73-->
 <Example><![CDATA[
 gap> IsCover(HemiDodecahedron(),Dodecahedron());
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="g, h" Name="IsCover" Label="for IsSggi, IsSggi"/>
@@ -107,14 +103,13 @@ Returns whether <A>h</A> is a cover of <A>g</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:81-86-->
 <Example><![CDATA[
 gap> IsCover(HemiCube(3), Cube(3));
 true
 gap> IsCover(AutomorphismGroup(HemiCube(3)), UniversalSggi([4,3]));
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2, i, j" Name="IsRootedCover" Label="for IsManiplex, IsManiplex, IsInt, IsInt"/>
@@ -126,14 +121,13 @@ Returns whether there is a maniplex homomorphism from <A>M2</A> to <A>M1</A>
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:95-100-->
 <Example><![CDATA[
 gap> IsRootedCover(Pyramid(4), Pyramid(8), 1, 1);
 true
 gap> IsRootedCover(Pyramid(4), Pyramid(8), 1, 2);
 false
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2" Name="IsRootedCover" Label="for IsManiplex, IsManiplex"/>
@@ -145,14 +139,13 @@ Returns whether there is a maniplex homomorphism from <A>M2</A> to <A>M1</A>
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:108-113-->
 <Example><![CDATA[
 gap> IsRootedCover(ToroidalMap44([4,0]), ToroidalMap44([4,4]));
 true
 gap> IsRootedCover(ToroidalMap44([1,2]), ToroidalMap44([2,1]));
 false
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2" Name="IsIsomorphicManiplex" Label="for IsManiplex, IsManiplex"/>
@@ -163,12 +156,11 @@ Returns whether <A>M1</A> is isomorphic to <A>M2</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:120-123-->
 <Example><![CDATA[
 gap> IsIsomorphicManiplex(HemiCube(3),Petrial(Simplex(3)));
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2, i, j" Name="IsIsomorphicRootedManiplex" Label="for IsManiplex, IsManiplex, IsInt, IsInt"/>
@@ -180,7 +172,7 @@ Returns whether there is an isomorphism from <A>M1</A> to <A>M2</A>
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:130-141-->
 <Example><![CDATA[
 gap> IsIsomorphicManiplex(ToroidalMap44([1,2]), ToroidalMap44([2,1]));
 true
@@ -194,7 +186,6 @@ gap> IsIsomorphicRootedManiplex(ToroidalMap44([1,2]), ToroidalMap44([2,1]), 1, 1
 false
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="M1, M2" Name="IsIsomorphicRootedManiplex" Label="for IsManiplex, IsManiplex"/>
  <Returns><Code>IsBool</Code>
@@ -205,7 +196,7 @@ Returns whether there is an isomorphism from <A>M1</A> to <A>M2</A>
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:148-155-->
 <Example><![CDATA[
 gap> IsIsomorphicManiplex(ToroidalMap44([1,2]), ToroidalMap44([2,1]));
 true
@@ -214,7 +205,6 @@ false
 gap> IsIsomorphicRootedManiplex(ToroidalMap44([1,2]), EnantiomorphicForm(ToroidalMap44([2,1])));
 true
 ]]></Example>
-
 
 <ManSection>
   <Attr Arg="M" Name="SmallestReflexibleCover" Label="for IsManiplex"/>
@@ -225,14 +215,13 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:162-167-->
 <Example><![CDATA[
 gap> SmallestReflexibleCover(ToroidalMap44([2,3],[3,2]));
 reflexible 3-maniplex
 gap> last=ToroidalMap44([5,0]);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M, relStr" Name="QuotientManiplex" Label="for IsReflexibleManiplex, IsString"/>
@@ -246,14 +235,13 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:177-182-->
 <Example><![CDATA[
 gap> q:=QuotientManiplex(CubicTiling(2),"(r0 r1 r2 r1)^5, (r1 r0 r1 r2)^2");
 3-maniplex
 gap> SchlafliSymbol(q);
 [ 4, 4 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M, rels" Name="ReflexibleQuotientManiplex" Label="for IsManiplex, IsList"/>
@@ -268,7 +256,7 @@ gap> SchlafliSymbol(q);
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:193-198-->
 <Example><![CDATA[
 gap> q:=ReflexibleQuotientManiplex(CubicTiling(2),"(r0 r1 r2 r1)^5, (r1 r0 r1 r2)^2");
 reflexible 3-maniplex with 8 flags
@@ -276,12 +264,12 @@ gap> last=ToroidalMap44([1,0]);
 true
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="g, rels" Name="QuotientSggi" Label="for IsGroup, IsList"/>
  <Returns>the quotient of <A>g</A> by <A>rels</A>, which is either a list  of Tietze words or a string of relations that is parsed by ParseGgiRels.
 </Returns>
  <Description>
+<!--AutoDocSource lib/quotients.gd:204-211-->
 <Example><![CDATA[
 gap> g := UniversalSggi(3);
 <fp group of size infinity on the generators [ r0, r1, r2 ]>
@@ -291,10 +279,8 @@ gap> Size(h);
 60
 ]]></Example>
 
-
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Oper Arg="g, n" Name="QuotientSggiByNormalSubgroup" Label="for IsGroup,IsGroup"/>
@@ -305,7 +291,7 @@ Given an sggi <A>g</A> and a normal subgroup <A>n</A> in <A>g</A>, this function
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:218-225-->
 <Example><![CDATA[
 gap> g:=AutomorphismGroup(Cube(3));
 <fp group of size 48 on the generators [ r0, r1, r2 ]>
@@ -314,7 +300,6 @@ Group([ (1,2)(3,7)(4,6)(5,10)(8,14)(9,16)(11,18)(12,20)(13,17)(15,23)(19,22)(21,
 gap> Maniplex(q)=HemiCube(3);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="m, h" Name="QuotientManiplexByAutomorphismSubgroup" Label="for IsManiplex,IsPermGroup"/>
@@ -326,7 +311,7 @@ Given a maniplex <A>m</A>, and a subgroup <A>h</A> of the automorphism group on 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/quotients.gd:232-243-->
 <Example><![CDATA[
 gap> m:=Cube(3);
 Cube(3)
@@ -340,9 +325,7 @@ gap> last=HemiCube(3);
 true
 ]]></Example>
 
-
 </Section>
-
 
 </Chapter>
 

@@ -13,18 +13,17 @@
 The InfoClass for the Ramp package.
  This is sort of an "information channel" that functions can send updates to, and
  by default, users of Ramp will see these messages. To add such a message to a function
- that you are writing for Ramp, use <Code>Info(InfoRamp, 1, "This is a message!");</Code>. For example,
+ that you are writing for Ramp, use <Code>Info(InfoRamp, 1, &quot;This is a message!&quot;);</Code>. For example,
  if you have a function <Code>f</Code> with this line, then the user will see this:
+<!--AutoDocSource lib/utils.gd:13-16-->
 <Example><![CDATA[
 gap> f(3);;
 #I This is a message!
 ]]></Example>
 
-
  To turn off messages from this class, use <Code>SetInfoLevel(InfoRamp, 0)</Code>.
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Var Name="RampPath" />
@@ -34,7 +33,6 @@ gap> f(3);;
  </Description>
 </ManSection>
 
-
 <ManSection>
   <Var Name="RampDataPath" />
  <Description>
@@ -43,34 +41,31 @@ gap> f(3);;
  </Description>
 </ManSection>
 
-
 <ManSection>
   <Func Arg="filename" Name="LoadRamp" />
  <Description>
 Reloads filename.gd and filename.gi.
+<!--AutoDocSource lib/utils.gd:33-36-->
 <Example><![CDATA[
 gap> LoadRamp("utils");
 gap> 
 ]]></Example>
 
-
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Func Arg="filename" Name="TestRamp" />
  <Description>
 Runs the test file filename.tst.
+<!--AutoDocSource lib/utils.gd:41-44-->
 <Example><![CDATA[
 gap> TestRamp("utils");
 gap> 
 ]]></Example>
 
-
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Func Arg="" Name="TEST_RAMP" />
@@ -80,7 +75,6 @@ Runs all test files in the tst directory.
  </Description>
 </ManSection>
 
-
 <ManSection>
   <Func Arg="arg" Name="DocRamp" />
  <Description>
@@ -88,18 +82,16 @@ Rebuilds the RAMP documentation.
  You may need to restart GAP before the help links
  are regenerated. (That is, using <Code>?FunctionName</Code> may
  not find any new or moved entries.)
+<!--AutoDocSource lib/utils.gd:56-59-->
 <Example><![CDATA[
 gap> DocRamp();
 gap> 
 ]]></Example>
 
-
  </Description>
 </ManSection>
 
-
 </Section>
-
 
 <Section Label="Chapter_Utility_Functions_Section_Polytopes">
 <Heading>Polytopes</Heading>
@@ -113,12 +105,11 @@ Calls <Code>Maniplex(args)</Code> and verifies whether the output is polytopal.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:68-71-->
 <Example><![CDATA[
 gap> AbstractPolytope(Group([ (1,2)(3,4)(5,6)(7,8)(9,10), (1,10)(2,3)(4,5)(6,7)(8,9) ]));
 Pgon(5)
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="args" Name="AbstractRegularPolytope" />
@@ -130,12 +121,11 @@ Calls <Code>ReflexibleManiplex(args)</Code> and verifies whether the output is p
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:83-86-->
 <Example><![CDATA[
 gap> Pgon(5)=AbstractRegularPolytope(Group([(2,3)(4,5),(1,2)(3,4)]));
 true
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="args" Name="AbstractRotaryPolytope" />
@@ -146,7 +136,7 @@ Calls <Code>RotaryManiplex(args)</Code> and verifies whether the output is polyt
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:97-102-->
 <Example><![CDATA[
 gap> M := AbstractRotaryPolytope(Group((1,2)(3,4), (1,4)(2,3)));
 regular 3-polytope of type [ 2, 2 ] with 8 flags
@@ -154,9 +144,7 @@ gap> M := AbstractRotaryPolytope(Group((1,2,3,4), (1,2)));
 Error, The given group is not a String Rotation Group...
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Utility_Functions_Section_Permutations">
 <Heading>Permutations</Heading>
@@ -169,12 +157,11 @@ Error, The given group is not a String Rotation Group...
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:113-116-->
 <Example><![CDATA[
 gap> TranslatePerm((1,2,3,4),5);
 (6,7,8,9)
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="perm, multiplier, offset" Name="MultPerm" />
@@ -186,14 +173,13 @@ Multiplies together perm, TranslatePerm(perm, offset), TranslatePerm(perm, offse
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:124-129-->
 <Example><![CDATA[
 gap> MultPerm((1,2,3)(4,5,6),3,7);
 (1,2,3)(4,5,6)(8,9,10)(11,12,13)(15,16,17)(18,19,20)
 gap> MultPerm((1,2,3,4),2,4);
 (1,2,3,4)(5,6,7,8)
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="list1, list2" Name="InvolutionListList" />
@@ -204,12 +190,11 @@ Construction the involution (when possible) with entries <Code>(list1[i],list2[i
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:136-139-->
 <Example><![CDATA[
 gap> InvolutionListList([3,4,5],[6,7,8]);
 (3,6)(4,7)(5,8)
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="perm1[, perm2], perm3" Name="PermFromRange" Label="for IsPerm, IsPerm, IsPerm"/>
@@ -223,11 +208,11 @@ Given three permutations, where <A>perm2</A> and <A>perm3</A> are
  multiply those permutations together.
 <P/>
  When only two permutations are given, then <A>perm2</A> is the smallest translation
- of perm1 such that <Code>SmallestMovedPoint(perm2) > LargestMovedPoint(perm1)</Code>.
+ of perm1 such that <Code>SmallestMovedPoint(perm2) &gt; LargestMovedPoint(perm1)</Code>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:154-163-->
 <Example><![CDATA[
 gap> PermFromRange((1,2), (9,10));
 (1,2)(3,4)(5,6)(7,8)(9,10)
@@ -239,9 +224,7 @@ gap> PermFromRange((1,2), (101,102), (601,602));
 (1,2)(101,102)(201,202)(301,302)(401,402)(501,502)(601,602)
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Utility_Functions_Section_Words_on_relations">
 <Heading>Words on relations</Heading>
@@ -255,6 +238,7 @@ This helper function is used in several maniplex constructors.
  Given a string <A>rels</A> that represents relations in an sggi, and an sggi g,
  returns a list of elements in the free group of g represented by <A>rels</A>.
  These can then be used to form a quotient of g.
+<!--AutoDocSource lib/utils.gd:175-184-->
 <Example><![CDATA[
 gap> g := AutomorphismGroup(CubicTiling(2));;
 gap> rels := "(r0 r1 r2 r1)^6";;
@@ -266,13 +250,11 @@ gap> g2 := FactorGroupFpGroupByRels(g, newrels);
 <fp group on the generators [ r0, r1, r2 ]>
 ]]></Example>
 
-
  For convenience, you may use z1, z2, etc and h1, h2, etc in relations,
  where zj means r0 (r1 r2)^j (the "j-zigzag" word) and hj means r0 (r1 r2)^j-1 r1
  (the "j-hole" word).
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Func Arg="rels, g" Name="ParseRotGpRels" />
@@ -282,7 +264,7 @@ This helper function is used in several maniplex constructors.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:194-206-->
 <Example><![CDATA[
 gap> g := UniversalRotationGroup([4,4]);
 <fp group of size infinity on the generators [ s1, s2 ]>
@@ -297,7 +279,6 @@ gap> M = ToroidalMap44([6,0]);
 true
 ]]></Example>
 
-
 <ManSection>
   <Func Arg="g" Name="StandardizeSggi" />
  <Returns>IsSggi
@@ -308,7 +289,7 @@ Takes an sggi, and returns an isomorphic sggi that is a quotient of the universa
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:213-226-->
 <Example><![CDATA[
 gap> f := FreeGroup("x","y","z");
 <free group on the generators [ x, y, z ]>
@@ -324,7 +305,6 @@ gap> ReflexibleManiplex(g) = ReflexibleManiplex(g2);
 true
 ]]></Example>
 
-
 <ManSection>
   <Func Arg="L, x" Name="AddOrAppend" />
  <Description>
@@ -332,6 +312,7 @@ Given a list <A>L</A> and an object <A>x</A>, this calls
  Append(L, x) if x is a list; otherwise it calls Add(L, x).
  Note that since strings are internally represented as lists,
  AddOrAppend(L, "foo") will append the characters 'f', 'o', 'o'.
+<!--AutoDocSource lib/utils.gd:233-241-->
 <Example><![CDATA[
 gap> L := [1, 2, 3];;
 gap> AddOrAppend(L, 4);
@@ -342,16 +323,15 @@ gap> L;
 [1, 2, 3, 4, 5, 6];
 ]]></Example>
 
-
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Func Arg="posetOp" Name="WrappedPosetOperation" />
  <Description>
 Given a poset operation, creates a bare-bones maniplex
  operation that delegates to the poset operation.
+<!--AutoDocSource lib/utils.gd:247-254-->
 <Example><![CDATA[
 gap> myjoin := WrappedPosetOperation(JoinProduct);
 function( arg... ) ... end
@@ -361,14 +341,12 @@ gap> M = Pyramid(4);
 true
 ]]></Example>
 
-
  Usually, you will want to eventually create a fuller-featured wrapper
  of the poset operation -- one that can infer more information from its
  arguments. But this method is a good way to quickly test whether a poset
  operation works on maniplexes the way one expects.
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Oper Arg="M" Name="MarkAsPolytopal" Label="for IsManiplex"/>
@@ -377,7 +355,6 @@ Sets <Code>IsPolytopal(M)</Code> as true, and if necessary, changes
  <Code>String(M)</Code> to reflect this.
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Oper Arg="G, N" Name="ReallyNaturalHomomorphismByNormalSubgroup" Label="for IsGroup,IsGroup"/>
@@ -388,38 +365,35 @@ Image(NaturalHomomorphismByNormalSubgroup(G,N)) tries to make the quotient effic
  </Description>
 </ManSection>
 
-
 <ManSection>
   <Func Arg="G, S, act" Name="ActionByGenerators" />
  <Description>
 Returns a permutation group that represents the action of <A>G</A> on <A>S</A> as given by the action <A>act</A>.
  Furthermore, the generators of this permutation group are the images of the generators of <A>G</A>.
+<!--AutoDocSource lib/utils.gd:274-278-->
 <Example><![CDATA[
 gap> g := Group([ (1,2)(3,4)(5,6)(7,8), (2,3)(6,7), (3,5)(4,6) ]);;
 gap> ActionByGenerators(g, [[1,8],[2,7],[3,6],[4,5]], OnSets);
 Group([ (1,2)(3,4), (2,3), (3,4) ])
 ]]></Example>
 
-
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Func Arg="G, S, B" Name="ActionOnBlocks" />
  <Description>
 Given a group <A>G</A> acting on a set <A>S</A> and an initial block <A>B</A>, returns the action of <A>G</A> on the
  block system induced by <A>B</A>. This is equivalent to <Code>ActionByGenerators(G, Blocks(G, S, B), OnSets)</Code>.
+<!--AutoDocSource lib/utils.gd:284-288-->
 <Example><![CDATA[
 gap> g := Group([ (1,2)(3,4)(5,6)(7,8), (2,3)(6,7), (3,5)(4,6) ]);;
 gap> ActionOnBlocks(g, [1..8], [1,8]);
 Group([ (1,2)(3,4), (2,3), (3,4) ])
 ]]></Example>
 
-
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Func Arg="M" Name="VerifyProperties" />
@@ -432,6 +406,7 @@ Given a maniplex <A>M</A>, recalculates all of the stored properties (boolean at
 <P/>
  Note that the way that we recalculate the properties is to build a new maniplex from ConnectionGroup(<A>M</A>). So if 
  this connection group is incorrect, then this method will not work as intended.
+<!--AutoDocSource lib/utils.gd:299-305-->
 <Example><![CDATA[
 gap> M := Maniplex(ConnectionGroup(Cube(3)));;
 gap> SetNumberOfFlagOrbits(M, 3);
@@ -440,13 +415,10 @@ Value mismatch in NumberOfFlagOrbits: stored value is 3 and real value is 1
 false
 ]]></Example>
 
-
  </Description>
 </ManSection>
 
-
 </Section>
-
 
 <Section Label="Chapter_Utility_Functions_Section_Miscellaneous">
 <Heading>Miscellaneous</Heading>
@@ -462,12 +434,11 @@ Given two binary lists of the same length of 0s and 1s
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:316-319-->
 <Example><![CDATA[
 gap> XORLists([1,0,1,1,0,0,1], [0,1,1,1,0,0,1]);
 [ 1, 1, 0, 0, 0, 0, 0 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="number, length" Name="ConvertToBinaryList" Label="for IsInt,IsInt"/>
@@ -480,12 +451,11 @@ Given a base 10 number, and a length of a list,
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:328-331-->
 <Example><![CDATA[
 gap> ConvertToBinaryList(12,8);
 [ 0, 0, 0, 0, 1, 1, 0, 0 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="binaryList" Name="BinaryListToInteger" Label="for IsList"/>
@@ -498,12 +468,11 @@ Given a list of 0s and 1s,
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:340-343-->
 <Example><![CDATA[
 gap> BinaryListToInteger([0,0,1,1,0,0,1]);
 25
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="a, b, N, M" Name="CtoL" Label="for IsInt,IsInt,IsInt,IsInt"/>
@@ -513,7 +482,6 @@ gap> BinaryListToInteger([0,0,1,1,0,0,1]);
 <P/>
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Oper Arg="k, N, M" Name="LtoC" Label="for IsInt,IsInt,IsInt"/>
@@ -528,7 +496,7 @@ CtoL Returns an integer between 1 and N*M associated with the pair [a,b].
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/utils.gd:357-364-->
 <Example><![CDATA[
 gap> LtoC(5,4,14);
 [ 1, 2 ]
@@ -538,9 +506,7 @@ gap> LtoC(8,5,4);
 [ 3, 2 ]
 ]]></Example>
 
-
 </Section>
-
 
 </Chapter>
 

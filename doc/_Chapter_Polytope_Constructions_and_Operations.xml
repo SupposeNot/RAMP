@@ -21,9 +21,9 @@
  </Description>
 </ManSection>
 
-
  The component <C>reps</C> gives representatives up to isomorphism as
  string C-groups, while <C>repsModDuality</C> also identifies dual pairs.
+<!--AutoDocSource lib/arpsfromgroup.gd:17-23-->
 <Example><![CDATA[
 gap> search := ARPsFromGroupSearch(AlternatingGroup(5), 3);;
 gap> Length(search.reps);
@@ -31,7 +31,6 @@ gap> Length(search.reps);
 gap> Length(search.repsModDuality);
 2
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="gamma, rank" Name="ARPsFromGroup" Label="for IsGroup, IsPosInt"/>
@@ -43,15 +42,14 @@ gap> Length(search.repsModDuality);
  </Description>
 </ManSection>
 
-
  This two-argument form does not identify dual representations.
+<!--AutoDocSource lib/arpsfromgroup.gd:32-37-->
 <Example><![CDATA[
 gap> Length(ARPsFromGroup(AlternatingGroup(5), 3));
 3
 gap> ARPsFromGroup(PSL(3,2), 3);
 [  ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="gamma, rank, identifyDuals" Name="ARPsFromGroup" Label="for IsGroup, IsPosInt, IsBool"/>
@@ -64,16 +62,15 @@ gap> ARPsFromGroup(PSL(3,2), 3);
  </Description>
 </ManSection>
 
-
  Passing <K>false</K> gives representatives up to isomorphism as string
  C-groups; passing <K>true</K> also collapses dual pairs.
+<!--AutoDocSource lib/arpsfromgroup.gd:48-53-->
 <Example><![CDATA[
 gap> Length(ARPsFromGroup(AlternatingGroup(5), 3, false));
 3
 gap> Length(ARPsFromGroup(AlternatingGroup(5), 3, true));
 2
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="gamma, rank" Name="StringCGroupRepresentationSearch" Label="for IsGroup, IsPosInt"/>
@@ -85,13 +82,12 @@ gap> Length(ARPsFromGroup(AlternatingGroup(5), 3, true));
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/arpsfromgroup.gd:61-65-->
 <Example><![CDATA[
 gap> search := StringCGroupRepresentationSearch(PSL(2,11), 4);;
 gap> Length(search.reps);
 1
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="gamma, rank" Name="StringCGroupRepresentations" Label="for IsGroup, IsPosInt"/>
@@ -102,12 +98,11 @@ gap> Length(search.reps);
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/arpsfromgroup.gd:72-75-->
 <Example><![CDATA[
 gap> Length(StringCGroupRepresentations(PSL(2,11), 3));
 4
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="gamma, rank, identifyDuals" Name="StringCGroupRepresentations" Label="for IsGroup, IsPosInt, IsBool"/>
@@ -118,19 +113,17 @@ gap> Length(StringCGroupRepresentations(PSL(2,11), 3));
  </Description>
 </ManSection>
 
-
  As for <C>ARPsFromGroup</C>, the third argument controls whether
  dual representations are identified.
+<!--AutoDocSource lib/arpsfromgroup.gd:84-87-->
 <Example><![CDATA[
 gap> Length(StringCGroupRepresentations(PSL(2,11), 3, true));
 3
 ]]></Example>
 
-
 </Section>
 
-
-<Section Label="Chapter_Polytope_Constructions_and_Operations_Section_Extensions_amalgamations_and_quotients">
+<Section Label="Chapter_Polytope_Constructions_and_Operations_Section_Extensions,_amalgamations,_and_quotients">
 <Heading>Extensions, amalgamations, and quotients</Heading>
 
 <ManSection>
@@ -142,14 +135,13 @@ Constructs the universal polytope of rank <A>n</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/constructions.gd:9-14-->
 <Example><![CDATA[
 gap> UniversalPolytope(3);
 UniversalPolytope(3)
 gap> Rank(last);
 3
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="UniversalExtension" Label="for IsManiplex"/>
@@ -163,12 +155,11 @@ Currently only defined for reflexible maniplexes.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/constructions.gd:24-27-->
 <Example><![CDATA[
 gap> UniversalExtension(Cube(3));
 regular 4-polytope of type [ 4, 3, infinity ] with infinity flags
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M, k" Name="UniversalExtension" Label="for IsManiplex, IsInt"/>
@@ -180,12 +171,11 @@ Constructs the universal extension of <A>M</A> with last entry of Schlafli symbo
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/constructions.gd:34-37-->
 <Example><![CDATA[
 gap> UniversalExtension(Cube(3),2);
 regular 4-polytope of type [ 4, 3, 2 ] with 96 flags
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="TrivialExtension" Label="for IsManiplex"/>
@@ -196,12 +186,11 @@ Constructs the trivial extension of <A>M</A>, also known as {<A>M</A>, 2}.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/constructions.gd:44-47-->
 <Example><![CDATA[
 gap> TrivialExtension(Dodecahedron());
 regular 4-polytope of type [ 5, 3, 2 ] with 240 flags
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M, k" Name="FlatExtension" Label="for IsManiplex, IsInt"/>
@@ -216,12 +205,11 @@ Constructs the flat extension of <A>M</A> with last entry of Schlafli symbol <A>
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/constructions.gd:57-60-->
 <Example><![CDATA[
 gap> FlatExtension(Simplex(3),4);
 reflexible 4-maniplex of type [ 3, 3, 4 ] with 48 flags
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2" Name="Amalgamate" Label="for IsManiplex, IsManiplex"/>
@@ -236,7 +224,7 @@ Constructs the amalgamation of the n-maniplexes <A>M1</A> and <A>M2</A>. This do
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/constructions.gd:70-79-->
 <Example><![CDATA[
 gap> Amalgamate(Cube(3), Simplex(3)) = Cube(4);
 true
@@ -247,7 +235,6 @@ gap> Size(Amalgamate(ToroidalMap44([1,2]), ToroidalMap44([2,1])));
 gap> Size(Amalgamate(ToroidalMap44([1,2]), ToroidalMap44([1,2])));
 4
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2" Name="AmalgamateNC" Label="for IsManiplex, IsManiplex"/>
@@ -261,7 +248,7 @@ Constructs the amalgamation of the n-maniplexes <A>M1</A> and <A>M2</A>, and the
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/constructions.gd:88-97-->
 <Example><![CDATA[
 gap> A := Amalgamate(ToroidalMap44([1,2]), ToroidalMap44([2,1]));;
 gap> HasSchlafliSymbol(A); HasFacet(A);
@@ -273,7 +260,6 @@ true
 true
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="M" Name="Medial" Label="for IsManiplex"/>
  <Returns>IsManiplex
@@ -283,12 +269,11 @@ Given a 3-maniplex <A>M</A>, returns its medial.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/constructions.gd:103-106-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Medial(Dodecahedron()));
 [ [ 3, 5 ], 4 ]
 ]]></Example>
-
 
 <ManSection>
   <Attr Arg="M" Name="TwoToThe" Label="for IsManiplex"/>
@@ -301,15 +286,13 @@ Given a maniplex M,
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/constructions.gd:116-119-->
 <Example><![CDATA[
 gap> TwoToThe(Simplex(3))=Cube(4);
 true
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Polytope_Constructions_and_Operations_Section_Duality">
 <Heading>Duality</Heading>
@@ -323,12 +306,11 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:8-11-->
 <Example><![CDATA[
 gap> Dual(CrossPolytope(3));
 Cube(3)
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="M" Name="IsSelfDual" Label="for IsManiplex"/>
@@ -339,14 +321,13 @@ Also works for IsPoset objects.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:18-23-->
 <Example><![CDATA[
 gap> IsSelfDual(Cube(3));
 false
 gap> IsSelfDual(Simplex(5));
 true
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="M[, x]" Name="IsInternallySelfDual" Label="for IsManiplex"/>
@@ -364,7 +345,7 @@ Returns whether this maniplex is "internally self-dual", as defined by Cunningha
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:35-55-->
 <Example><![CDATA[
 gap> IsInternallySelfDual(Simplex(4));
 true
@@ -387,7 +368,6 @@ gap> IsInternallySelfDual(M, (g.1*g.3*g.2)^6);
 true
 ]]></Example>
 
-
 <ManSection>
   <Prop Arg="M" Name="IsExternallySelfDual" Label="for IsManiplex"/>
  <Returns><K>true</K> or <K>false</K>
@@ -400,7 +380,7 @@ Returns whether this maniplex is "externally self-dual", as defined by Cunningha
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:64-73-->
 <Example><![CDATA[
 gap> IsExternallySelfDual(Simplex(4));
 false
@@ -411,7 +391,6 @@ false
 gap> IsExternallySelfDual(Cube(3));
 false
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="M" Name="IsProperlySelfDual" Label="for IsManiplex"/>
@@ -424,7 +403,7 @@ Returns whether this rooted maniplex is "properly self-dual", meaning that
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:80-93-->
 <Example><![CDATA[
 gap> IsProperlySelfDual(Cube(4));
 false
@@ -440,7 +419,6 @@ gap> IsProperlySelfDual(RotaryManiplex([4,4,4],"(s2^-1 s1)^3 (s2 s1^-1), (s2 s3^
 false
 ]]></Example>
 
-
 <ManSection>
   <Prop Arg="M" Name="IsImproperlySelfDual" Label="for IsManiplex"/>
  <Returns><K>true</K> or <K>false</K>
@@ -452,7 +430,7 @@ Returns whether this rooted maniplex is improperly self-dual, meaning that
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:100-111-->
 <Example><![CDATA[
 gap> IsImproperlySelfDual(Cube(4));
 false
@@ -465,7 +443,6 @@ false
 gap> IsImproperlySelfDual(RotaryManiplex([4,4,4],"(s2^-1 s1)^3 (s2 s1^-1), (s2 s3^-1) (s2^-1 s3)^3"));
 true
 ]]></Example>
-
 
 <ManSection Label="AutoDoc_generated_group1">
 <Heading>Petrie Dual</Heading>
@@ -481,12 +458,11 @@ Note that this is not necessarily a polytope, even if <A>M</A> is.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:127-130-->
 <Example><![CDATA[
 gap> Petrial(HemiCube(3));
 ReflexibleManiplex([ 3, 3 ], "((r0 r2)*r1*r2)^3,z1^4")
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="M" Name="IsSelfPetrial" Label="for IsManiplex"/>
@@ -497,7 +473,7 @@ ReflexibleManiplex([ 3, 3 ], "((r0 r2)*r1*r2)^3,z1^4")
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:136-145-->
 <Example><![CDATA[
 gap> s0 := ( 2, 3)( 4, 6)( 7,10)( 9,12)(11,14)(13,15);;
 gap> s1 := ( 1, 2)( 3, 5)( 4, 7)( 6, 9)( 8,11)(10,13)(12,15)(14,16);;
@@ -508,7 +484,6 @@ regular 3-polytope
 gap> IsSelfPetrial(p);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="DirectDerivates" Label="for IsManiplex"/>
@@ -521,14 +496,13 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:154-159-->
 <Example><![CDATA[
 gap> DirectDerivates(Cube(3));
 [ Cube(3), CrossPolytope(3), ReflexibleManiplex([ 6, 3 ], "z1^4"), 
   ReflexibleManiplex([ 6, 4 ], "z1^3"), ReflexibleManiplex([ 3, 6 ], "(r2*r1*r0)^4"), 
   ReflexibleManiplex([ 4, 6 ], "(r2*r1*r0)^3") ]
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="M" Name="IsKaleidoscopic" Label="for IsMapOnSurface"/>
@@ -541,7 +515,7 @@ Returns whether the map <A>M</A> with <Math>q</Math>-valent vertices is <Emph>ka
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:166-174-->
 <Example><![CDATA[
 gap> M := AbstractRegularPolytope([4,5], "(r0 r1 r2)^5");;
 gap> ForAll([2,3,4], e -> IsIsomorphicRootedManiplex(Hole(M,e), M));
@@ -552,7 +526,6 @@ gap> Filtered(SmallChiralPolyhedra(200), IsKaleidoscopic);
 [ ]
 ]]></Example>
 
-
 <ManSection>
   <Attr Arg="M" Name="ExponentGroup" Label="for IsMapOnSurface"/>
  <Description>
@@ -562,7 +535,7 @@ Given a map <A>M</A> with constant valency q, returns a list of those integers <
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:181-188-->
 <Example><![CDATA[
 gap> ExponentGroup(ToroidalMap44([3,0]));
 [ 1, 3 ]
@@ -571,7 +544,6 @@ gap> ExponentGroup(ToroidalMap44([1,2]));
 gap> ExponentGroup(ReflexibleManiplex([10,10], "(r0 r1 r2)^2"));
 [ 1, 3, 7, 9 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="L" Name="UpToDuality" Label="for IsList"/>
@@ -582,7 +554,7 @@ Given a list of maniplexes <A>L</A>, returns a sublist such that every maniplex 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/duality.gd:195-208-->
 <Example><![CDATA[
 gap> UpToDuality([Cube(3), Simplex(3), CrossPolytope(3)]);
 [ Cube(3), Simplex(3) ]
@@ -598,9 +570,7 @@ gap> Number(L, IsSelfDual);
 44
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Polytope_Constructions_and_Operations_Section_Mixing_of_Maniplexes_functions">
 <Heading>Mixing of Maniplexes functions</Heading>
@@ -617,8 +587,8 @@ Given two groups, returns the mix of those groups.
  </Description>
 </ManSection>
 
-
  Here we build the mix of the connection groups of a 3-cube and an edge.
+<!--AutoDocSource lib/mixoperations.gd:16-23-->
 <Example><![CDATA[
 gap> g1:=ConnectionGroup(Cube(3));
 <permutation group with 3 generators>
@@ -628,7 +598,6 @@ gap> Mix(g1,g2);
 <permutation group with 3 generators>
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="M, N" Name="Mix" Label="for IsPremaniplex, IsPremaniplex"/>
  <Returns><Code>IsPreManiplex</Code>.
@@ -637,7 +606,6 @@ gap> Mix(g1,g2);
 Given two (pre-)maniplexes M and N, returns their mix. For two reflexible maniplexes returns the reflexible maniplex from the mix of their connection groups. In general, it returns the "flag mix" of the two maniplexes (see <Code>FlagMix</Code>).
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Oper Arg="M, N" Name="FlagMix" Label="for IsPremaniplex, IsPremaniplex"/>
@@ -651,7 +619,7 @@ Given two (pre-)maniplexes M and N, this returns the (pre-)maniplex of their
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/mixoperations.gd:39-49-->
 <Example><![CDATA[
 gap> M := ToroidalMap44([1,2]);;
 gap> FlagMix(M,M) = M;
@@ -663,7 +631,6 @@ true
 gap> R = ToroidalMap44([5,0]);
 true
 ]]></Example>
-
 
 <ManSection Label="Comix">
 <Heading>Comix</Heading>
@@ -679,23 +646,20 @@ Given reflexible maniplexes M and N returns the reflexible maniplex from the com
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/mixoperations.gd:67-71-->
 <Example><![CDATA[
 gap> M := Comix(ToroidalMap44([2,0]), ToroidalMap44([3,0]));;
 gap> M = ToroidalMap44([1,0]);
 true
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Polytope_Constructions_and_Operations_Section_Polytopes_Associated_with_a_Group">
 <Heading>Polytopes Associated with a Group</Heading>
 
  The tools in this section exist primarily to enable the classification and listing of regular polytopes associated with a given group, though it will likely be expanded to cover maniplexes as well.
  The approach and treatment here follows closely that in <Cite Key="Har06"/>.
-
 <ManSection>
   <Oper Arg="gamma" Name="ConjugacyClassesOfInvolutionsRepresentatives" Label="for IsGroup"/>
  <Returns>elements
@@ -705,11 +669,10 @@ Given a group <A>gamma</A>, gives a list of representatives of the conjugacy cla
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/polytopeListers.gd:14-16-->
 <Example><![CDATA[
 gap>
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="gamma" Name="AutomorphismClassRepresentativeInvolutions" Label="for IsGroup"/>
@@ -720,14 +683,12 @@ Given a group <A>gamma</A>, gives a list of representatives of the automorphism 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/polytopeListers.gd:22-24-->
 <Example><![CDATA[
 <##>
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Polytope_Constructions_and_Operations_Section_Products">
 <Heading>Products</Heading>
@@ -742,14 +703,13 @@ In the second form, returns the pyramid over a <A>k</A>-gon.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/products.gd:15-20-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Pyramid(Cube(3)));
 [ [ 3, 4 ], [ 3, 4 ], 3 ]
 gap> SchlafliSymbol(Pyramid(4));
 [ [ 3, 4 ], [ 3, 4 ] ]
 ]]></Example>
-
 
 <ManSection Label="Prisms">
 <Heading>Prisms</Heading>
@@ -761,14 +721,13 @@ In the second form, returns the prism over a <A>k</A>-gon.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/products.gd:34-39-->
 <Example><![CDATA[
 gap> Cube(3)=Prism(Cube(2));
 true
 gap> Prism(4)=Cube(3);
 true
 ]]></Example>
-
 
 <ManSection Label="Antiprisms">
 <Heading>Antiprisms</Heading>
@@ -780,14 +739,13 @@ In the second form, returns the antiprism over a <A>k</A>-gon.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/products.gd:51-56-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Antiprism(Dodecahedron()));
 [ [ 3, 5 ], [ 3, 5 ], 4 ]
 gap> SchlafliSymbol(Antiprism(5));
 [ [ 3, 5 ], 4 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2" Name="JoinProduct" Label="for IsManiplex, IsManiplex"/>
@@ -800,12 +758,11 @@ Given two maniplexes, this forms the join product.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/products.gd:65-68-->
 <Example><![CDATA[
 gap> SchlafliSymbol(JoinProduct(Pgon(3), Pgon(4)));
 [ [ 3, 4 ], [ 3, 4 ], [ 3, 4 ], [ 3, 4 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2" Name="CartesianProduct" Label="for IsManiplex, IsManiplex"/>
@@ -818,12 +775,11 @@ Given two maniplexes, this forms the cartesian product.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/products.gd:76-79-->
 <Example><![CDATA[
 gap> SchlafliSymbol(CartesianProduct(HemiCube(3),Simplex(2)));
 [ [ 3, 4 ], 3, 3, 3 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2" Name="DirectSumOfManiplexes" Label="for IsManiplex, IsManiplex"/>
@@ -836,12 +792,11 @@ Given two maniplexes, this forms the direct sum.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/products.gd:87-90-->
 <Example><![CDATA[
 gap> SchlafliSymbol(DirectSumOfManiplexes(HemiCube(3),Simplex(2)));
 [ [ 3, 4 ], [ 3, 4 ], [ 3, 4 ], [ 3, 4 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M1, M2" Name="TopologicalProduct" Label="for IsManiplex, IsManiplex"/>
@@ -854,15 +809,13 @@ Given two maniplexes, this forms the direct sum.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/products.gd:98-101-->
 <Example><![CDATA[
 gap> SchlafliSymbol(TopologicalProduct(HemiCube(3),Simplex(2)));
 [ 4, 3, [ 3, 4 ] ]
 ]]></Example>
 
-
 </Section>
-
 
 </Chapter>
 

@@ -20,7 +20,6 @@
 <P/>
 </Section>
 
-
 <Section Label="Chapter_Using_RAMP_Section_Extending_RAMP">
 <Heading>Extending RAMP</Heading>
 
@@ -31,12 +30,13 @@
  file is for the declaration of the new operation, and the second is for the implementation.
 <P/>
  In stretch.gd, we want to add a line that declares the new operation, something like this:
+<!--AutoDocSource lib/_dochack.gd:30-32-->
 <Example><![CDATA[
 DeclareOperation("Stretch", IsManiplex);
 ]]></Example>
 
-
  Now we will write the implementation in stretch.gi:
+<!--AutoDocSource lib/_dochack.gd:34-40-->
 <Example><![CDATA[
 InstallMethod(Stretch, 
 		[IsManiplex],
@@ -45,20 +45,19 @@ InstallMethod(Stretch,
 		end);
 ]]></Example>
 
-
  Finally, we need to make sure that these new files are read when RAMP is loaded up. Open up init.g (in the root RAMP
  directory) and add the line
+<!--AutoDocSource lib/_dochack.gd:43-45-->
 <Example><![CDATA[
 ReadPackage( "ramp", "lib/stretch.gd" ); 
 ]]></Example>
 
-
  (We recommend that you put that line in alphabetical order with the rest.) Similarly, open up read.g and
  add the line
+<!--AutoDocSource lib/_dochack.gd:48-50-->
 <Example><![CDATA[
 ReadPackage( "ramp", "lib/stretch.gi" ); 
 ]]></Example>
-
 
  Now your code is available in your copy of RAMP!
 <P/>
@@ -68,10 +67,10 @@ ReadPackage( "ramp", "lib/stretch.gi" );
  put the expected output.
 <P/>
  To run your tests, run the following command in RAMP:
+<!--AutoDocSource lib/_dochack.gd:59-61-->
 <Example><![CDATA[
 gap> TestRamp("stretch.tst");
 ]]></Example>
-
 
  If any tests fail (that is, if the output from GAP does not match the expected output from your test file),
  then GAP will alert you to the discrepancies. Otherwise, when the tests are complete, there will be no output
@@ -82,18 +81,17 @@ gap> TestRamp("stretch.tst");
  Finally, you should document your operation! Take a look at one of the .gd files included with RAMP to see
  what you should include. To actually build the documentation, you will need the package AutoDoc. For
  example, the following will rebuild the documentation:
+<!--AutoDocSource lib/_dochack.gd:71-74-->
 <Example><![CDATA[
 gap> LoadPackage("AutoDoc");
 gap> AutoDoc("ramp", rec( scaffold := true, autodoc := true));
 ]]></Example>
-
 
  To see your updated documentation, you can either navigate to the html file in the doc/ directory, or
  you can quit GAP and restart it, and then your documentation will be available in the inline help.
  If you have LaTeX set up properly, then it will also build a pdf manual.
 <P/>
 </Section>
-
 
 </Chapter>
 

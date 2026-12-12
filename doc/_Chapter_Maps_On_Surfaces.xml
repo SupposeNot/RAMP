@@ -17,14 +17,13 @@ Given an integer <A>k</A>, gives the map <Math>\epsilon_k</Math>, which is <Math
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/bicontactualRegularMaps.gd:10-15-->
 <Example><![CDATA[
 gap> Epsilonk(5);
 AbstractRegularPolytope([ 5, 2 ])
 gap> Epsilonk(6);
 AbstractRegularPolytope([ 6, 2 ])
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="k" Name="Deltak" Label="for IsInt"/>
@@ -35,14 +34,13 @@ Given an integer <A>k</A>, gives the map <Math>\delta_k</Math>, which is <Math>\
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/bicontactualRegularMaps.gd:21-26-->
 <Example><![CDATA[
 gap> Deltak(5);
 ReflexibleManiplex([ 10, 2 ], "(r0 r1)^5 r2")
 gap> Deltak(6);
 ReflexibleManiplex([ 12, 2 ], "(r0 r1)^6 r2")
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="k" Name="Mk" Label="for IsInt"/>
@@ -53,13 +51,12 @@ Given an integer <A>k</A>, gives the map <Math>M_k</Math>, which is <Math>\{2k,2
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/bicontactualRegularMaps.gd:33-37-->
 <Example><![CDATA[
 gap> Mk(5);Mk(6);
 ReflexibleManiplex([ 10, 5 ], "(r0 r1)^5 r0 = r2")
 ReflexibleManiplex([ 12, 12 ], "(r0 r1)^6 r0 = r2")
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="k" Name="MkPrime" Label="for IsInt"/>
@@ -71,13 +68,12 @@ Given an integer <A>k</A>, gives the map <Math>M'_k</Math>, which is <Math>\{k,k
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/bicontactualRegularMaps.gd:44-48-->
 <Example><![CDATA[
 gap> MkPrime(5);MkPrime(6);
 ReflexibleManiplex([ 5, 10 ], "(r2*r1*(r0 r2))^5,z1^2")
 ReflexibleManiplex([ 6, 6 ], "(r2*r1*(r0 r2))^6,z1^2")
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="k, 2l" Name="Bk2l" Label="for IsInt,IsInt"/>
@@ -88,12 +84,11 @@ Given integers <A>k,2l</A>, gives the map <Math>B(k,2l)</Math>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/bicontactualRegularMaps.gd:54-57-->
 <Example><![CDATA[
 gap> Bk2l(4,10);
 3-maniplex with 80 flags
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="k, 2l" Name="Bk2lStar" Label="for IsInt,IsInt"/>
@@ -104,12 +99,11 @@ Given integers <A>k,2l</A>, gives the map <Math>B^*(k,2l)</Math>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/bicontactualRegularMaps.gd:63-66-->
 <Example><![CDATA[
 gap> Bk2lStar(5,14);
 3-maniplex with 140 flags
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="k, 2l, rho, sigma" Name="Bk2lRhoSigma" Label="for IsInt,IsInt,IsInt,IsInt"/>
@@ -120,7 +114,7 @@ Given integers satisfying the constraints in <Cite Key="Wil85"/>, this function 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/bicontactualRegularMaps.gd:72-85-->
 <Example><![CDATA[
 gap> Bk2lRhoSigma(4,16,3,0);
 reflexible 3-maniplex
@@ -136,9 +130,7 @@ gap> SchlafliSymbol(m);
 [ 16, 4 ]
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Maps_On_Surfaces_Section_Map_properties">
 <Heading>Map properties</Heading>
@@ -152,7 +144,6 @@ Internal helper for naming the result of a map operation.
  </Description>
 </ManSection>
 
-
 <ManSection>
   <Func Arg="op, opname" Name="MapOperation" />
  <Returns>IsFunction
@@ -162,16 +153,14 @@ Internal helper that wraps a map operation so that the output has the requested 
  </Description>
 </ManSection>
 
-
  <Code>IsMapOnSurface</Code> will test to see if you have rank 3 maniplex.
+<!--AutoDocSource lib/map_operations.gd:16-19-->
 <Example><![CDATA[
 gap> Filtered([HemiCube(3),Cube(4),Icosahedron()],IsMapOnSurface);
 [ HemiCube(3), Icosahedron() ]
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Maps_On_Surfaces_Section_Operations_on_maps">
 <Heading>Operations on maps</Heading>
@@ -185,12 +174,11 @@ Forms the opposite map of the maniplex <A>map</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:28-31-->
 <Example><![CDATA[
 gap> Opp(Bk2lStar(5,7));
 Petrial(Dual(Petrial(3-maniplex with 140 flags)))
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="map, j" Name="Hole" Label="for IsMapOnSurface,IsInt"/>
@@ -201,12 +189,11 @@ Given <A>map</A> and integer <Math>j</Math>, will form the map <Math>H_j(map)</M
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:37-40-->
 <Example><![CDATA[
 gap> Hole(Bk2lStar(5,7),2);
 3-maniplex with 140 flags
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="map" Name="Truncation" Label="for IsMapOnSurface"/>
@@ -217,7 +204,7 @@ Given a <A>map</A> on a surface, this function will return the truncation of <A>
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:47-58-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Truncation(Simplex(3)));
 [ [ 3, 6 ], 3 ]
@@ -231,7 +218,6 @@ gap> Truncation(Cube(3))=TruncatedCube();
 true
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="M" Name="Snub" Label="for IsMapOnSurface"/>
  <Returns>snub_map
@@ -241,7 +227,7 @@ Returns the snub of a given map; we require that the map have triangles as verte
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:64-75-->
 <Example><![CDATA[
 gap> Snub(Dodecahedron())=SnubDodecahedron();
 true
@@ -255,7 +241,6 @@ gap> Snub(Dual(Cube(3)))=Reflection(Snub(Reflection(Cube(3))));
 true
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="M" Name="Chamfer" Label="for IsMapOnSurface"/>
  <Returns>chamfered_map
@@ -265,7 +250,7 @@ Returns the map obtained from the chamfering operation described in <Cite Key="R
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:81-93-->
 <Example><![CDATA[
 gap> s0 := (4,5)(6,7)(8,9);;
 gap> s1 := (2,6)(3,4)(5,7);;
@@ -280,7 +265,6 @@ gap> SchlafliSymbol(ch);
 [ 6, 3 ]
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="M" Name="Subdivision1" Label="for IsMapOnSurface"/>
  <Returns>Su1
@@ -290,14 +274,13 @@ Returns the One-dimensional subdivision of a map, which replaces each edge with 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:100-105-->
 <Example><![CDATA[
 gap> m:=Subdivision1(Simplex(3));
 3-maniplex with 48 flags
 gap> SchlafliSymbol(m);
 [ 6, [ 2, 3 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Subdivision2" Label="for IsMapOnSurface"/>
@@ -308,12 +291,11 @@ Returns the two-dimensional subdivision of <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:112-115-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Subdivision2(Cube(3)));
 [ 3, [ 4, 6 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="BarycentricSubdivision" Label="for IsMapOnSurface"/>
@@ -324,14 +306,13 @@ Gives the barycentric subdivision of <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:121-126-->
 <Example><![CDATA[
 gap> m:=BarycentricSubdivision(Cube(3));;
 gap> SchlafliSymbol(m);NumberOfFacets(m);
 [ 3, [ 4, 6, 8 ] ]
 48
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Leapfrog" Label="for IsMapOnSurface"/>
@@ -342,14 +323,13 @@ Gives the result of performing the leapfrog operation on a map on a surface
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:133-138-->
 <Example><![CDATA[
 gap> Leapfrog(Dodecahedron());
 3-maniplex with 360 flags
 gap> SchlafliSymbol(last);
 [ [ 5, 6 ], 3 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="CombinatorialMap" Label="for IsMapOnSurface"/>
@@ -360,14 +340,13 @@ Gives the result of combinatorial operation on a map; this is equivalent to taki
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:144-149-->
 <Example><![CDATA[
 gap> NumberOfEdges(Cube(3));
 12
 gap> NumberOfEdges(CombinatorialMap(Cube(3)));
 72
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Angle" Label="for IsMapOnSurface"/>
@@ -378,14 +357,13 @@ Returns the angle map of a map. This is equivalent to taking the dual of the med
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:155-160-->
 <Example><![CDATA[
 gap> NumberOfEdges(ToroidalMap44([3,0]));
 18
 gap> NumberOfEdges(Angle(ToroidalMap44([3,0])));
 36
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Gothic" Label="for IsMapOnSurface"/>
@@ -396,7 +374,7 @@ Returns the result of performing the gothic operation to a map. This is the same
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:166-171-->
 <Example><![CDATA[
 gap> m:=AbstractRegularPolytope([ 3, 6 ], "(r0 r1 r2)^6");;
 gap> NumberOfEdges(m); NumberOfEdges(Gothic(m));
@@ -404,9 +382,7 @@ gap> NumberOfEdges(m); NumberOfEdges(Gothic(m));
 162
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Maps_On_Surfaces_Section_Conway_polyhedron_operator_notation">
 <Heading>Conway polyhedron operator notation</Heading>
@@ -430,7 +406,7 @@ Reverses the orientation of a maniplex.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:186-195-->
 <Example><![CDATA[
 gap> m:=Cube(3);
 Cube(3)
@@ -442,7 +418,6 @@ gap> Reflection(Truncation(m))=Truncation(EnantiomorphicForm(m));
 true
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="M" Name="Kis" Label="for IsMapOnSurface"/>
  <Returns>kis
@@ -452,14 +427,13 @@ Returns the Kis of the map, which erects a pyramid over each of the faces.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:203-208-->
 <Example><![CDATA[
 gap> Kis(Cube(3));
 3-maniplex with 144 flags
 gap> SchlafliSymbol(last);
 [ 3, [ 4, 6 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Needle" Label="for IsMapOnSurface"/>
@@ -470,12 +444,11 @@ Performs the needle operation to the map: edges connect adjacent face centers, a
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:214-217-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Needle(Cube(3)));
 [ 3, [ 3, 8 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Zip" Label="for IsMapOnSurface"/>
@@ -486,12 +459,11 @@ Returns the zip of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:223-226-->
 <Example><![CDATA[
 gap> Zip(Cube(3))=TruncatedOctahedron();
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Ortho" Label="for IsMapOnSurface"/>
@@ -502,12 +474,11 @@ Returns the ortho of the map (this is the same as applying the join twice.).
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:232-235-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Ortho(Cube(3)));
 [ 4, [ 3, 4 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Expand" Label="for IsMapOnSurface"/>
@@ -518,12 +489,11 @@ Returns the expand of the map (this is the same as applying the ambo operation t
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:241-244-->
 <Example><![CDATA[
 gap> Expand(Cube(3))=SmallRhombicuboctahedron();
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Gyro" Label="for IsMapOnSurface"/>
@@ -534,12 +504,11 @@ Returns the gyro of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:250-253-->
 <Example><![CDATA[
 gap> Gyro(Dual(Cube(3)))=Gyro(Cube(3));
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Meta" Label="for IsMapOnSurface"/>
@@ -550,12 +519,11 @@ Constructs the meta of the given map. (This is the same as applying first the jo
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:259-262-->
 <Example><![CDATA[
 gap> Size(Cube(3))=NumberOfFacets(Meta(Cube(3)));
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Bevel" Label="for IsMapOnSurface"/>
@@ -566,15 +534,13 @@ Constructs the bevel of a given map. (This is the same as truncating the ambo of
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:268-271-->
 <Example><![CDATA[
 gap> CombinatorialMap(Cube(3))=Bevel(Cube(3));
 true
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Maps_On_Surfaces_Section_Extended_operations">
 <Heading>Extended operations</Heading>
@@ -589,14 +555,13 @@ Returns the subdivide (u) of <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:281-286-->
 <Example><![CDATA[
 gap> Chamfer(Dual(Cube(3)))=Dual(Subdivide(Cube(3)));
 true
 gap> SchlafliSymbol(Subdivide(Cube(3)));
 [ [ 3, 4 ], [ 3, 6 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Propeller" Label="for IsMapOnSurface"/>
@@ -607,14 +572,13 @@ Constructs the propeller of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:293-298-->
 <Example><![CDATA[
 gap> Dual(Propeller(Cube(3)))=Propeller(Dual(Cube(3)));
 true
 gap> Dual(Propeller(Dual(Cube(3))))=Propeller(Cube(3));
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Loft" Label="for IsMapOnSurface"/>
@@ -625,14 +589,13 @@ Constructs the loft of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:304-309-->
 <Example><![CDATA[
 gap> NumberOfFacets(Loft(Cube(3)));
 30
 gap> SchlafliSymbol(Loft(Cube(3)));
 [ 4, [ 3, 6 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Quinto" Label="for IsMapOnSurface"/>
@@ -643,12 +606,11 @@ Constructs the quinto of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:315-318-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Quinto(Cube(3)));
 [ [ 4, 5 ], [ 3, 4 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="JoinLace" Label="for IsMapOnSurface"/>
@@ -659,12 +621,11 @@ Constructs the join-lace of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:324-327-->
 <Example><![CDATA[
 gap> SchlafliSymbol(JoinLace(Cube(3)));
 [ [ 3, 4 ], [ 4, 6 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Lace" Label="for IsMapOnSurface"/>
@@ -675,12 +636,11 @@ Constructs the lace of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:333-336-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Lace(Cube(3)));
 [ [ 3, 4 ], [ 4, 9 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Stake" Label="for IsMapOnSurface"/>
@@ -691,12 +651,11 @@ Constructs the stake of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:342-345-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Stake(Cube(3)));
 [ [ 3, 4 ], [ 3, 4, 9 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Whirl" Label="for IsMapOnSurface"/>
@@ -707,14 +666,13 @@ Constructs the whirl of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:351-356-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Whirl(Cube(3)));
 [ [ 4, 6 ], 3 ]
 gap> SchlafliSymbol(Whirl(Icosahedron()));
 [ [ 3, 6 ], [ 3, 5 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Volute" Label="for IsMapOnSurface"/>
@@ -725,14 +683,13 @@ Constructs the volute of the map. This is equivalent to <Code>Dual(Whirl(Dual(M)
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:362-367-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Volute(Cube(3)));
 [ [ 3, 4 ], [ 3, 6 ] ]
 gap> SchlafliSymbol(Volute(Dual(Cube(3))));
 [ 3, [ 4, 6 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="JoinKisKis" Label="for IsMapOnSurface"/>
@@ -743,12 +700,11 @@ Constructs the join-kis-kis of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:373-376-->
 <Example><![CDATA[
 gap> SchlafliSymbol(JoinKisKis(Cube(3)));
 [ [ 3, 4 ], [ 3, 8, 9 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M" Name="Cross" Label="for IsMapOnSurface"/>
@@ -759,15 +715,13 @@ Constructs the cross of the map.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/map_operations.gd:382-385-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Cross(Cube(3)));
 [ [ 3, 4 ], [ 4, 6 ] ]
 ]]></Example>
 
-
 </Section>
-
 
 </Chapter>
 

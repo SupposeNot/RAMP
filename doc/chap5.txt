@@ -248,7 +248,40 @@
     [4X[28X120[128X[104X
   [4X[32X[104X
   
-  [1X5.1-20 Hemi120Cell[101X
+  [1X5.1-20 GreatStellated120Cell[101X
+  
+  [33X[1;0Y[29X[2XGreatStellated120Cell[102X(  ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10YIsPolytope[133X
+  
+  [33X[0;0YReturns  the abstract great stellated 120-cell, of type [10X{5, 3, 5}[110X with 14400
+  flags.  Geometrically  its  Schlaefli  symbol  is [10X{5/2, 3, 5}[110X. Its geometric
+  dual,  the  grand 120-cell [10X{5, 3, 5/2}[110X, is combinatorially isomorphic to it,
+  so  [10XGrand120Cell()[110X  is  a  synonym. The abstract polytope is self-dual, with
+  dodecahedral facets and icosahedral vertex figures.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP := GreatStellated120Cell();;[127X[104X
+    [4X[25Xgap>[125X [27XSize(P);[127X[104X
+    [4X[28X14400[128X[104X
+    [4X[25Xgap>[125X [27XFvector(P);[127X[104X
+    [4X[28X[ 120, 720, 720, 120 ][128X[104X
+    [4X[25Xgap>[125X [27XSchlafliSymbol(P);[127X[104X
+    [4X[28X[ 5, 3, 5 ][128X[104X
+    [4X[25Xgap>[125X [27XIsSelfDual(P);[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XP = Grand120Cell();[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  [1X5.1-21 Grand120Cell[101X
+  
+  [33X[1;0Y[29X[2XGrand120Cell[102X( [3Xarg[103X ) [32X function[133X
+  [6XReturns:[106X  [33X[0;10YIsPolytope[133X
+  
+  [33X[0;0YSynonym for [10XGreatStellated120Cell()[110X. The two geometric duals define the same
+  abstract polytope.[133X
+  
+  [1X5.1-22 Hemi120Cell[101X
   
   [33X[1;0Y[29X[2XHemi120Cell[102X(  ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10YIsPolytope[133X
@@ -260,7 +293,7 @@
     [4X[28X60[128X[104X
   [4X[32X[104X
   
-  [1X5.1-21 600Cell[101X
+  [1X5.1-23 600Cell[101X
   
   [33X[1;0Y[29X[2X600Cell[102X(  ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10YIsPolytope[133X
@@ -272,7 +305,7 @@
     [4X[28X120Cell()[128X[104X
   [4X[32X[104X
   
-  [1X5.1-22 Hemi600Cell[101X
+  [1X5.1-24 Hemi600Cell[101X
   
   [33X[1;0Y[29X[2XHemi600Cell[102X(  ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10YIsPolytope[133X
@@ -284,7 +317,7 @@
     [4X[28Xtrue[128X[104X
   [4X[32X[104X
   
-  [1X5.1-23 BrucknerSphere[101X
+  [1X5.1-25 BrucknerSphere[101X
   
   [33X[1;0Y[29X[2XBrucknerSphere[102X(  ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10YIsPoset[133X
@@ -299,7 +332,7 @@
     [4X[28Xtrue[128X[104X
   [4X[32X[104X
   
-  [1X5.1-24 InternallySelfDualPolyhedron1[101X
+  [1X5.1-26 InternallySelfDualPolyhedron1[101X
   
   [33X[1;0Y[29X[2XInternallySelfDualPolyhedron1[102X( [3Xp[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10YIsPolytope[133X
@@ -315,7 +348,7 @@
     [4X[28Xtrue[128X[104X
   [4X[32X[104X
   
-  [1X5.1-25 InternallySelfDualPolyhedron2[101X
+  [1X5.1-27 InternallySelfDualPolyhedron2[101X
   
   [33X[1;0Y[29X[2XInternallySelfDualPolyhedron2[102X( [3Xp[103X, [3Xk[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10YIsPolytope[133X
@@ -331,7 +364,7 @@
     [4X[28X116218388160[128X[104X
   [4X[32X[104X
   
-  [1X5.1-26 GrandAntiprism[101X
+  [1X5.1-28 GrandAntiprism[101X
   
   [33X[1;0Y[29X[2XGrandAntiprism[102X(  ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10YIsPolytope[133X
@@ -343,7 +376,7 @@
     [4X[28X[ [ 3, 5 ], [ 3, 4 ], [ 4, 5 ] ][128X[104X
   [4X[32X[104X
   
-  [1X5.1-27 STG1[101X
+  [1X5.1-29 STG1[101X
   
   [33X[1;0Y[29X[2XSTG1[102X( [3Xn[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ypremaniplex[133X
@@ -356,7 +389,7 @@
     [4X[28X5-premaniplex with 1 flag[128X[104X
   [4X[32X[104X
   
-  [1X5.1-28 STG2[101X
+  [1X5.1-30 STG2[101X
   
   [33X[1;0Y[29X[2XSTG2[102X( [3Xn[103X, [3XI[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ypremaniplex[133X
@@ -369,13 +402,13 @@
     [4X[28X5-premaniplex with 2 flags[128X[104X
   [4X[32X[104X
   
-  [1X5.1-29 STG3[101X
+  [1X5.1-31 STG3[101X
   
   [33X[1;0Y[29X[2XSTG3[102X( [3Xn[103X, [3Xi[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ypremaniplex[133X
   
   [33X[0;0YBuilds  the  3  flag  premaniplex of rank [3Xn[103X described on Page 11 of Symmetry
-  Type      Graphs      of     Polytopes     and     Maniplexes     [CDRFHT15]
+  Type      Graphs      of      Polytopes      and     Maniplexes     [CDHT15]
   ([7Xhttps://doi.org/10.1007/s00026-015-0263-z[107X).  The edges of label i-1 and i+1
   are parallel.[133X
   
@@ -384,13 +417,13 @@
     [4X[28X5-premaniplex with 3 flags[128X[104X
   [4X[32X[104X
   
-  [1X5.1-30 STG3[101X
+  [1X5.1-32 STG3[101X
   
   [33X[1;0Y[29X[2XSTG3[102X( [3Xn[103X, [3Xi[103X, [3Xj[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ypremaniplex[133X
   
   [33X[0;0YAssumes  [10Xj=i+1[110X and builds the 3 flag premaniplex of rank [3Xn[103X described on Page
-  11   of   Symmetry  Type  Graphs  of  Polytopes  and  Maniplexes  [CDRFHT15]
+  11   of   Symmetry   Type   Graphs  of  Polytopes  and  Maniplexes  [CDHT15]
   ([7Xhttps://doi.org/10.1007/s00026-015-0263-z[107X).  There are edges of label [3Xi[103X and
   [3Xj[103X.[133X
   

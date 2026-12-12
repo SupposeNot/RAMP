@@ -1,0 +1,542 @@
+\contentsline {chapter}{\numberline {1}\textcolor {Chapter }{Installation}}{6}{chapter.1}%
+\contentsline {section}{\numberline {1.1}\textcolor {Chapter }{Basics}}{6}{section.1.1}%
+\contentsline {chapter}{\numberline {2}\textcolor {Chapter }{Using RAMP}}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}\textcolor {Chapter }{Assumptions}}{7}{section.2.1}%
+\contentsline {section}{\numberline {2.2}\textcolor {Chapter }{Extending RAMP}}{7}{section.2.2}%
+\contentsline {chapter}{\numberline {3}\textcolor {Chapter }{Group Constructors}}{9}{chapter.3}%
+\contentsline {section}{\numberline {3.1}\textcolor {Chapter }{Ggis}}{9}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}\textcolor {Chapter }{UniversalGgi}}{9}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}\textcolor {Chapter }{Ggi}}{9}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}\textcolor {Chapter }{CyclicGgi (for IsList, IsList)}}{10}{subsection.3.1.3}%
+\contentsline {subsection}{\numberline {3.1.4}\textcolor {Chapter }{GgiElement (for IsGroup, IsString)}}{10}{subsection.3.1.4}%
+\contentsline {subsection}{\numberline {3.1.5}\textcolor {Chapter }{SimplifiedGgiElement (for IsGroup, IsString)}}{10}{subsection.3.1.5}%
+\contentsline {section}{\numberline {3.2}\textcolor {Chapter }{Sggis}}{11}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}\textcolor {Chapter }{UniversalSggi}}{11}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}\textcolor {Chapter }{Sggi}}{11}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}\textcolor {Chapter }{IsGgi (for IsGroup)}}{12}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}\textcolor {Chapter }{IsStringy (for IsGroup)}}{12}{subsection.3.2.4}%
+\contentsline {subsection}{\numberline {3.2.5}\textcolor {Chapter }{IsSggi (for IsGroup)}}{12}{subsection.3.2.5}%
+\contentsline {subsection}{\numberline {3.2.6}\textcolor {Chapter }{IsFixedPointFreeSggi (for IsGroup)}}{12}{subsection.3.2.6}%
+\contentsline {subsection}{\numberline {3.2.7}\textcolor {Chapter }{IsStringRotationGroup (for IsGroup)}}{13}{subsection.3.2.7}%
+\contentsline {subsection}{\numberline {3.2.8}\textcolor {Chapter }{IsStringC (for IsGroup)}}{13}{subsection.3.2.8}%
+\contentsline {subsection}{\numberline {3.2.9}\textcolor {Chapter }{IsStringCPlus (for IsGroup)}}{13}{subsection.3.2.9}%
+\contentsline {subsection}{\numberline {3.2.10}\textcolor {Chapter }{SggiElement (for IsGroup, IsString)}}{13}{subsection.3.2.10}%
+\contentsline {subsection}{\numberline {3.2.11}\textcolor {Chapter }{SimplifiedSggiElement (for IsGroup, IsString)}}{14}{subsection.3.2.11}%
+\contentsline {subsection}{\numberline {3.2.12}\textcolor {Chapter }{IsRelationOfReflexibleManiplex (for IsManiplex, IsString)}}{14}{subsection.3.2.12}%
+\contentsline {subsection}{\numberline {3.2.13}\textcolor {Chapter }{RotGpElement (for IsGroup, IsString)}}{14}{subsection.3.2.13}%
+\contentsline {subsection}{\numberline {3.2.14}\textcolor {Chapter }{SimplifiedRotGpElement (for IsGroup, IsString)}}{15}{subsection.3.2.14}%
+\contentsline {subsection}{\numberline {3.2.15}\textcolor {Chapter }{SggiFamily (for IsGroup, IsList)}}{15}{subsection.3.2.15}%
+\contentsline {subsection}{\numberline {3.2.16}\textcolor {Chapter }{IsCConnected (for IsManiplex)}}{15}{subsection.3.2.16}%
+\contentsline {subsection}{\numberline {3.2.17}\textcolor {Chapter }{SectionSubgroup (for IsGroup, IsList)}}{16}{subsection.3.2.17}%
+\contentsline {subsection}{\numberline {3.2.18}\textcolor {Chapter }{VertexFigureSubgroup (for IsGroup)}}{16}{subsection.3.2.18}%
+\contentsline {subsection}{\numberline {3.2.19}\textcolor {Chapter }{FacetSubgroup (for IsGroup)}}{16}{subsection.3.2.19}%
+\contentsline {section}{\numberline {3.3}\textcolor {Chapter }{String rotation groups}}{16}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}\textcolor {Chapter }{UniversalRotationGroup (for IsInt)}}{16}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}\textcolor {Chapter }{UniversalRotationGroup (for IsList)}}{17}{subsection.3.3.2}%
+\contentsline {chapter}{\numberline {4}\textcolor {Chapter }{Maniplex Constructors}}{18}{chapter.4}%
+\contentsline {section}{\numberline {4.1}\textcolor {Chapter }{Maniplexes}}{18}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}\textcolor {Chapter }{Maniplex (for IsPermGroup)}}{18}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}\textcolor {Chapter }{Maniplex (for IsReflexibleManiplex, IsGroup)}}{18}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}\textcolor {Chapter }{Maniplex (for IsFunction, IsList)}}{19}{subsection.4.1.3}%
+\contentsline {subsection}{\numberline {4.1.4}\textcolor {Chapter }{Maniplex (for IsPoset)}}{19}{subsection.4.1.4}%
+\contentsline {subsection}{\numberline {4.1.5}\textcolor {Chapter }{Maniplex (for IsEdgeLabeledGraph)}}{19}{subsection.4.1.5}%
+\contentsline {subsection}{\numberline {4.1.6}\textcolor {Chapter }{Premaniplex (for IsGroup)}}{19}{subsection.4.1.6}%
+\contentsline {subsection}{\numberline {4.1.7}\textcolor {Chapter }{Premaniplex (for IsEdgeLabeledGraph)}}{19}{subsection.4.1.7}%
+\contentsline {section}{\numberline {4.2}\textcolor {Chapter }{Reflexible Maniplexes}}{20}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}\textcolor {Chapter }{ReflexibleManiplex}}{20}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}\textcolor {Chapter }{ReflexiblePremaniplex (for IsGroup)}}{21}{subsection.4.2.2}%
+\contentsline {section}{\numberline {4.3}\textcolor {Chapter }{Rotary Maniplexes}}{22}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}\textcolor {Chapter }{RotaryManiplex}}{22}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}\textcolor {Chapter }{EnantiomorphicForm (for IsManiplex)}}{23}{subsection.4.3.2}%
+\contentsline {section}{\numberline {4.4}\textcolor {Chapter }{Subclasses of maniplex}}{23}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}\textcolor {Chapter }{IsPolytopal (for IsManiplex)}}{23}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}\textcolor {Chapter }{SatisfiesPathIntersectionProperty (for IsManiplex)}}{23}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}\textcolor {Chapter }{IsFaithful (for IsManiplex)}}{23}{subsection.4.4.3}%
+\contentsline {subsection}{\numberline {4.4.4}\textcolor {Chapter }{IsRegularPolytope (for IsManiplex)}}{24}{subsection.4.4.4}%
+\contentsline {chapter}{\numberline {5}\textcolor {Chapter }{Families of Polytopes}}{25}{chapter.5}%
+\contentsline {section}{\numberline {5.1}\textcolor {Chapter }{Classical polytopes}}{25}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}\textcolor {Chapter }{Vertex}}{25}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}\textcolor {Chapter }{Edge}}{25}{subsection.5.1.2}%
+\contentsline {subsection}{\numberline {5.1.3}\textcolor {Chapter }{Pgon (for IsInt)}}{25}{subsection.5.1.3}%
+\contentsline {subsection}{\numberline {5.1.4}\textcolor {Chapter }{Cube (for IsInt)}}{26}{subsection.5.1.4}%
+\contentsline {subsection}{\numberline {5.1.5}\textcolor {Chapter }{HemiCube (for IsInt)}}{26}{subsection.5.1.5}%
+\contentsline {subsection}{\numberline {5.1.6}\textcolor {Chapter }{CrossPolytope (for IsInt)}}{26}{subsection.5.1.6}%
+\contentsline {subsection}{\numberline {5.1.7}\textcolor {Chapter }{Octahedron}}{26}{subsection.5.1.7}%
+\contentsline {subsection}{\numberline {5.1.8}\textcolor {Chapter }{HemiCrossPolytope (for IsInt)}}{26}{subsection.5.1.8}%
+\contentsline {subsection}{\numberline {5.1.9}\textcolor {Chapter }{Simplex (for IsInt)}}{27}{subsection.5.1.9}%
+\contentsline {subsection}{\numberline {5.1.10}\textcolor {Chapter }{Tetrahedron}}{27}{subsection.5.1.10}%
+\contentsline {subsection}{\numberline {5.1.11}\textcolor {Chapter }{CubicTiling (for IsInt)}}{27}{subsection.5.1.11}%
+\contentsline {subsection}{\numberline {5.1.12}\textcolor {Chapter }{Dodecahedron}}{27}{subsection.5.1.12}%
+\contentsline {subsection}{\numberline {5.1.13}\textcolor {Chapter }{HemiDodecahedron}}{27}{subsection.5.1.13}%
+\contentsline {subsection}{\numberline {5.1.14}\textcolor {Chapter }{Icosahedron}}{28}{subsection.5.1.14}%
+\contentsline {subsection}{\numberline {5.1.15}\textcolor {Chapter }{HemiIcosahedron}}{28}{subsection.5.1.15}%
+\contentsline {subsection}{\numberline {5.1.16}\textcolor {Chapter }{SmallStellatedDodecahedron}}{28}{subsection.5.1.16}%
+\contentsline {subsection}{\numberline {5.1.17}\textcolor {Chapter }{24Cell}}{28}{subsection.5.1.17}%
+\contentsline {subsection}{\numberline {5.1.18}\textcolor {Chapter }{Hemi24Cell}}{28}{subsection.5.1.18}%
+\contentsline {subsection}{\numberline {5.1.19}\textcolor {Chapter }{120Cell}}{29}{subsection.5.1.19}%
+\contentsline {subsection}{\numberline {5.1.20}\textcolor {Chapter }{GreatStellated120Cell}}{29}{subsection.5.1.20}%
+\contentsline {subsection}{\numberline {5.1.21}\textcolor {Chapter }{Grand120Cell}}{29}{subsection.5.1.21}%
+\contentsline {subsection}{\numberline {5.1.22}\textcolor {Chapter }{Hemi120Cell}}{29}{subsection.5.1.22}%
+\contentsline {subsection}{\numberline {5.1.23}\textcolor {Chapter }{600Cell}}{30}{subsection.5.1.23}%
+\contentsline {subsection}{\numberline {5.1.24}\textcolor {Chapter }{Hemi600Cell}}{30}{subsection.5.1.24}%
+\contentsline {subsection}{\numberline {5.1.25}\textcolor {Chapter }{BrucknerSphere}}{30}{subsection.5.1.25}%
+\contentsline {subsection}{\numberline {5.1.26}\textcolor {Chapter }{InternallySelfDualPolyhedron1 (for IsInt)}}{30}{subsection.5.1.26}%
+\contentsline {subsection}{\numberline {5.1.27}\textcolor {Chapter }{InternallySelfDualPolyhedron2 (for IsInt, IsInt)}}{30}{subsection.5.1.27}%
+\contentsline {subsection}{\numberline {5.1.28}\textcolor {Chapter }{GrandAntiprism}}{31}{subsection.5.1.28}%
+\contentsline {subsection}{\numberline {5.1.29}\textcolor {Chapter }{STG1 (for IsInt)}}{31}{subsection.5.1.29}%
+\contentsline {subsection}{\numberline {5.1.30}\textcolor {Chapter }{STG2 (for IsInt,IsList)}}{31}{subsection.5.1.30}%
+\contentsline {subsection}{\numberline {5.1.31}\textcolor {Chapter }{STG3 (for IsInt,IsInt)}}{31}{subsection.5.1.31}%
+\contentsline {subsection}{\numberline {5.1.32}\textcolor {Chapter }{STG3 (for IsInt,IsInt,IsInt)}}{32}{subsection.5.1.32}%
+\contentsline {section}{\numberline {5.2}\textcolor {Chapter }{Flat and tight polytopes}}{32}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}\textcolor {Chapter }{FlatOrientablyRegularPolyhedron (for IsInt, IsInt, IsInt, IsInt)}}{32}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}\textcolor {Chapter }{FlatOrientablyRegularPolyhedraOfType (for IsList)}}{32}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}\textcolor {Chapter }{TightOrientablyRegularPolytopesOfType (for IsList)}}{32}{subsection.5.2.3}%
+\contentsline {section}{\numberline {5.3}\textcolor {Chapter }{The Tomotope}}{33}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}\textcolor {Chapter }{Tomotope}}{33}{subsection.5.3.1}%
+\contentsline {section}{\numberline {5.4}\textcolor {Chapter }{Toroids}}{33}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}\textcolor {Chapter }{ToroidalMap44}}{33}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}\textcolor {Chapter }{ToroidalMap36}}{33}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}\textcolor {Chapter }{ToroidalMap63}}{34}{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}\textcolor {Chapter }{CubicToroid (for IsInt,IsInt,IsInt)}}{34}{subsection.5.4.4}%
+\contentsline {subsection}{\numberline {5.4.5}\textcolor {Chapter }{CubicToroid (for IsInt,IsList)}}{34}{subsection.5.4.5}%
+\contentsline {subsection}{\numberline {5.4.6}\textcolor {Chapter }{3343Toroid (for IsInt,IsInt)}}{35}{subsection.5.4.6}%
+\contentsline {subsection}{\numberline {5.4.7}\textcolor {Chapter }{24CellToroid (for IsInt,IsInt)}}{35}{subsection.5.4.7}%
+\contentsline {section}{\numberline {5.5}\textcolor {Chapter }{Uniform and Archimedean polyhedra}}{35}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}\textcolor {Chapter }{Cuboctahedron}}{35}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}\textcolor {Chapter }{TruncatedTetrahedron}}{35}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}\textcolor {Chapter }{TruncatedOctahedron}}{36}{subsection.5.5.3}%
+\contentsline {subsection}{\numberline {5.5.4}\textcolor {Chapter }{TruncatedCube}}{36}{subsection.5.5.4}%
+\contentsline {subsection}{\numberline {5.5.5}\textcolor {Chapter }{Icosadodecahedron}}{36}{subsection.5.5.5}%
+\contentsline {subsection}{\numberline {5.5.6}\textcolor {Chapter }{TruncatedIcosahedron}}{36}{subsection.5.5.6}%
+\contentsline {subsection}{\numberline {5.5.7}\textcolor {Chapter }{SmallRhombicuboctahedron}}{37}{subsection.5.5.7}%
+\contentsline {subsection}{\numberline {5.5.8}\textcolor {Chapter }{Pseudorhombicuboctahedron}}{37}{subsection.5.5.8}%
+\contentsline {subsection}{\numberline {5.5.9}\textcolor {Chapter }{SnubCube}}{37}{subsection.5.5.9}%
+\contentsline {subsection}{\numberline {5.5.10}\textcolor {Chapter }{SmallRhombicosidodecahedron}}{37}{subsection.5.5.10}%
+\contentsline {subsection}{\numberline {5.5.11}\textcolor {Chapter }{GreatRhombicosidodecahedron}}{37}{subsection.5.5.11}%
+\contentsline {subsection}{\numberline {5.5.12}\textcolor {Chapter }{SnubDodecahedron}}{38}{subsection.5.5.12}%
+\contentsline {subsection}{\numberline {5.5.13}\textcolor {Chapter }{TruncatedDodecahedron}}{38}{subsection.5.5.13}%
+\contentsline {subsection}{\numberline {5.5.14}\textcolor {Chapter }{GreatRhombicuboctahedron}}{38}{subsection.5.5.14}%
+\contentsline {chapter}{\numberline {6}\textcolor {Chapter }{Combinatorial Structure of Maniplexes}}{39}{chapter.6}%
+\contentsline {section}{\numberline {6.1}\textcolor {Chapter }{Basics}}{39}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}\textcolor {Chapter }{Size (for IsPremaniplex)}}{39}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}\textcolor {Chapter }{RankManiplex (for IsPremaniplex)}}{39}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}\textcolor {Chapter }{Faces}}{39}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}\textcolor {Chapter }{NumberOfIFaces (for IsPremaniplex, IsInt)}}{39}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}\textcolor {Chapter }{NumberOfVertices (for IsPremaniplex)}}{39}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}\textcolor {Chapter }{NumberOfEdges (for IsPremaniplex)}}{40}{subsection.6.2.3}%
+\contentsline {subsection}{\numberline {6.2.4}\textcolor {Chapter }{NumberOfFacets (for IsPremaniplex)}}{40}{subsection.6.2.4}%
+\contentsline {subsection}{\numberline {6.2.5}\textcolor {Chapter }{NumberOfRidges (for IsPremaniplex)}}{40}{subsection.6.2.5}%
+\contentsline {subsection}{\numberline {6.2.6}\textcolor {Chapter }{NumberOfChains (for IsPremaniplex, IsCollection)}}{40}{subsection.6.2.6}%
+\contentsline {subsection}{\numberline {6.2.7}\textcolor {Chapter }{Fvector (for IsPremaniplex)}}{40}{subsection.6.2.7}%
+\contentsline {subsection}{\numberline {6.2.8}\textcolor {Chapter }{Section(s)}}{41}{subsection.6.2.8}%
+\contentsline {subsection}{\numberline {6.2.9}\textcolor {Chapter }{Facet(s)}}{41}{subsection.6.2.9}%
+\contentsline {subsection}{\numberline {6.2.10}\textcolor {Chapter }{Vertex Figure(s)}}{41}{subsection.6.2.10}%
+\contentsline {subsection}{\numberline {6.2.11}\textcolor {Chapter }{VertDegrees (for IsPremaniplex)}}{42}{subsection.6.2.11}%
+\contentsline {subsection}{\numberline {6.2.12}\textcolor {Chapter }{FaceSizes (for IsPremaniplex)}}{42}{subsection.6.2.12}%
+\contentsline {subsection}{\numberline {6.2.13}\textcolor {Chapter }{FacetList (for IsPremaniplex)}}{42}{subsection.6.2.13}%
+\contentsline {subsection}{\numberline {6.2.14}\textcolor {Chapter }{VertexList (for IsPremaniplex)}}{43}{subsection.6.2.14}%
+\contentsline {subsection}{\numberline {6.2.15}\textcolor {Chapter }{NFacesList (for IsPremaniplex,IsInt)}}{43}{subsection.6.2.15}%
+\contentsline {section}{\numberline {6.3}\textcolor {Chapter }{Flatness}}{43}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}\textcolor {Chapter }{Flatness}}{43}{subsection.6.3.1}%
+\contentsline {section}{\numberline {6.4}\textcolor {Chapter }{Schlafli symbol}}{44}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}\textcolor {Chapter }{SchlafliSymbol (for IsPremaniplex)}}{44}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}\textcolor {Chapter }{PseudoSchlafliSymbol (for IsPremaniplex)}}{44}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}\textcolor {Chapter }{IsEquivelar (for IsPremaniplex)}}{44}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}\textcolor {Chapter }{IsDegenerate (for IsPremaniplex)}}{44}{subsection.6.4.4}%
+\contentsline {subsection}{\numberline {6.4.5}\textcolor {Chapter }{IsTight (for IsManiplex)}}{45}{subsection.6.4.5}%
+\contentsline {subsection}{\numberline {6.4.6}\textcolor {Chapter }{EulerCharacteristic (for IsPremaniplex)}}{45}{subsection.6.4.6}%
+\contentsline {subsection}{\numberline {6.4.7}\textcolor {Chapter }{Genus (for IsPremaniplex)}}{45}{subsection.6.4.7}%
+\contentsline {subsection}{\numberline {6.4.8}\textcolor {Chapter }{IsSpherical (for IsPremaniplex)}}{45}{subsection.6.4.8}%
+\contentsline {subsection}{\numberline {6.4.9}\textcolor {Chapter }{IsLocallySpherical (for IsPremaniplex)}}{45}{subsection.6.4.9}%
+\contentsline {subsection}{\numberline {6.4.10}\textcolor {Chapter }{IsToroidal (for IsPremaniplex)}}{46}{subsection.6.4.10}%
+\contentsline {subsection}{\numberline {6.4.11}\textcolor {Chapter }{IsLocallyToroidal (for IsPremaniplex)}}{46}{subsection.6.4.11}%
+\contentsline {section}{\numberline {6.5}\textcolor {Chapter }{Orientability}}{46}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}\textcolor {Chapter }{IsOrientable (for IsPremaniplex)}}{46}{subsection.6.5.1}%
+\contentsline {subsection}{\numberline {6.5.2}\textcolor {Chapter }{IsIOrientable (for IsManiplex, IsList)}}{47}{subsection.6.5.2}%
+\contentsline {subsection}{\numberline {6.5.3}\textcolor {Chapter }{IsVertexBipartite (for IsManiplex)}}{47}{subsection.6.5.3}%
+\contentsline {subsection}{\numberline {6.5.4}\textcolor {Chapter }{IsFacetBipartite (for IsManiplex)}}{47}{subsection.6.5.4}%
+\contentsline {subsection}{\numberline {6.5.5}\textcolor {Chapter }{OrientableCover (for IsManiplex)}}{47}{subsection.6.5.5}%
+\contentsline {subsection}{\numberline {6.5.6}\textcolor {Chapter }{IOrientableCover (for IsManiplex, IsList)}}{47}{subsection.6.5.6}%
+\contentsline {section}{\numberline {6.6}\textcolor {Chapter }{Zigzags and holes}}{48}{section.6.6}%
+\contentsline {subsection}{\numberline {6.6.1}\textcolor {Chapter }{ZigzagLength (for IsPremaniplex, IsInt)}}{48}{subsection.6.6.1}%
+\contentsline {subsection}{\numberline {6.6.2}\textcolor {Chapter }{ZigzagVector (for IsPremaniplex)}}{48}{subsection.6.6.2}%
+\contentsline {subsection}{\numberline {6.6.3}\textcolor {Chapter }{PetrieLength (for IsPremaniplex)}}{48}{subsection.6.6.3}%
+\contentsline {subsection}{\numberline {6.6.4}\textcolor {Chapter }{PetrieRelation (for IsInt, IsInt)}}{48}{subsection.6.6.4}%
+\contentsline {subsection}{\numberline {6.6.5}\textcolor {Chapter }{HoleLength (for IsPremaniplex, IsInt)}}{49}{subsection.6.6.5}%
+\contentsline {subsection}{\numberline {6.6.6}\textcolor {Chapter }{HoleVector (for IsPremaniplex)}}{49}{subsection.6.6.6}%
+\contentsline {chapter}{\numberline {7}\textcolor {Chapter }{Algebraic Structure of Maniplexes}}{50}{chapter.7}%
+\contentsline {section}{\numberline {7.1}\textcolor {Chapter }{Groups of Maps, Polytopes, and Maniplexes}}{50}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}\textcolor {Chapter }{Automorphism Groups}}{50}{subsection.7.1.1}%
+\contentsline {subsection}{\numberline {7.1.2}\textcolor {Chapter }{ExtraRelators}}{51}{subsection.7.1.2}%
+\contentsline {subsection}{\numberline {7.1.3}\textcolor {Chapter }{ExtraRotRelators (for IsRotaryManiplex)}}{51}{subsection.7.1.3}%
+\contentsline {subsection}{\numberline {7.1.4}\textcolor {Chapter }{IsManiplexable (for IsPermGroup)}}{51}{subsection.7.1.4}%
+\contentsline {section}{\numberline {7.2}\textcolor {Chapter }{Automorphism group acting on flags, faces, and chains}}{52}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}\textcolor {Chapter }{AutomorphismGroupOnFlags (for IsManiplex)}}{52}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}\textcolor {Chapter }{AutomorphismGroupOnChains (for IsManiplex, IsCollection)}}{52}{subsection.7.2.2}%
+\contentsline {subsection}{\numberline {7.2.3}\textcolor {Chapter }{AutomorphismGroupOnIFaces (for IsManiplex, IsInt)}}{52}{subsection.7.2.3}%
+\contentsline {subsection}{\numberline {7.2.4}\textcolor {Chapter }{AutomorphismGroupOnVertices (for IsManiplex)}}{53}{subsection.7.2.4}%
+\contentsline {subsection}{\numberline {7.2.5}\textcolor {Chapter }{AutomorphismGroupOnEdges (for IsManiplex)}}{53}{subsection.7.2.5}%
+\contentsline {subsection}{\numberline {7.2.6}\textcolor {Chapter }{AutomorphismGroupOnFacets (for IsManiplex)}}{53}{subsection.7.2.6}%
+\contentsline {section}{\numberline {7.3}\textcolor {Chapter }{Number of orbits and transitivity}}{53}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}\textcolor {Chapter }{NumberOfChainOrbits (for IsManiplex, IsCollection)}}{53}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}\textcolor {Chapter }{NumberOfIFaceOrbits (for IsManiplex, IsInt)}}{54}{subsection.7.3.2}%
+\contentsline {subsection}{\numberline {7.3.3}\textcolor {Chapter }{NumberOfVertexOrbits (for IsManiplex)}}{54}{subsection.7.3.3}%
+\contentsline {subsection}{\numberline {7.3.4}\textcolor {Chapter }{NumberOfEdgeOrbits (for IsManiplex)}}{54}{subsection.7.3.4}%
+\contentsline {subsection}{\numberline {7.3.5}\textcolor {Chapter }{NumberOfFacetOrbits (for IsManiplex)}}{54}{subsection.7.3.5}%
+\contentsline {subsection}{\numberline {7.3.6}\textcolor {Chapter }{IsChainTransitive (for IsManiplex, IsCollection)}}{54}{subsection.7.3.6}%
+\contentsline {subsection}{\numberline {7.3.7}\textcolor {Chapter }{IsIFaceTransitive (for IsManiplex, IsInt)}}{55}{subsection.7.3.7}%
+\contentsline {subsection}{\numberline {7.3.8}\textcolor {Chapter }{IsVertexTransitive (for IsManiplex)}}{55}{subsection.7.3.8}%
+\contentsline {subsection}{\numberline {7.3.9}\textcolor {Chapter }{IsEdgeTransitive (for IsManiplex)}}{55}{subsection.7.3.9}%
+\contentsline {subsection}{\numberline {7.3.10}\textcolor {Chapter }{IsFacetTransitive (for IsManiplex)}}{55}{subsection.7.3.10}%
+\contentsline {subsection}{\numberline {7.3.11}\textcolor {Chapter }{IsFullyTransitive (for IsManiplex)}}{55}{subsection.7.3.11}%
+\contentsline {section}{\numberline {7.4}\textcolor {Chapter }{Faithfulness}}{56}{section.7.4}%
+\contentsline {subsection}{\numberline {7.4.1}\textcolor {Chapter }{IsVertexFaithful (for IsManiplex)}}{56}{subsection.7.4.1}%
+\contentsline {subsection}{\numberline {7.4.2}\textcolor {Chapter }{IsFacetFaithful (for IsManiplex)}}{56}{subsection.7.4.2}%
+\contentsline {subsection}{\numberline {7.4.3}\textcolor {Chapter }{MaxVertexFaithfulQuotient (for IsReflexibleManiplex)}}{56}{subsection.7.4.3}%
+\contentsline {subsection}{\numberline {7.4.4}\textcolor {Chapter }{MaxFacetFaithfulQuotient (for IsReflexibleManiplex)}}{56}{subsection.7.4.4}%
+\contentsline {subsection}{\numberline {7.4.5}\textcolor {Chapter }{IFaceStabilizer (for IsManiplex, IsInt)}}{57}{subsection.7.4.5}%
+\contentsline {subsection}{\numberline {7.4.6}\textcolor {Chapter }{VertexStabilizer (for IsManiplex)}}{57}{subsection.7.4.6}%
+\contentsline {subsection}{\numberline {7.4.7}\textcolor {Chapter }{EdgeStabilizer (for IsManiplex)}}{57}{subsection.7.4.7}%
+\contentsline {subsection}{\numberline {7.4.8}\textcolor {Chapter }{FacetStabilizer (for IsManiplex)}}{57}{subsection.7.4.8}%
+\contentsline {subsection}{\numberline {7.4.9}\textcolor {Chapter }{ChainStabilizer (for IsManiplex, IsCollection)}}{57}{subsection.7.4.9}%
+\contentsline {subsection}{\numberline {7.4.10}\textcolor {Chapter }{MaxChainStabilizer (for IsManiplex)}}{58}{subsection.7.4.10}%
+\contentsline {section}{\numberline {7.5}\textcolor {Chapter }{Flag orbits}}{58}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}\textcolor {Chapter }{Flags (for IsPremaniplex)}}{58}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}\textcolor {Chapter }{BaseFlag (for IsPremaniplex)}}{58}{subsection.7.5.2}%
+\contentsline {subsection}{\numberline {7.5.3}\textcolor {Chapter }{SymmetryTypeGraph (for IsPremaniplex)}}{58}{subsection.7.5.3}%
+\contentsline {subsection}{\numberline {7.5.4}\textcolor {Chapter }{NumberOfFlagOrbits (for IsPremaniplex)}}{59}{subsection.7.5.4}%
+\contentsline {subsection}{\numberline {7.5.5}\textcolor {Chapter }{FlagOrbitRepresentatives (for IsPremaniplex)}}{59}{subsection.7.5.5}%
+\contentsline {subsection}{\numberline {7.5.6}\textcolor {Chapter }{FlagOrbitsStabilizer (for IsPremaniplex)}}{59}{subsection.7.5.6}%
+\contentsline {subsection}{\numberline {7.5.7}\textcolor {Chapter }{IsReflexible (for IsPremaniplex)}}{59}{subsection.7.5.7}%
+\contentsline {subsection}{\numberline {7.5.8}\textcolor {Chapter }{IsChiral (for IsPremaniplex)}}{60}{subsection.7.5.8}%
+\contentsline {subsection}{\numberline {7.5.9}\textcolor {Chapter }{IsTotallyChiral (for IsPremaniplex)}}{60}{subsection.7.5.9}%
+\contentsline {subsection}{\numberline {7.5.10}\textcolor {Chapter }{IsRotary (for IsPremaniplex)}}{60}{subsection.7.5.10}%
+\contentsline {subsection}{\numberline {7.5.11}\textcolor {Chapter }{FlagOrbits (for IsPremaniplex)}}{60}{subsection.7.5.11}%
+\contentsline {chapter}{\numberline {8}\textcolor {Chapter }{Comparing maniplexes}}{61}{chapter.8}%
+\contentsline {section}{\numberline {8.1}\textcolor {Chapter }{Quotients and covers}}{61}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}\textcolor {Chapter }{IsQuotient}}{61}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}\textcolor {Chapter }{IsRootedQuotient (for IsManiplex, IsManiplex, IsInt, IsInt)}}{61}{subsection.8.1.2}%
+\contentsline {subsection}{\numberline {8.1.3}\textcolor {Chapter }{IsRootedQuotient (for IsManiplex, IsManiplex)}}{62}{subsection.8.1.3}%
+\contentsline {subsection}{\numberline {8.1.4}\textcolor {Chapter }{IsCover (for IsPremaniplex, IsPremaniplex)}}{62}{subsection.8.1.4}%
+\contentsline {subsection}{\numberline {8.1.5}\textcolor {Chapter }{IsCover (for IsSggi, IsSggi)}}{62}{subsection.8.1.5}%
+\contentsline {subsection}{\numberline {8.1.6}\textcolor {Chapter }{IsRootedCover (for IsManiplex, IsManiplex, IsInt, IsInt)}}{62}{subsection.8.1.6}%
+\contentsline {subsection}{\numberline {8.1.7}\textcolor {Chapter }{IsRootedCover (for IsManiplex, IsManiplex)}}{63}{subsection.8.1.7}%
+\contentsline {subsection}{\numberline {8.1.8}\textcolor {Chapter }{IsIsomorphicManiplex (for IsManiplex, IsManiplex)}}{63}{subsection.8.1.8}%
+\contentsline {subsection}{\numberline {8.1.9}\textcolor {Chapter }{IsIsomorphicRootedManiplex (for IsManiplex, IsManiplex, IsInt, IsInt)}}{63}{subsection.8.1.9}%
+\contentsline {subsection}{\numberline {8.1.10}\textcolor {Chapter }{IsIsomorphicRootedManiplex (for IsManiplex, IsManiplex)}}{63}{subsection.8.1.10}%
+\contentsline {subsection}{\numberline {8.1.11}\textcolor {Chapter }{SmallestReflexibleCover (for IsManiplex)}}{64}{subsection.8.1.11}%
+\contentsline {subsection}{\numberline {8.1.12}\textcolor {Chapter }{QuotientManiplex (for IsReflexibleManiplex, IsString)}}{64}{subsection.8.1.12}%
+\contentsline {subsection}{\numberline {8.1.13}\textcolor {Chapter }{ReflexibleQuotientManiplex (for IsManiplex, IsList)}}{64}{subsection.8.1.13}%
+\contentsline {subsection}{\numberline {8.1.14}\textcolor {Chapter }{QuotientSggi (for IsGroup, IsList)}}{65}{subsection.8.1.14}%
+\contentsline {subsection}{\numberline {8.1.15}\textcolor {Chapter }{QuotientSggiByNormalSubgroup (for IsGroup,IsGroup)}}{65}{subsection.8.1.15}%
+\contentsline {subsection}{\numberline {8.1.16}\textcolor {Chapter }{QuotientManiplexByAutomorphismSubgroup (for IsManiplex,IsPermGroup)}}{65}{subsection.8.1.16}%
+\contentsline {chapter}{\numberline {9}\textcolor {Chapter }{Polytope Constructions and Operations}}{66}{chapter.9}%
+\contentsline {section}{\numberline {9.1}\textcolor {Chapter }{Abstract Regular Polytopes from Groups}}{66}{section.9.1}%
+\contentsline {subsection}{\numberline {9.1.1}\textcolor {Chapter }{ARPsFromGroupSearch (for IsGroup, IsPosInt)}}{66}{subsection.9.1.1}%
+\contentsline {subsection}{\numberline {9.1.2}\textcolor {Chapter }{ARPsFromGroup (for IsGroup, IsPosInt)}}{66}{subsection.9.1.2}%
+\contentsline {subsection}{\numberline {9.1.3}\textcolor {Chapter }{ARPsFromGroup (for IsGroup, IsPosInt, IsBool)}}{67}{subsection.9.1.3}%
+\contentsline {subsection}{\numberline {9.1.4}\textcolor {Chapter }{StringCGroupRepresentationSearch (for IsGroup, IsPosInt)}}{67}{subsection.9.1.4}%
+\contentsline {subsection}{\numberline {9.1.5}\textcolor {Chapter }{StringCGroupRepresentations (for IsGroup, IsPosInt)}}{67}{subsection.9.1.5}%
+\contentsline {subsection}{\numberline {9.1.6}\textcolor {Chapter }{StringCGroupRepresentations (for IsGroup, IsPosInt, IsBool)}}{67}{subsection.9.1.6}%
+\contentsline {section}{\numberline {9.2}\textcolor {Chapter }{Extensions, amalgamations, and quotients}}{67}{section.9.2}%
+\contentsline {subsection}{\numberline {9.2.1}\textcolor {Chapter }{UniversalPolytope (for IsInt)}}{67}{subsection.9.2.1}%
+\contentsline {subsection}{\numberline {9.2.2}\textcolor {Chapter }{UniversalExtension (for IsManiplex)}}{68}{subsection.9.2.2}%
+\contentsline {subsection}{\numberline {9.2.3}\textcolor {Chapter }{UniversalExtension (for IsManiplex, IsInt)}}{68}{subsection.9.2.3}%
+\contentsline {subsection}{\numberline {9.2.4}\textcolor {Chapter }{TrivialExtension (for IsManiplex)}}{68}{subsection.9.2.4}%
+\contentsline {subsection}{\numberline {9.2.5}\textcolor {Chapter }{FlatExtension (for IsManiplex, IsInt)}}{68}{subsection.9.2.5}%
+\contentsline {subsection}{\numberline {9.2.6}\textcolor {Chapter }{Amalgamate (for IsManiplex, IsManiplex)}}{69}{subsection.9.2.6}%
+\contentsline {subsection}{\numberline {9.2.7}\textcolor {Chapter }{AmalgamateNC (for IsManiplex, IsManiplex)}}{69}{subsection.9.2.7}%
+\contentsline {subsection}{\numberline {9.2.8}\textcolor {Chapter }{Medial (for IsManiplex)}}{69}{subsection.9.2.8}%
+\contentsline {subsection}{\numberline {9.2.9}\textcolor {Chapter }{TwoToThe (for IsManiplex)}}{69}{subsection.9.2.9}%
+\contentsline {section}{\numberline {9.3}\textcolor {Chapter }{Duality}}{70}{section.9.3}%
+\contentsline {subsection}{\numberline {9.3.1}\textcolor {Chapter }{Dual (for IsManiplex)}}{70}{subsection.9.3.1}%
+\contentsline {subsection}{\numberline {9.3.2}\textcolor {Chapter }{IsSelfDual (for IsManiplex)}}{70}{subsection.9.3.2}%
+\contentsline {subsection}{\numberline {9.3.3}\textcolor {Chapter }{IsInternallySelfDual (for IsManiplex)}}{70}{subsection.9.3.3}%
+\contentsline {subsection}{\numberline {9.3.4}\textcolor {Chapter }{IsExternallySelfDual (for IsManiplex)}}{71}{subsection.9.3.4}%
+\contentsline {subsection}{\numberline {9.3.5}\textcolor {Chapter }{IsProperlySelfDual (for IsManiplex)}}{71}{subsection.9.3.5}%
+\contentsline {subsection}{\numberline {9.3.6}\textcolor {Chapter }{IsImproperlySelfDual (for IsManiplex)}}{72}{subsection.9.3.6}%
+\contentsline {subsection}{\numberline {9.3.7}\textcolor {Chapter }{Petrie Dual}}{72}{subsection.9.3.7}%
+\contentsline {subsection}{\numberline {9.3.8}\textcolor {Chapter }{IsSelfPetrial (for IsManiplex)}}{72}{subsection.9.3.8}%
+\contentsline {subsection}{\numberline {9.3.9}\textcolor {Chapter }{DirectDerivates (for IsManiplex)}}{72}{subsection.9.3.9}%
+\contentsline {subsection}{\numberline {9.3.10}\textcolor {Chapter }{IsKaleidoscopic (for IsMapOnSurface)}}{73}{subsection.9.3.10}%
+\contentsline {subsection}{\numberline {9.3.11}\textcolor {Chapter }{ExponentGroup (for IsMapOnSurface)}}{73}{subsection.9.3.11}%
+\contentsline {subsection}{\numberline {9.3.12}\textcolor {Chapter }{UpToDuality (for IsList)}}{73}{subsection.9.3.12}%
+\contentsline {section}{\numberline {9.4}\textcolor {Chapter }{Mixing of Maniplexes functions}}{74}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}\textcolor {Chapter }{Mix of groups}}{74}{subsection.9.4.1}%
+\contentsline {subsection}{\numberline {9.4.2}\textcolor {Chapter }{Mix (for IsPremaniplex, IsPremaniplex)}}{74}{subsection.9.4.2}%
+\contentsline {subsection}{\numberline {9.4.3}\textcolor {Chapter }{FlagMix (for IsPremaniplex, IsPremaniplex)}}{74}{subsection.9.4.3}%
+\contentsline {subsection}{\numberline {9.4.4}\textcolor {Chapter }{Comix}}{75}{subsection.9.4.4}%
+\contentsline {section}{\numberline {9.5}\textcolor {Chapter }{Polytopes Associated with a Group}}{75}{section.9.5}%
+\contentsline {subsection}{\numberline {9.5.1}\textcolor {Chapter }{ConjugacyClassesOfInvolutionsRepresentatives (for IsGroup)}}{75}{subsection.9.5.1}%
+\contentsline {subsection}{\numberline {9.5.2}\textcolor {Chapter }{AutomorphismClassRepresentativeInvolutions (for IsGroup)}}{75}{subsection.9.5.2}%
+\contentsline {section}{\numberline {9.6}\textcolor {Chapter }{Products}}{76}{section.9.6}%
+\contentsline {subsection}{\numberline {9.6.1}\textcolor {Chapter }{Pyramids}}{76}{subsection.9.6.1}%
+\contentsline {subsection}{\numberline {9.6.2}\textcolor {Chapter }{Prisms}}{76}{subsection.9.6.2}%
+\contentsline {subsection}{\numberline {9.6.3}\textcolor {Chapter }{Antiprisms}}{76}{subsection.9.6.3}%
+\contentsline {subsection}{\numberline {9.6.4}\textcolor {Chapter }{JoinProduct (for IsManiplex, IsManiplex)}}{76}{subsection.9.6.4}%
+\contentsline {subsection}{\numberline {9.6.5}\textcolor {Chapter }{CartesianProduct (for IsManiplex, IsManiplex)}}{77}{subsection.9.6.5}%
+\contentsline {subsection}{\numberline {9.6.6}\textcolor {Chapter }{DirectSumOfManiplexes (for IsManiplex, IsManiplex)}}{77}{subsection.9.6.6}%
+\contentsline {subsection}{\numberline {9.6.7}\textcolor {Chapter }{TopologicalProduct (for IsManiplex, IsManiplex)}}{77}{subsection.9.6.7}%
+\contentsline {chapter}{\numberline {10}\textcolor {Chapter }{Stratified Operations}}{78}{chapter.10}%
+\contentsline {section}{\numberline {10.1}\textcolor {Chapter }{Computational tools}}{78}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}\textcolor {Chapter }{ChunkMultiply (for IsList,IsList)}}{78}{subsection.10.1.1}%
+\contentsline {subsection}{\numberline {10.1.2}\textcolor {Chapter }{ChunkPower (for IsList,IsInt)}}{78}{subsection.10.1.2}%
+\contentsline {subsection}{\numberline {10.1.3}\textcolor {Chapter }{ChunkGeneratedGroupElements (for IsList, IsGroup)}}{78}{subsection.10.1.3}%
+\contentsline {subsection}{\numberline {10.1.4}\textcolor {Chapter }{ChunkGeneratedGroup (for IsList, IsPermGroup)}}{79}{subsection.10.1.4}%
+\contentsline {subsection}{\numberline {10.1.5}\textcolor {Chapter }{FullyStratifiedGroup (for IsList, IsGroup)}}{79}{subsection.10.1.5}%
+\contentsline {chapter}{\numberline {11}\textcolor {Chapter }{Maps On Surfaces}}{81}{chapter.11}%
+\contentsline {section}{\numberline {11.1}\textcolor {Chapter }{Bicontactual regular maps}}{81}{section.11.1}%
+\contentsline {subsection}{\numberline {11.1.1}\textcolor {Chapter }{Epsilonk (for IsInt)}}{81}{subsection.11.1.1}%
+\contentsline {subsection}{\numberline {11.1.2}\textcolor {Chapter }{Deltak (for IsInt)}}{81}{subsection.11.1.2}%
+\contentsline {subsection}{\numberline {11.1.3}\textcolor {Chapter }{Mk (for IsInt)}}{81}{subsection.11.1.3}%
+\contentsline {subsection}{\numberline {11.1.4}\textcolor {Chapter }{MkPrime (for IsInt)}}{82}{subsection.11.1.4}%
+\contentsline {subsection}{\numberline {11.1.5}\textcolor {Chapter }{Bk2l (for IsInt,IsInt)}}{82}{subsection.11.1.5}%
+\contentsline {subsection}{\numberline {11.1.6}\textcolor {Chapter }{Bk2lStar (for IsInt,IsInt)}}{82}{subsection.11.1.6}%
+\contentsline {subsection}{\numberline {11.1.7}\textcolor {Chapter }{Bk2lRhoSigma (for IsInt,IsInt,IsInt,IsInt)}}{82}{subsection.11.1.7}%
+\contentsline {section}{\numberline {11.2}\textcolor {Chapter }{Map properties}}{83}{section.11.2}%
+\contentsline {subsection}{\numberline {11.2.1}\textcolor {Chapter }{FinalizedOutputMap}}{83}{subsection.11.2.1}%
+\contentsline {subsection}{\numberline {11.2.2}\textcolor {Chapter }{MapOperation}}{83}{subsection.11.2.2}%
+\contentsline {section}{\numberline {11.3}\textcolor {Chapter }{Operations on maps}}{83}{section.11.3}%
+\contentsline {subsection}{\numberline {11.3.1}\textcolor {Chapter }{Opp (for IsMapOnSurface)}}{83}{subsection.11.3.1}%
+\contentsline {subsection}{\numberline {11.3.2}\textcolor {Chapter }{Hole (for IsMapOnSurface,IsInt)}}{83}{subsection.11.3.2}%
+\contentsline {subsection}{\numberline {11.3.3}\textcolor {Chapter }{Truncation (for IsMapOnSurface)}}{84}{subsection.11.3.3}%
+\contentsline {subsection}{\numberline {11.3.4}\textcolor {Chapter }{Snub (for IsMapOnSurface)}}{84}{subsection.11.3.4}%
+\contentsline {subsection}{\numberline {11.3.5}\textcolor {Chapter }{Chamfer (for IsMapOnSurface)}}{84}{subsection.11.3.5}%
+\contentsline {subsection}{\numberline {11.3.6}\textcolor {Chapter }{Subdivision1 (for IsMapOnSurface)}}{85}{subsection.11.3.6}%
+\contentsline {subsection}{\numberline {11.3.7}\textcolor {Chapter }{Subdivision2 (for IsMapOnSurface)}}{85}{subsection.11.3.7}%
+\contentsline {subsection}{\numberline {11.3.8}\textcolor {Chapter }{BarycentricSubdivision (for IsMapOnSurface)}}{85}{subsection.11.3.8}%
+\contentsline {subsection}{\numberline {11.3.9}\textcolor {Chapter }{Leapfrog (for IsMapOnSurface)}}{85}{subsection.11.3.9}%
+\contentsline {subsection}{\numberline {11.3.10}\textcolor {Chapter }{CombinatorialMap (for IsMapOnSurface)}}{86}{subsection.11.3.10}%
+\contentsline {subsection}{\numberline {11.3.11}\textcolor {Chapter }{Angle (for IsMapOnSurface)}}{86}{subsection.11.3.11}%
+\contentsline {subsection}{\numberline {11.3.12}\textcolor {Chapter }{Gothic (for IsMapOnSurface)}}{86}{subsection.11.3.12}%
+\contentsline {section}{\numberline {11.4}\textcolor {Chapter }{Conway polyhedron operator notation}}{86}{section.11.4}%
+\contentsline {subsection}{\numberline {11.4.1}\textcolor {Chapter }{Reflection (for IsManiplex)}}{87}{subsection.11.4.1}%
+\contentsline {subsection}{\numberline {11.4.2}\textcolor {Chapter }{Kis (for IsMapOnSurface)}}{87}{subsection.11.4.2}%
+\contentsline {subsection}{\numberline {11.4.3}\textcolor {Chapter }{Needle (for IsMapOnSurface)}}{87}{subsection.11.4.3}%
+\contentsline {subsection}{\numberline {11.4.4}\textcolor {Chapter }{Zip (for IsMapOnSurface)}}{87}{subsection.11.4.4}%
+\contentsline {subsection}{\numberline {11.4.5}\textcolor {Chapter }{Ortho (for IsMapOnSurface)}}{88}{subsection.11.4.5}%
+\contentsline {subsection}{\numberline {11.4.6}\textcolor {Chapter }{Expand (for IsMapOnSurface)}}{88}{subsection.11.4.6}%
+\contentsline {subsection}{\numberline {11.4.7}\textcolor {Chapter }{Gyro (for IsMapOnSurface)}}{88}{subsection.11.4.7}%
+\contentsline {subsection}{\numberline {11.4.8}\textcolor {Chapter }{Meta (for IsMapOnSurface)}}{88}{subsection.11.4.8}%
+\contentsline {subsection}{\numberline {11.4.9}\textcolor {Chapter }{Bevel (for IsMapOnSurface)}}{88}{subsection.11.4.9}%
+\contentsline {section}{\numberline {11.5}\textcolor {Chapter }{Extended operations}}{89}{section.11.5}%
+\contentsline {subsection}{\numberline {11.5.1}\textcolor {Chapter }{Subdivide (for IsMapOnSurface)}}{89}{subsection.11.5.1}%
+\contentsline {subsection}{\numberline {11.5.2}\textcolor {Chapter }{Propeller (for IsMapOnSurface)}}{89}{subsection.11.5.2}%
+\contentsline {subsection}{\numberline {11.5.3}\textcolor {Chapter }{Loft (for IsMapOnSurface)}}{89}{subsection.11.5.3}%
+\contentsline {subsection}{\numberline {11.5.4}\textcolor {Chapter }{Quinto (for IsMapOnSurface)}}{89}{subsection.11.5.4}%
+\contentsline {subsection}{\numberline {11.5.5}\textcolor {Chapter }{JoinLace (for IsMapOnSurface)}}{90}{subsection.11.5.5}%
+\contentsline {subsection}{\numberline {11.5.6}\textcolor {Chapter }{Lace (for IsMapOnSurface)}}{90}{subsection.11.5.6}%
+\contentsline {subsection}{\numberline {11.5.7}\textcolor {Chapter }{Stake (for IsMapOnSurface)}}{90}{subsection.11.5.7}%
+\contentsline {subsection}{\numberline {11.5.8}\textcolor {Chapter }{Whirl (for IsMapOnSurface)}}{90}{subsection.11.5.8}%
+\contentsline {subsection}{\numberline {11.5.9}\textcolor {Chapter }{Volute (for IsMapOnSurface)}}{90}{subsection.11.5.9}%
+\contentsline {subsection}{\numberline {11.5.10}\textcolor {Chapter }{JoinKisKis (for IsMapOnSurface)}}{91}{subsection.11.5.10}%
+\contentsline {subsection}{\numberline {11.5.11}\textcolor {Chapter }{Cross (for IsMapOnSurface)}}{91}{subsection.11.5.11}%
+\contentsline {chapter}{\numberline {12}\textcolor {Chapter }{Posets}}{92}{chapter.12}%
+\contentsline {section}{\numberline {12.1}\textcolor {Chapter }{Poset constructors}}{92}{section.12.1}%
+\contentsline {subsection}{\numberline {12.1.1}\textcolor {Chapter }{PosetFromFaceListOfFlags (for IsList)}}{92}{subsection.12.1.1}%
+\contentsline {subsection}{\numberline {12.1.2}\textcolor {Chapter }{PosetFromConnectionGroup (for IsPermGroup)}}{93}{subsection.12.1.2}%
+\contentsline {subsection}{\numberline {12.1.3}\textcolor {Chapter }{PosetFromManiplex (for IsManiplex)}}{93}{subsection.12.1.3}%
+\contentsline {subsection}{\numberline {12.1.4}\textcolor {Chapter }{PosetFromPartialOrder (for IsBinaryRelation)}}{93}{subsection.12.1.4}%
+\contentsline {subsection}{\numberline {12.1.5}\textcolor {Chapter }{PosetFromAtomicList (for IsList)}}{94}{subsection.12.1.5}%
+\contentsline {subsection}{\numberline {12.1.6}\textcolor {Chapter }{PosetFromElements (for IsList,IsFunction)}}{94}{subsection.12.1.6}%
+\contentsline {subsection}{\numberline {12.1.7}\textcolor {Chapter }{PosetFromSuccessorList (for IsList)}}{95}{subsection.12.1.7}%
+\contentsline {subsection}{\numberline {12.1.8}\textcolor {Chapter }{Helper functions for special partial orders}}{95}{subsection.12.1.8}%
+\contentsline {subsection}{\numberline {12.1.9}\textcolor {Chapter }{DualPoset (for IsPoset)}}{95}{subsection.12.1.9}%
+\contentsline {subsection}{\numberline {12.1.10}\textcolor {Chapter }{Section (for IsFace, IsFace, IsPoset)}}{96}{subsection.12.1.10}%
+\contentsline {subsection}{\numberline {12.1.11}\textcolor {Chapter }{Cleaving polytopes}}{96}{subsection.12.1.11}%
+\contentsline {section}{\numberline {12.2}\textcolor {Chapter }{Poset attributes}}{96}{section.12.2}%
+\contentsline {subsection}{\numberline {12.2.1}\textcolor {Chapter }{MaximalChains (for IsPoset)}}{96}{subsection.12.2.1}%
+\contentsline {subsection}{\numberline {12.2.2}\textcolor {Chapter }{RankPoset (for IsPoset)}}{97}{subsection.12.2.2}%
+\contentsline {subsection}{\numberline {12.2.3}\textcolor {Chapter }{ElementsList (for IsPoset)}}{97}{subsection.12.2.3}%
+\contentsline {subsection}{\numberline {12.2.4}\textcolor {Chapter }{OrderingFunction (for IsPoset)}}{97}{subsection.12.2.4}%
+\contentsline {subsection}{\numberline {12.2.5}\textcolor {Chapter }{IsFlaggable (for IsPoset)}}{97}{subsection.12.2.5}%
+\contentsline {subsection}{\numberline {12.2.6}\textcolor {Chapter }{IsAtomic (for IsPoset)}}{98}{subsection.12.2.6}%
+\contentsline {subsection}{\numberline {12.2.7}\textcolor {Chapter }{IsCoatomic (for IsPoset)}}{98}{subsection.12.2.7}%
+\contentsline {subsection}{\numberline {12.2.8}\textcolor {Chapter }{PartialOrder (for IsPoset)}}{98}{subsection.12.2.8}%
+\contentsline {subsection}{\numberline {12.2.9}\textcolor {Chapter }{Lattices}}{98}{subsection.12.2.9}%
+\contentsline {subsection}{\numberline {12.2.10}\textcolor {Chapter }{ListIsP1Poset (for IsList)}}{99}{subsection.12.2.10}%
+\contentsline {subsection}{\numberline {12.2.11}\textcolor {Chapter }{IsP1 (for IsPoset)}}{99}{subsection.12.2.11}%
+\contentsline {subsection}{\numberline {12.2.12}\textcolor {Chapter }{IsP2 (for IsPoset)}}{99}{subsection.12.2.12}%
+\contentsline {subsection}{\numberline {12.2.13}\textcolor {Chapter }{IsP3 (for IsPoset)}}{100}{subsection.12.2.13}%
+\contentsline {subsection}{\numberline {12.2.14}\textcolor {Chapter }{IsFlagConnected (for IsPoset)}}{100}{subsection.12.2.14}%
+\contentsline {subsection}{\numberline {12.2.15}\textcolor {Chapter }{IsP4 (for IsPoset)}}{100}{subsection.12.2.15}%
+\contentsline {subsection}{\numberline {12.2.16}\textcolor {Chapter }{IsPolytope (for IsPoset)}}{100}{subsection.12.2.16}%
+\contentsline {subsection}{\numberline {12.2.17}\textcolor {Chapter }{IsPrePolytope (for IsPoset)}}{101}{subsection.12.2.17}%
+\contentsline {subsection}{\numberline {12.2.18}\textcolor {Chapter }{IsSelfDual (for IsPoset)}}{101}{subsection.12.2.18}%
+\contentsline {section}{\numberline {12.3}\textcolor {Chapter }{Working with posets}}{101}{section.12.3}%
+\contentsline {subsection}{\numberline {12.3.1}\textcolor {Chapter }{IsIsomorphicPoset (for IsPoset,IsPoset)}}{101}{subsection.12.3.1}%
+\contentsline {subsection}{\numberline {12.3.2}\textcolor {Chapter }{PosetIsomorphism (for IsPoset,IsPoset)}}{101}{subsection.12.3.2}%
+\contentsline {subsection}{\numberline {12.3.3}\textcolor {Chapter }{FlagsAsFlagListFaces (for IsPoset)}}{102}{subsection.12.3.3}%
+\contentsline {subsection}{\numberline {12.3.4}\textcolor {Chapter }{RankedFaceListOfPoset (for IsPoset)}}{102}{subsection.12.3.4}%
+\contentsline {subsection}{\numberline {12.3.5}\textcolor {Chapter }{AdjacentFlag (for IsPosetOfFlags,IsList,IsInt)}}{102}{subsection.12.3.5}%
+\contentsline {subsection}{\numberline {12.3.6}\textcolor {Chapter }{AdjacentFlags (for IsPoset,IsList,IsInt)}}{102}{subsection.12.3.6}%
+\contentsline {subsection}{\numberline {12.3.7}\textcolor {Chapter }{EqualChains (for IsList,IsList)}}{102}{subsection.12.3.7}%
+\contentsline {subsection}{\numberline {12.3.8}\textcolor {Chapter }{ConnectionGeneratorOfPoset (for IsPoset,IsInt)}}{102}{subsection.12.3.8}%
+\contentsline {subsection}{\numberline {12.3.9}\textcolor {Chapter }{ConnectionGroup (for IsPoset)}}{103}{subsection.12.3.9}%
+\contentsline {subsection}{\numberline {12.3.10}\textcolor {Chapter }{AutomorphismGroup (for IsPoset)}}{103}{subsection.12.3.10}%
+\contentsline {subsection}{\numberline {12.3.11}\textcolor {Chapter }{AutomorphismGroupOnElements (for IsPoset)}}{103}{subsection.12.3.11}%
+\contentsline {subsection}{\numberline {12.3.12}\textcolor {Chapter }{AutomorphismGroupOnChains (for IsPoset, IsCollection)}}{103}{subsection.12.3.12}%
+\contentsline {subsection}{\numberline {12.3.13}\textcolor {Chapter }{AutomorphismGroupOnIFaces (for IsPoset, IsInt)}}{103}{subsection.12.3.13}%
+\contentsline {subsection}{\numberline {12.3.14}\textcolor {Chapter }{AutomorphismGroupOnFacets (for IsPoset)}}{103}{subsection.12.3.14}%
+\contentsline {subsection}{\numberline {12.3.15}\textcolor {Chapter }{AutomorphismGroupOnEdges (for IsPoset)}}{103}{subsection.12.3.15}%
+\contentsline {subsection}{\numberline {12.3.16}\textcolor {Chapter }{AutomorphismGroupOnVertices (for IsPoset)}}{104}{subsection.12.3.16}%
+\contentsline {subsection}{\numberline {12.3.17}\textcolor {Chapter }{RankPosetElements (for IsPoset)}}{104}{subsection.12.3.17}%
+\contentsline {subsection}{\numberline {12.3.18}\textcolor {Chapter }{HasseDiagramOfPoset (for IsPoset)}}{104}{subsection.12.3.18}%
+\contentsline {subsection}{\numberline {12.3.19}\textcolor {Chapter }{AsPosetOfAtoms (for IsPoset)}}{104}{subsection.12.3.19}%
+\contentsline {subsection}{\numberline {12.3.20}\textcolor {Chapter }{Max/min faces}}{104}{subsection.12.3.20}%
+\contentsline {section}{\numberline {12.4}\textcolor {Chapter }{Element constructors}}{104}{section.12.4}%
+\contentsline {subsection}{\numberline {12.4.1}\textcolor {Chapter }{PosetElementWithOrder (for IsObject,IsFunction)}}{104}{subsection.12.4.1}%
+\contentsline {subsection}{\numberline {12.4.2}\textcolor {Chapter }{PosetElementFromListOfFlags (for IsList,IsPoset,IsInt)}}{105}{subsection.12.4.2}%
+\contentsline {subsection}{\numberline {12.4.3}\textcolor {Chapter }{PosetElementFromAtomList (for IsList)}}{105}{subsection.12.4.3}%
+\contentsline {subsection}{\numberline {12.4.4}\textcolor {Chapter }{PosetElementFromIndex (for IsObject)}}{105}{subsection.12.4.4}%
+\contentsline {subsection}{\numberline {12.4.5}\textcolor {Chapter }{PosetElementWithPartialOrder (for IsObject, IsBinaryRelation)}}{105}{subsection.12.4.5}%
+\contentsline {subsection}{\numberline {12.4.6}\textcolor {Chapter }{RanksInPosets (for IsPosetElement)}}{105}{subsection.12.4.6}%
+\contentsline {subsection}{\numberline {12.4.7}\textcolor {Chapter }{AddRanksInPosets (for IsPosetElement,IsPoset,IsInt)}}{105}{subsection.12.4.7}%
+\contentsline {subsection}{\numberline {12.4.8}\textcolor {Chapter }{FlagList (for IsPosetElement)}}{105}{subsection.12.4.8}%
+\contentsline {subsection}{\numberline {12.4.9}\textcolor {Chapter }{AtomList (for IsPosetElement)}}{106}{subsection.12.4.9}%
+\contentsline {section}{\numberline {12.5}\textcolor {Chapter }{Element operations}}{106}{section.12.5}%
+\contentsline {subsection}{\numberline {12.5.1}\textcolor {Chapter }{RankInPoset (for IsPosetElement,IsPoset)}}{106}{subsection.12.5.1}%
+\contentsline {subsection}{\numberline {12.5.2}\textcolor {Chapter }{IsSubface (for IsFace,IsFace,IsPoset)}}{106}{subsection.12.5.2}%
+\contentsline {subsection}{\numberline {12.5.3}\textcolor {Chapter }{IsEqualFaces (for IsFace, IsFace, IsPoset)}}{106}{subsection.12.5.3}%
+\contentsline {subsection}{\numberline {12.5.4}\textcolor {Chapter }{AreIncidentElements (for IsObject,IsObject)}}{106}{subsection.12.5.4}%
+\contentsline {subsection}{\numberline {12.5.5}\textcolor {Chapter }{Meet (for IsFace, IsFace, IsPoset)}}{106}{subsection.12.5.5}%
+\contentsline {subsection}{\numberline {12.5.6}\textcolor {Chapter }{Join (for IsFace, IsFace, IsPoset)}}{107}{subsection.12.5.6}%
+\contentsline {section}{\numberline {12.6}\textcolor {Chapter }{Product operations}}{107}{section.12.6}%
+\contentsline {subsection}{\numberline {12.6.1}\textcolor {Chapter }{JoinProduct (for IsPoset,IsPoset)}}{107}{subsection.12.6.1}%
+\contentsline {subsection}{\numberline {12.6.2}\textcolor {Chapter }{CartesianProduct (for IsPoset,IsPoset)}}{107}{subsection.12.6.2}%
+\contentsline {subsection}{\numberline {12.6.3}\textcolor {Chapter }{DirectSumOfPosets (for IsPoset,IsPoset)}}{108}{subsection.12.6.3}%
+\contentsline {subsection}{\numberline {12.6.4}\textcolor {Chapter }{TopologicalProduct (for IsPoset,IsPoset)}}{108}{subsection.12.6.4}%
+\contentsline {subsection}{\numberline {12.6.5}\textcolor {Chapter }{Antiprism (for IsPoset)}}{108}{subsection.12.6.5}%
+\contentsline {chapter}{\numberline {13}\textcolor {Chapter }{Graphs for Maniplexes}}{110}{chapter.13}%
+\contentsline {section}{\numberline {13.1}\textcolor {Chapter }{Graph families}}{110}{section.13.1}%
+\contentsline {subsection}{\numberline {13.1.1}\textcolor {Chapter }{HeawoodGraph}}{110}{subsection.13.1.1}%
+\contentsline {subsection}{\numberline {13.1.2}\textcolor {Chapter }{PetersenGraph}}{110}{subsection.13.1.2}%
+\contentsline {subsection}{\numberline {13.1.3}\textcolor {Chapter }{CirculantGraph (for IsInt,IsList)}}{110}{subsection.13.1.3}%
+\contentsline {subsection}{\numberline {13.1.4}\textcolor {Chapter }{CompleteBipartiteGraph (for IsInt,IsInt)}}{111}{subsection.13.1.4}%
+\contentsline {section}{\numberline {13.2}\textcolor {Chapter }{Graph constructors for maniplexes}}{111}{section.13.2}%
+\contentsline {subsection}{\numberline {13.2.1}\textcolor {Chapter }{DirectedGraphFromListOfEdges (for IsList,IsList)}}{111}{subsection.13.2.1}%
+\contentsline {subsection}{\numberline {13.2.2}\textcolor {Chapter }{GraphFromListOfEdges (for IsList,IsList)}}{111}{subsection.13.2.2}%
+\contentsline {subsection}{\numberline {13.2.3}\textcolor {Chapter }{UnlabeledFlagGraph (for IsGroup)}}{112}{subsection.13.2.3}%
+\contentsline {subsection}{\numberline {13.2.4}\textcolor {Chapter }{UnlabeledFlagGraph (for IsPremaniplex)}}{112}{subsection.13.2.4}%
+\contentsline {subsection}{\numberline {13.2.5}\textcolor {Chapter }{FlagGraphWithLabels (for IsGroup)}}{112}{subsection.13.2.5}%
+\contentsline {subsection}{\numberline {13.2.6}\textcolor {Chapter }{FlagGraphWithLabels (for IsPremaniplex)}}{113}{subsection.13.2.6}%
+\contentsline {subsection}{\numberline {13.2.7}\textcolor {Chapter }{LayerGraph (for IsGroup, IsInt, IsInt)}}{113}{subsection.13.2.7}%
+\contentsline {subsection}{\numberline {13.2.8}\textcolor {Chapter }{LayerGraph (for IsPremaniplex, IsInt, IsInt)}}{113}{subsection.13.2.8}%
+\contentsline {subsection}{\numberline {13.2.9}\textcolor {Chapter }{Skeleton (for IsPremaniplex)}}{114}{subsection.13.2.9}%
+\contentsline {subsection}{\numberline {13.2.10}\textcolor {Chapter }{CoSkeleton (for IsPremaniplex)}}{114}{subsection.13.2.10}%
+\contentsline {subsection}{\numberline {13.2.11}\textcolor {Chapter }{SkeletonEdges (for IsPremaniplex)}}{114}{subsection.13.2.11}%
+\contentsline {subsection}{\numberline {13.2.12}\textcolor {Chapter }{SkeletonEdges (for IsGroup)}}{115}{subsection.13.2.12}%
+\contentsline {subsection}{\numberline {13.2.13}\textcolor {Chapter }{CoSkeletonEdges (for IsPremaniplex)}}{115}{subsection.13.2.13}%
+\contentsline {subsection}{\numberline {13.2.14}\textcolor {Chapter }{CoSkeletonEdges (for IsGroup)}}{116}{subsection.13.2.14}%
+\contentsline {subsection}{\numberline {13.2.15}\textcolor {Chapter }{Hasse (for IsManiplex)}}{116}{subsection.13.2.15}%
+\contentsline {subsection}{\numberline {13.2.16}\textcolor {Chapter }{QuotientByLabel (for IsObject,IsList, IsList, IsList)}}{116}{subsection.13.2.16}%
+\contentsline {subsection}{\numberline {13.2.17}\textcolor {Chapter }{EdgeLabeledGraphFromEdges (for IsList, IsList,IsList)}}{117}{subsection.13.2.17}%
+\contentsline {subsection}{\numberline {13.2.18}\textcolor {Chapter }{EdgeLabeledGraphFromLabeledEdges (for IsList)}}{117}{subsection.13.2.18}%
+\contentsline {subsection}{\numberline {13.2.19}\textcolor {Chapter }{FlagGraph (for IsGroup)}}{117}{subsection.13.2.19}%
+\contentsline {subsection}{\numberline {13.2.20}\textcolor {Chapter }{FlagGraph (for IsPremaniplex)}}{118}{subsection.13.2.20}%
+\contentsline {subsection}{\numberline {13.2.21}\textcolor {Chapter }{UnlabeledSimpleGraph (for IsEdgeLabeledGraph)}}{118}{subsection.13.2.21}%
+\contentsline {subsection}{\numberline {13.2.22}\textcolor {Chapter }{EdgeLabelPreservingAutomorphismGroup (for IsEdgeLabeledGraph)}}{118}{subsection.13.2.22}%
+\contentsline {subsection}{\numberline {13.2.23}\textcolor {Chapter }{Simple (for IsEdgeLabeledGraph)}}{118}{subsection.13.2.23}%
+\contentsline {subsection}{\numberline {13.2.24}\textcolor {Chapter }{ConnectedComponents (for IsEdgeLabeledGraph, IsList)}}{119}{subsection.13.2.24}%
+\contentsline {subsection}{\numberline {13.2.25}\textcolor {Chapter }{ConnectedComponents (for IsEdgeLabeledGraph)}}{119}{subsection.13.2.25}%
+\contentsline {subsection}{\numberline {13.2.26}\textcolor {Chapter }{PRGraph (for IsGroup)}}{119}{subsection.13.2.26}%
+\contentsline {subsection}{\numberline {13.2.27}\textcolor {Chapter }{CPRGraphFromGroups (for IsGroup,IsGroup)}}{120}{subsection.13.2.27}%
+\contentsline {subsection}{\numberline {13.2.28}\textcolor {Chapter }{AdjacentVertices (for IsEdgeLabeledGraph, IsObject)}}{120}{subsection.13.2.28}%
+\contentsline {subsection}{\numberline {13.2.29}\textcolor {Chapter }{LabeledAdjacentVertices (for IsEdgeLabeledGraph, IsObject)}}{120}{subsection.13.2.29}%
+\contentsline {subsection}{\numberline {13.2.30}\textcolor {Chapter }{SemiEdges (for IsEdgeLabeledGraph)}}{120}{subsection.13.2.30}%
+\contentsline {subsection}{\numberline {13.2.31}\textcolor {Chapter }{LabeledSemiEdges (for IsEdgeLabeledGraph)}}{121}{subsection.13.2.31}%
+\contentsline {subsection}{\numberline {13.2.32}\textcolor {Chapter }{LabeledDarts (for IsEdgeLabeledGraph)}}{121}{subsection.13.2.32}%
+\contentsline {subsection}{\numberline {13.2.33}\textcolor {Chapter }{DerivedGraph (for IsList,IsList,IsList)}}{121}{subsection.13.2.33}%
+\contentsline {subsection}{\numberline {13.2.34}\textcolor {Chapter }{ViewGraph (for IsObject, IsString)}}{121}{subsection.13.2.34}%
+\contentsline {subsection}{\numberline {13.2.35}\textcolor {Chapter }{ConnectionGroup (for IsEdgeLabeledGraph)}}{122}{subsection.13.2.35}%
+\contentsline {subsection}{\numberline {13.2.36}\textcolor {Chapter }{LabeledDarts (for IsPremaniplex)}}{122}{subsection.13.2.36}%
+\contentsline {subsection}{\numberline {13.2.37}\textcolor {Chapter }{LabeledDart (for IsPremaniplex, IsInt,IsInt)}}{122}{subsection.13.2.37}%
+\contentsline {chapter}{\numberline {14}\textcolor {Chapter }{Voltage Graphs and Operations}}{123}{chapter.14}%
+\contentsline {section}{\numberline {14.1}\textcolor {Chapter }{Voltage Operator}}{123}{section.14.1}%
+\contentsline {subsection}{\numberline {14.1.1}\textcolor {Chapter }{VoltageOperator (for IsList, IsString,IsEdgeLabeledGraph)}}{123}{subsection.14.1.1}%
+\contentsline {subsection}{\numberline {14.1.2}\textcolor {Chapter }{AdmissiblePerms (for IsInt, IsList)}}{123}{subsection.14.1.2}%
+\contentsline {subsection}{\numberline {14.1.3}\textcolor {Chapter }{WythoffSTG (for IsInt, IsList)}}{124}{subsection.14.1.3}%
+\contentsline {subsection}{\numberline {14.1.4}\textcolor {Chapter }{WythoffLabeledEdges (for IsInt, IsList)}}{124}{subsection.14.1.4}%
+\contentsline {subsection}{\numberline {14.1.5}\textcolor {Chapter }{Wythoffian (for IsList, IsManiplex)}}{124}{subsection.14.1.5}%
+\contentsline {subsection}{\numberline {14.1.6}\textcolor {Chapter }{VoltageGraph (for IsGroup,IsList,IsList)}}{125}{subsection.14.1.6}%
+\contentsline {subsection}{\numberline {14.1.7}\textcolor {Chapter }{VoltageGraph (for IsGroup,IsPremaniplex,IsList)}}{125}{subsection.14.1.7}%
+\contentsline {subsection}{\numberline {14.1.8}\textcolor {Chapter }{VoltageGraph (for IsGroup,IsPremaniplex)}}{125}{subsection.14.1.8}%
+\contentsline {subsection}{\numberline {14.1.9}\textcolor {Chapter }{ChangeVoltage (for IsVoltageGraph,IsList, IsObject)}}{126}{subsection.14.1.9}%
+\contentsline {subsection}{\numberline {14.1.10}\textcolor {Chapter }{ChangeVoltage (for IsVoltageGraph,IsInt,IsInt, IsObject)}}{126}{subsection.14.1.10}%
+\contentsline {subsection}{\numberline {14.1.11}\textcolor {Chapter }{DerivedGraph (for IsVoltageGraph)}}{126}{subsection.14.1.11}%
+\contentsline {subsection}{\numberline {14.1.12}\textcolor {Chapter }{VoltageOperator (for IsVoltageGraph, IsManiplex)}}{127}{subsection.14.1.12}%
+\contentsline {subsection}{\numberline {14.1.13}\textcolor {Chapter }{VoltageOperator (for IsVoltageGraph,IsEdgeLabeledGraph)}}{127}{subsection.14.1.13}%
+\contentsline {subsection}{\numberline {14.1.14}\textcolor {Chapter }{VoltageGroup (for IsVoltageGraph)}}{127}{subsection.14.1.14}%
+\contentsline {subsection}{\numberline {14.1.15}\textcolor {Chapter }{LabeledDarts (for IsVoltageGraph)}}{128}{subsection.14.1.15}%
+\contentsline {subsection}{\numberline {14.1.16}\textcolor {Chapter }{Voltages (for IsVoltageGraph)}}{128}{subsection.14.1.16}%
+\contentsline {subsection}{\numberline {14.1.17}\textcolor {Chapter }{Premaniplex (for IsVoltageGraph)}}{128}{subsection.14.1.17}%
+\contentsline {chapter}{\numberline {15}\textcolor {Chapter }{Databases}}{129}{chapter.15}%
+\contentsline {section}{\numberline {15.1}\textcolor {Chapter }{Regular polyhedra}}{129}{section.15.1}%
+\contentsline {subsection}{\numberline {15.1.1}\textcolor {Chapter }{WriteManiplexesToFile}}{129}{subsection.15.1.1}%
+\contentsline {subsection}{\numberline {15.1.2}\textcolor {Chapter }{AppendManiplexesToFile}}{129}{subsection.15.1.2}%
+\contentsline {subsection}{\numberline {15.1.3}\textcolor {Chapter }{ManiplexesFromFile}}{129}{subsection.15.1.3}%
+\contentsline {subsection}{\numberline {15.1.4}\textcolor {Chapter }{DegeneratePolyhedra}}{130}{subsection.15.1.4}%
+\contentsline {subsection}{\numberline {15.1.5}\textcolor {Chapter }{FlatRegularPolyhedra}}{130}{subsection.15.1.5}%
+\contentsline {subsection}{\numberline {15.1.6}\textcolor {Chapter }{RegularToroidalPolyhedra44}}{130}{subsection.15.1.6}%
+\contentsline {subsection}{\numberline {15.1.7}\textcolor {Chapter }{RegularToroidalPolyhedra36}}{131}{subsection.15.1.7}%
+\contentsline {subsection}{\numberline {15.1.8}\textcolor {Chapter }{SmallRegularPolyhedraFromFile}}{131}{subsection.15.1.8}%
+\contentsline {subsection}{\numberline {15.1.9}\textcolor {Chapter }{SmallRegularPolyhedra}}{131}{subsection.15.1.9}%
+\contentsline {subsection}{\numberline {15.1.10}\textcolor {Chapter }{SmallDegenerateRegular4Polytopes}}{131}{subsection.15.1.10}%
+\contentsline {subsection}{\numberline {15.1.11}\textcolor {Chapter }{SmallRegular4Polytopes}}{132}{subsection.15.1.11}%
+\contentsline {subsection}{\numberline {15.1.12}\textcolor {Chapter }{SmallChiralPolyhedra}}{132}{subsection.15.1.12}%
+\contentsline {subsection}{\numberline {15.1.13}\textcolor {Chapter }{SmallChiral4Polytopes}}{132}{subsection.15.1.13}%
+\contentsline {subsection}{\numberline {15.1.14}\textcolor {Chapter }{SmallReflexible3Maniplexes}}{132}{subsection.15.1.14}%
+\contentsline {subsection}{\numberline {15.1.15}\textcolor {Chapter }{SmallChiral3Maniplexes}}{133}{subsection.15.1.15}%
+\contentsline {subsection}{\numberline {15.1.16}\textcolor {Chapter }{SmallReflexibleManiplexes}}{133}{subsection.15.1.16}%
+\contentsline {subsection}{\numberline {15.1.17}\textcolor {Chapter }{SmallTwoOrbitPolyhedra}}{133}{subsection.15.1.17}%
+\contentsline {section}{\numberline {15.2}\textcolor {Chapter }{System internal representations}}{133}{section.15.2}%
+\contentsline {subsection}{\numberline {15.2.1}\textcolor {Chapter }{DatabaseString (for IsManiplex)}}{133}{subsection.15.2.1}%
+\contentsline {subsection}{\numberline {15.2.2}\textcolor {Chapter }{ManiplexFromDatabaseString (for IsString)}}{134}{subsection.15.2.2}%
+\contentsline {subsection}{\numberline {15.2.3}\textcolor {Chapter }{InterpolatedString (for IsString)}}{134}{subsection.15.2.3}%
+\contentsline {subsection}{\numberline {15.2.4}\textcolor {Chapter }{PremaniplexAttrStringOrEmpty (for IsPremaniplex,IsString)}}{134}{subsection.15.2.4}%
+\contentsline {chapter}{\numberline {16}\textcolor {Chapter }{Utility Functions}}{135}{chapter.16}%
+\contentsline {section}{\numberline {16.1}\textcolor {Chapter }{System}}{135}{section.16.1}%
+\contentsline {subsection}{\numberline {16.1.1}\textcolor {Chapter }{InfoRamp}}{135}{subsection.16.1.1}%
+\contentsline {subsection}{\numberline {16.1.2}\textcolor {Chapter }{RampPath}}{135}{subsection.16.1.2}%
+\contentsline {subsection}{\numberline {16.1.3}\textcolor {Chapter }{RampDataPath}}{135}{subsection.16.1.3}%
+\contentsline {subsection}{\numberline {16.1.4}\textcolor {Chapter }{LoadRamp}}{135}{subsection.16.1.4}%
+\contentsline {subsection}{\numberline {16.1.5}\textcolor {Chapter }{TestRamp}}{136}{subsection.16.1.5}%
+\contentsline {subsection}{\numberline {16.1.6}\textcolor {Chapter }{TEST{\textunderscore }RAMP}}{136}{subsection.16.1.6}%
+\contentsline {subsection}{\numberline {16.1.7}\textcolor {Chapter }{DocRamp}}{136}{subsection.16.1.7}%
+\contentsline {section}{\numberline {16.2}\textcolor {Chapter }{Polytopes}}{136}{section.16.2}%
+\contentsline {subsection}{\numberline {16.2.1}\textcolor {Chapter }{AbstractPolytope}}{136}{subsection.16.2.1}%
+\contentsline {subsection}{\numberline {16.2.2}\textcolor {Chapter }{AbstractRegularPolytope}}{136}{subsection.16.2.2}%
+\contentsline {subsection}{\numberline {16.2.3}\textcolor {Chapter }{AbstractRotaryPolytope}}{137}{subsection.16.2.3}%
+\contentsline {section}{\numberline {16.3}\textcolor {Chapter }{Permutations}}{137}{section.16.3}%
+\contentsline {subsection}{\numberline {16.3.1}\textcolor {Chapter }{TranslatePerm}}{137}{subsection.16.3.1}%
+\contentsline {subsection}{\numberline {16.3.2}\textcolor {Chapter }{MultPerm}}{137}{subsection.16.3.2}%
+\contentsline {subsection}{\numberline {16.3.3}\textcolor {Chapter }{InvolutionListList}}{137}{subsection.16.3.3}%
+\contentsline {subsection}{\numberline {16.3.4}\textcolor {Chapter }{PermFromRange (for IsPerm, IsPerm, IsPerm)}}{138}{subsection.16.3.4}%
+\contentsline {section}{\numberline {16.4}\textcolor {Chapter }{Words on relations}}{138}{section.16.4}%
+\contentsline {subsection}{\numberline {16.4.1}\textcolor {Chapter }{ParseGgiRels}}{138}{subsection.16.4.1}%
+\contentsline {subsection}{\numberline {16.4.2}\textcolor {Chapter }{ParseRotGpRels}}{138}{subsection.16.4.2}%
+\contentsline {subsection}{\numberline {16.4.3}\textcolor {Chapter }{StandardizeSggi}}{139}{subsection.16.4.3}%
+\contentsline {subsection}{\numberline {16.4.4}\textcolor {Chapter }{AddOrAppend}}{139}{subsection.16.4.4}%
+\contentsline {subsection}{\numberline {16.4.5}\textcolor {Chapter }{WrappedPosetOperation}}{140}{subsection.16.4.5}%
+\contentsline {subsection}{\numberline {16.4.6}\textcolor {Chapter }{MarkAsPolytopal (for IsManiplex)}}{140}{subsection.16.4.6}%
+\contentsline {subsection}{\numberline {16.4.7}\textcolor {Chapter }{ReallyNaturalHomomorphismByNormalSubgroup (for IsGroup,IsGroup)}}{140}{subsection.16.4.7}%
+\contentsline {subsection}{\numberline {16.4.8}\textcolor {Chapter }{ActionByGenerators}}{140}{subsection.16.4.8}%
+\contentsline {subsection}{\numberline {16.4.9}\textcolor {Chapter }{ActionOnBlocks}}{140}{subsection.16.4.9}%
+\contentsline {subsection}{\numberline {16.4.10}\textcolor {Chapter }{VerifyProperties}}{141}{subsection.16.4.10}%
+\contentsline {section}{\numberline {16.5}\textcolor {Chapter }{Miscellaneous}}{141}{section.16.5}%
+\contentsline {subsection}{\numberline {16.5.1}\textcolor {Chapter }{XORLists (for IsList,IsList)}}{141}{subsection.16.5.1}%
+\contentsline {subsection}{\numberline {16.5.2}\textcolor {Chapter }{ConvertToBinaryList (for IsInt,IsInt)}}{141}{subsection.16.5.2}%
+\contentsline {subsection}{\numberline {16.5.3}\textcolor {Chapter }{BinaryListToInteger (for IsList)}}{141}{subsection.16.5.3}%
+\contentsline {subsection}{\numberline {16.5.4}\textcolor {Chapter }{CtoL (for IsInt,IsInt,IsInt,IsInt)}}{142}{subsection.16.5.4}%
+\contentsline {subsection}{\numberline {16.5.5}\textcolor {Chapter }{LtoC (for IsInt,IsInt,IsInt)}}{142}{subsection.16.5.5}%
+\contentsline {chapter}{\numberline {17}\textcolor {Chapter }{Synonyms for Commands}}{143}{chapter.17}%
+\contentsline {chapter}{\numberline {18}\textcolor {Chapter }{Hartley atlas}}{144}{chapter.18}%
+\contentsline {section}{\numberline {18.1}\textcolor {Chapter }{Hartley atlas}}{144}{section.18.1}%
+\contentsline {subsection}{\numberline {18.1.1}\textcolor {Chapter }{LoadHartleyAtlas}}{144}{subsection.18.1.1}%
+\contentsline {subsection}{\numberline {18.1.2}\textcolor {Chapter }{HartleyIds}}{144}{subsection.18.1.2}%
+\contentsline {subsection}{\numberline {18.1.3}\textcolor {Chapter }{HartleyGroup}}{144}{subsection.18.1.3}%
+\contentsline {subsection}{\numberline {18.1.4}\textcolor {Chapter }{HartleyFpGroup}}{145}{subsection.18.1.4}%
+\contentsline {subsection}{\numberline {18.1.5}\textcolor {Chapter }{HartleyManiplex}}{145}{subsection.18.1.5}%
+\contentsline {subsection}{\numberline {18.1.6}\textcolor {Chapter }{FindHartleyName}}{145}{subsection.18.1.6}%
+\contentsline {chapter}{References}{147}{chapter*.4}%
+\contentsline {chapter}{Index}{148}{section*.5}%

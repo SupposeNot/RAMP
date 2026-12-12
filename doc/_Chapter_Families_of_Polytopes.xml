@@ -16,12 +16,11 @@ Returns the universal 0-polytope.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:8-11-->
 <Example><![CDATA[
 gap> Rank(Vertex());
 0
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="Edge" />
@@ -32,12 +31,11 @@ Returns the universal 1-polytope.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:16-19-->
 <Example><![CDATA[
 gap> Rank(Edge());
 1
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="p" Name="Pgon" Label="for IsInt"/>
@@ -48,14 +46,13 @@ Returns the p-gon.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:25-30-->
 <Example><![CDATA[
 gap> Rank(Pgon(5));
 5
 gap> Facet(Pgon(5)) = Edge();
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n" Name="Cube" Label="for IsInt"/>
@@ -66,14 +63,13 @@ Returns the n-cube.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:36-41-->
 <Example><![CDATA[
 gap> Fvector(Cube(4));
 [ 16, 32, 24, 8 ]
 gap> Facet(Cube(5)) = Cube(4);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n" Name="HemiCube" Label="for IsInt"/>
@@ -84,14 +80,13 @@ Returns the n-hemi-cube, the quotient of the n-cube by central inversion.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:47-52-->
 <Example><![CDATA[
 gap> Fvector(HemiCube(4));
 [ 8, 16, 12, 4 ]
 gap> IsOrientable(HemiCube(3));
 false
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n" Name="CrossPolytope" Label="for IsInt"/>
@@ -102,14 +97,13 @@ Returns the n-cross-polytope.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:58-63-->
 <Example><![CDATA[
 gap> NumberOfVertices(CrossPolytope(5));
 10
 gap> Dual(CrossPolytope(4)) = Cube(4);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="Octahedron" />
@@ -120,12 +114,11 @@ Returns the octahedron (3-cross-polytope).
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:68-71-->
 <Example><![CDATA[
 gap> Octahedron() = CrossPolytope(3);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n" Name="HemiCrossPolytope" Label="for IsInt"/>
@@ -136,12 +129,11 @@ Returns the n-hemi-cross-polytope.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:77-80-->
 <Example><![CDATA[
 gap> NumberOfVertices(HemiCrossPolytope(5));
 5
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n" Name="Simplex" Label="for IsInt"/>
@@ -152,14 +144,13 @@ Returns the n-simplex.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:86-91-->
 <Example><![CDATA[
 gap> Fvector(Simplex(4));
 [ 5, 10, 10, 5 ]
 gap> Petrial(Simplex(3)) = HemiCube(3);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="Tetrahedron" />
@@ -170,12 +161,11 @@ Returns the tetrahedron (3-simplex).
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:96-99-->
 <Example><![CDATA[
 gap> Tetrahedron() = Simplex(3);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n" Name="CubicTiling" Label="for IsInt"/>
@@ -186,12 +176,11 @@ Returns the rank <Math>n+1</Math> polytope; the tiling of <Math>E^n</Math> by <M
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:105-108-->
 <Example><![CDATA[
 gap> SchlafliSymbol(CubicTiling(3));
 [ 4, 3, 4 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="Dodecahedron" />
@@ -202,12 +191,11 @@ Returns the dodecahedron, <Code>{5, 3}</Code>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:113-116-->
 <Example><![CDATA[
 gap> Dual(Dodecahedron());
 Icosahedron()
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="HemiDodecahedron" />
@@ -218,12 +206,11 @@ Returns the hemi-dodecahedron, <Code>{5, 3}_5</Code>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:121-124-->
 <Example><![CDATA[
 gap> Dual(HemiDodecahedron()) = HemiIcosahedron();
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="Icosahedron" />
@@ -234,12 +221,11 @@ Returns the icosahedron, <Code>{3, 5}</Code>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:129-132-->
 <Example><![CDATA[
 gap> Dual(Icosahedron());
 Dodecahedron()
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="HemiIcosahedron" />
@@ -250,12 +236,11 @@ Returns the hemi-icosahedron, <Code>{3, 5}_5</Code>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:137-140-->
 <Example><![CDATA[
 gap> Fvector(HemiIcosahedron());
 [ 6, 15, 10 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="SmallStellatedDodecahedron" />
@@ -266,14 +251,13 @@ Constructs the small stellated dodecahedron combinatorially. This is the same co
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:145-150-->
 <Example><![CDATA[
 gap> SmallStellatedDodecahedron() = GreatDodecahedron();
 true
 gap> Size(GreatDodecahedron());
 120
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="24Cell" />
@@ -284,12 +268,11 @@ Returns the 24-cell, <Code>{3, 4, 3}</Code>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:157-160-->
 <Example><![CDATA[
 gap> SchlafliSymbol(24Cell());
 [ 3, 4, 3 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="Hemi24Cell" />
@@ -300,14 +283,13 @@ Returns the hemi-24-cell, <Code>{3, 4, 3}_6</Code>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:165-170-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Hemi24Cell());
 [ 3, 4, 3 ]
 gap> Size(Hemi24Cell());
 576
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="120Cell" />
@@ -318,12 +300,44 @@ Returns the 120-cell, {5, 3, 3}.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:175-178-->
 <Example><![CDATA[
 gap> NumberOfIFaces(120Cell(), 3);
 120
 ]]></Example>
 
+<ManSection>
+  <Oper Arg="" Name="GreatStellated120Cell" />
+ <Returns>IsPolytope
+</Returns>
+ <Description>
+Returns the abstract great stellated 120-cell, of type <Code>{5, 3, 5}</Code> with 14400 flags. Geometrically its Schlaefli symbol is <Code>{5/2, 3, 5}</Code>. Its geometric dual, the grand 120-cell <Code>{5, 3, 5/2}</Code>, is combinatorially isomorphic to it, so <Code>Grand120Cell()</Code> is a synonym. The abstract polytope is self-dual, with dodecahedral facets and icosahedral vertex figures.
+ </Description>
+</ManSection>
+
+<!--AutoDocSource lib/families.gd:183-195-->
+<Example><![CDATA[
+gap> P := GreatStellated120Cell();;
+gap> Size(P);
+14400
+gap> Fvector(P);
+[ 120, 720, 720, 120 ]
+gap> SchlafliSymbol(P);
+[ 5, 3, 5 ]
+gap> IsSelfDual(P);
+true
+gap> P = Grand120Cell();
+true
+]]></Example>
+
+<ManSection>
+  <Func Arg="arg" Name="Grand120Cell" />
+ <Returns>IsPolytope
+</Returns>
+ <Description>
+Synonym for <Code>GreatStellated120Cell()</Code>. The two geometric duals define the same abstract polytope.
+ </Description>
+</ManSection>
 
 <ManSection>
   <Oper Arg="" Name="Hemi120Cell" />
@@ -334,12 +348,11 @@ Returns the hemi-120-cell, <Code>{5, 3, 3}_15</Code>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:204-207-->
 <Example><![CDATA[
 gap> NumberOfIFaces(Hemi120Cell(), 3);
 60
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="600Cell" />
@@ -350,12 +363,11 @@ Returns the 600-cell, <Code>{3, 3, 5}</Code>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:212-215-->
 <Example><![CDATA[
 gap> Dual(600Cell());
 120Cell()
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="Hemi600Cell" />
@@ -366,12 +378,11 @@ Returns the hemi-600-cell, <Code>{3, 3, 5}_15</Code>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:220-223-->
 <Example><![CDATA[
 gap> Dual(Hemi600Cell()) = Hemi120Cell();
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="BrucknerSphere" />
@@ -382,12 +393,11 @@ Returns Bruckner's sphere. This is non-convex simple 4-sphere. It was originally
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:228-231-->
 <Example><![CDATA[
 gap> IsLattice(BrucknerSphere());
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="p" Name="InternallySelfDualPolyhedron1" Label="for IsInt"/>
@@ -400,14 +410,13 @@ Constructs the internally self-dual polyhedron of type <Code>{p, p}</Code> descr
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:239-244-->
 <Example><![CDATA[
 gap> M := InternallySelfDualPolyhedron1(40);; SchlafliSymbol(M);
 [ 40, 40 ]
 gap> IsSelfDual(M);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="p, k" Name="InternallySelfDualPolyhedron2" Label="for IsInt, IsInt"/>
@@ -419,14 +428,13 @@ Constructs the internally self-dual polyhedron of type <Code>{p, p}</Code> descr
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:251-256-->
 <Example><![CDATA[
 gap> M := InternallySelfDualPolyhedron2(8,7);; SchlafliSymbol(M);
 [ 8, 8 ]
 gap> Size(M);
 116218388160
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="GrandAntiprism" />
@@ -437,12 +445,11 @@ Returns the Grand Antiprism.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:261-264-->
 <Example><![CDATA[
 gap> M := GrandAntiprism;; SchlafliSymbol(M);
 [ [ 3, 5 ], [ 3, 4 ], [ 4, 5 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n" Name="STG1" Label="for IsInt"/>
@@ -454,12 +461,11 @@ Builds the 1 flag premaniplex of rank <A>n</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:272-275-->
 <Example><![CDATA[
 gap> STG1(5);
 5-premaniplex with 1 flag
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n, I" Name="STG2" Label="for IsInt,IsList"/>
@@ -471,12 +477,11 @@ Builds the 2 flag premaniplex of rank <A>n</A> with semi-edges in <A>I</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:283-286-->
 <Example><![CDATA[
 gap> STG2(5,[2,4]);
 5-premaniplex with 2 flags
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n, i" Name="STG3" Label="for IsInt,IsInt"/>
@@ -487,12 +492,11 @@ Builds the 3 flag premaniplex of rank <A>n</A> described on Page 11 of Symmetry 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:293-296-->
 <Example><![CDATA[
 gap> STG3(5,2);
 5-premaniplex with 3 flags
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n, i, j" Name="STG3" Label="for IsInt,IsInt,IsInt"/>
@@ -503,15 +507,13 @@ Assumes <Code>j=i+1</Code> and builds the 3 flag premaniplex of rank <A>n</A> de
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/families.gd:303-306-->
 <Example><![CDATA[
 gap> STG3(6,2,3);
 6-premaniplex with 3 flags
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Families_of_Polytopes_Section_Flat_and_tight_polytopes">
 <Heading>Flat and tight polytopes</Heading>
@@ -528,12 +530,11 @@ Returns the flat orientably regular polyhedron <Code>P</Code> of the form ARP([p
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/flat.gd:14-17-->
 <Example><![CDATA[
 gap> FlatOrientablyRegularPolyhedron(4,4,-1,1) = ToroidalMap44([2,0]);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="sym" Name="FlatOrientablyRegularPolyhedraOfType" Label="for IsList"/>
@@ -543,13 +544,12 @@ Returns a list of all flat, orientably regular polyhedra with Schlafli symbol <A
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/flat.gd:24-28-->
 <Example><![CDATA[
 gap> FlatOrientablyRegularPolyhedraOfType([6,6]);
 [ FlatOrientablyRegularPolyhedron(6,6,3,1), FlatOrientablyRegularPolyhedron(6,6,-1,1), 
   FlatOrientablyRegularPolyhedron(6,6,-1,3) ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="sym" Name="TightOrientablyRegularPolytopesOfType" Label="for IsList"/>
@@ -560,16 +560,14 @@ Returns a list of all tight, orientably regular polytopes with Schlafli symbol <
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/flat.gd:35-39-->
 <Example><![CDATA[
 gap> TightOrientablyRegularPolytopesOfType([6,6]);
 [ FlatOrientablyRegularPolyhedron(6,6,3,1), FlatOrientablyRegularPolyhedron(6,6,-1,1), 
   FlatOrientablyRegularPolyhedron(6,6,-1,3) ]
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Families_of_Polytopes_Section_The_Tomotope">
 <Heading>The Tomotope</Heading>
@@ -584,7 +582,7 @@ Constructs the <Emph>Tomotope</Emph> from <Cite Key="MonPelWil12"/>. This is
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/tomotope.gd:9-14-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Tomotope());
 [ 3, [ 3, 4 ], 4 ]
@@ -592,9 +590,7 @@ gap> IsPolytopal(SmallestReflexibleCover(Tomotope()));
 false
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Families_of_Polytopes_Section_Toroids">
 <Heading>Toroids</Heading>
@@ -611,7 +607,7 @@ Returns the toroidal map <Math>\{4,4\}_{\vec u, \vec v}</Math>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/toroids.gd:13-28-->
 <Example><![CDATA[
 gap> ToroidalMap44([3,0]) = ARP([4,4], "(r0 r1 r2 r1)^3");
 true
@@ -629,7 +625,6 @@ gap> ToroidalMap44([2,3],[4,1]) = ToroidalMap44([-3,2],[-1,4]);
 true
 ]]></Example>
 
-
 <ManSection>
   <Func Arg="u [, v]" Name="ToroidalMap36" />
  <Returns>IsManiplex
@@ -641,7 +636,7 @@ Returns the toroidal map <Math>\{3,6\}_{\vec u, \vec v}</Math>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/toroids.gd:36-49-->
 <Example><![CDATA[
 gap> Size(ToroidalMap36([3,0])) = 108;
 true
@@ -657,7 +652,6 @@ gap> NumberOfFlagOrbits(ToroidalMap36([4,3],[5,0]));
 6
 ]]></Example>
 
-
 <ManSection>
   <Func Arg="u [, v]" Name="ToroidalMap63" />
  <Returns>IsManiplex
@@ -669,7 +663,7 @@ Returns the toroidal map <Math>\{6,3\}_{\vec u, \vec v}</Math>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/toroids.gd:57-70-->
 <Example><![CDATA[
 gap> Size(ToroidalMap63([3,0])) = 108;
 true
@@ -685,7 +679,6 @@ gap> NumberOfFlagOrbits(ToroidalMap63([4,3],[5,0]));
 6
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="s, k, n" Name="CubicToroid" Label="for IsInt,IsInt,IsInt"/>
  <Returns>IsManiplex
@@ -695,13 +688,12 @@ Given IsInt triple <A>s, k, n</A>, will return the regular toroid <Math>\{4, 3^{
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/toroids.gd:77-81-->
 <Example><![CDATA[
 gap> m44:=CubicToroid(3,2,2);;
 gap> m44=ToroidalMap44([3,3]);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n, vecs" Name="CubicToroid" Label="for IsInt,IsList"/>
@@ -714,7 +706,7 @@ Given an integer n and a list of vectors <A>vecs</A>, returns the cubic toroid t
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/toroids.gd:89-96-->
 <Example><![CDATA[
 gap> CubicToroid(2,[[2,0],[0,2]]);
 3-maniplex
@@ -723,7 +715,6 @@ true
 gap> NumberOfFlagOrbits(CubicToroid(3, [[2,0,0], [0,3,0], [0,0,4]]));
 6
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="s, k" Name="3343Toroid" Label="for IsInt,IsInt"/>
@@ -734,7 +725,7 @@ Given IsInt pair <A>s, k</A>, will return the regular toroid <Math>\{3,3,4,3\}_{
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/toroids.gd:102-109-->
 <Example><![CDATA[
 gap> M := 3343Toroid(3,1);
 ReflexibleManiplex([ 3, 3, 4, 3 ], "(r0 r1 r2 r3 r2 r1 r4 r3 r2 r3 r4 r1 r2 r3 r2 r1)^3")
@@ -743,7 +734,6 @@ true
 gap> IsPolytopal(3343Toroid(1,1));
 false
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="s, k" Name="24CellToroid" Label="for IsInt,IsInt"/>
@@ -754,16 +744,14 @@ Given IsInt pair <A>s, k</A>, will return the regular toroid <Math>\{3,4,3,3\}_{
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/toroids.gd:115-119-->
 <Example><![CDATA[
 gap> M := 24CellToroid(3,1);;
 gap> Dual(M) = 3343Toroid(3,1);
 true
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Families_of_Polytopes_Section_Uniform_and_Archimedean_polyhedra">
 <Heading>Uniform and Archimedean polyhedra</Heading>
@@ -778,12 +766,11 @@ Constructs the cuboctahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:12-15-->
 <Example><![CDATA[
 gap> SchlafliSymbol(Cuboctahedron());
 [ [ 3, 4 ], 4 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="TruncatedTetrahedron" />
@@ -794,12 +781,11 @@ Constructs the truncated tetrahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:22-25-->
 <Example><![CDATA[
 gap> SchlafliSymbol(TruncatedTetrahedron());
 [ [ 3, 6 ], 3 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="TruncatedOctahedron" />
@@ -810,12 +796,11 @@ Constructs the truncated octahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:32-35-->
 <Example><![CDATA[
 gap> Fvector(TruncatedOctahedron());
 [ 24, 36, 14 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="TruncatedCube" />
@@ -826,14 +811,13 @@ Constructs the truncated octahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:42-47-->
 <Example><![CDATA[
 gap> Fvector(TruncatedCube());
 [ 24, 36, 14 ]
 gap> SchlafliSymbol(TruncatedCube());
 [ [ 3, 8 ], 3 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="Icosadodecahedron" />
@@ -844,14 +828,13 @@ Constructs the icosadodecahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:55-60-->
 <Example><![CDATA[
 gap> VertexFigure(Icosadodecahedron());
 Pgon(4)
 gap> Facets(Icosadodecahedron());
 [ Pgon(5), Pgon(3) ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="TruncatedIcosahedron" />
@@ -862,12 +845,11 @@ Constructs the truncated icosahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:66-69-->
 <Example><![CDATA[
 gap> Facets(TruncatedIcosahedron());
 [ Pgon(6), Pgon(5) ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="SmallRhombicuboctahedron" />
@@ -878,12 +860,11 @@ Constructs the small rhombicuboctahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:75-78-->
 <Example><![CDATA[
 gap> ZigzagVector(SmallRhombicuboctahedron());
 [ 12, 8 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="Pseudorhombicuboctahedron" />
@@ -894,12 +875,11 @@ Constructs the pseudorhombicuboctahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:84-87-->
 <Example><![CDATA[
 gap> Size(ConnectionGroup(Pseudorhombicuboctahedron()));
 16072626615091200
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="SnubCube" />
@@ -910,7 +890,7 @@ Constructs the snub cube.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:93-102-->
 <Example><![CDATA[
 gap> IsEquivelar(PetrieDual(SnubCube()));
 true
@@ -922,7 +902,6 @@ gap> Size(AutomorphismGroup(PetrieDual(SnubCube())));
 24
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="" Name="SmallRhombicosidodecahedron" />
  <Returns>maniplex
@@ -932,12 +911,11 @@ Constructs the small rhombicosidodecahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:108-111-->
 <Example><![CDATA[
 gap> Facets(SmallRhombicosidodecahedron());
 [ Pgon(5), Pgon(4), Pgon(3) ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="GreatRhombicosidodecahedron" />
@@ -948,12 +926,11 @@ Constructs the great rhombicosidodecahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:117-120-->
 <Example><![CDATA[
 gap> Facets(GreatRhombicosidodecahedron());
 [ Pgon(10), Pgon(4), Pgon(6) ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="SnubDodecahedron" />
@@ -964,14 +941,13 @@ Constructs the small snub dodecahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:127-132-->
 <Example><![CDATA[
 gap> Facets(SnubDodecahedron());
 [ Pgon(5), Pgon(3) ]
 gap> IsEquivelar(PetrieDual(SnubDodecahedron()));
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="TruncatedDodecahedron" />
@@ -982,12 +958,11 @@ Constructs the truncated dodecahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:139-142-->
 <Example><![CDATA[
 gap> Facets(TruncatedDodecahedron());
 [ Pgon(10), Pgon(3) ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="GreatRhombicuboctahedron" />
@@ -998,15 +973,13 @@ Constructs the great rhombicuboctahedron.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/uniform_polyhedra.gd:148-151-->
 <Example><![CDATA[
 gap> Size(ConnectionGroup(GreatRhombicuboctahedron()));
 5308416
 ]]></Example>
 
-
 </Section>
-
 
 </Chapter>
 

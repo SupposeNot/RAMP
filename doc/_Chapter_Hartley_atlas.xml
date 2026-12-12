@@ -19,13 +19,12 @@ Loads the Hartley atlas data from the RAMP data directory.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/hartley.gd:12-16-->
 <Example><![CDATA[
 gap> atlas := LoadHartleyAtlas();;
 gap> Length(atlas.ids);
 10209
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="" Name="HartleyIds" />
@@ -36,13 +35,12 @@ Returns the Hartley IDs known to RAMP.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/hartley.gd:22-26-->
 <Example><![CDATA[
 gap> ids := HartleyIds();;
 gap> ids{[1..5]};
 [ "{}*2", "{3}*6", "{4}*8", "{5}*10", "{6}*12" ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="hid" Name="HartleyGroup" />
@@ -54,14 +52,13 @@ Returns the permutation group stored for the Hartley ID
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/hartley.gd:33-38-->
 <Example><![CDATA[
 gap> HartleyGroup("{3,3}*24");
 Group([ (3,4), (2,3), (1,2) ])
 gap> Size(last);
 24
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="hid" Name="HartleyFpGroup" />
@@ -73,14 +70,13 @@ Returns the finitely presented group stored for the Hartley ID
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/hartley.gd:45-50-->
 <Example><![CDATA[
 gap> HartleyFpGroup("{3,3}*24");
 <fp group on the generators [ s0, s1, s2 ]>
 gap> Size(last);
 24
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="hid" Name="HartleyManiplex" />
@@ -92,7 +88,7 @@ Returns the reflexible maniplex associated to the Hartley ID
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/hartley.gd:57-64-->
 <Example><![CDATA[
 gap> M := HartleyManiplex("{3,3}*24");
 HartleyManiplex("{3,3}*24")
@@ -101,7 +97,6 @@ gap> NumberOfFlags(M);
 gap> SchlafliSymbol(M);
 [ 3, 3 ]
 ]]></Example>
-
 
 <ManSection>
   <Func Arg="maniplex" Name="FindHartleyName" />
@@ -113,7 +108,7 @@ Returns the Hartley ID whose stored permutation group gives a
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/hartley.gd:71-76-->
 <Example><![CDATA[
 gap> FindHartleyName(Simplex(3));
 "{3,3}*24"
@@ -121,9 +116,7 @@ gap> FindHartleyName(Pgon(10));
 "{10}*20"
 ]]></Example>
 
-
 </Section>
-
 
 </Chapter>
 

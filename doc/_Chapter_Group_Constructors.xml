@@ -20,7 +20,7 @@ In the first form, returns the universal Coxeter Group of rank n.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/ggi.gd:17-26-->
 <Example><![CDATA[
 gap> g := UniversalGgi(3);
 <fp group of size infinity on the generators [ r0, r1, r2 ]>
@@ -31,7 +31,6 @@ gap> q := UniversalGgi([3,3,3]);
 gap> RelatorsOfFpGroup(q);
 [ r0^2, r1^2, r2^2, (r0*r1)^3, (r0*r2)^3, (r1*r2)^3 ]
 ]]></Example>
-
 
 <ManSection Label="Ggi">
 <Heading>Ggi</Heading>
@@ -48,6 +47,7 @@ Returns the ggi defined by the given Coxeter
  This method automatically calls <Code>InterpolatedString</Code> on the relations, so
  you may use &#36;variable in the relations, and it will be replaced with
  the value of <Code>variable</Code> (but for global variables only).
+<!--AutoDocSource lib/ggi.gd:43-50-->
 <Example><![CDATA[
 gap> g := Ggi([3,3,3], "(r0 r1 r2 r1)^3");;
 gap> Size(g);
@@ -56,7 +56,6 @@ gap> n := 5;;
 gap> Size(Ggi([3,3,3], "(r0 r1 r2 r1)^$n"));
 150
 ]]></Example>
-
 
 The second form takes the Coxeter diagram <A>cox</A>, a list
  of <A>words</A> in the generators r0 etc, and a list of <A>orders</A>.
@@ -67,13 +66,12 @@ The second form takes the Coxeter diagram <A>cox</A>, a list
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/ggi.gd:62-66-->
 <Example><![CDATA[
 gap> L := List([1..5], k -> Ggi([3,3,3], ["r0 r1 r2 r1"], [k]));;
 gap> List(L, Size);
 [ 6, 24, 54, 96, 150 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="cox[, relations]" Name="CyclicGgi" Label="for IsList, IsList"/>
@@ -86,7 +84,7 @@ Returns the ggi with a cyclic diagram defined by the given orders,
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/ggi.gd:75-84-->
 <Example><![CDATA[
 gap> g := CyclicGgi([3,4,5,6]);
 <fp group on the generators [ r0, r1, r2, r3 ]>
@@ -98,7 +96,6 @@ gap> Size(g2);
 1440
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="g, str" Name="GgiElement" Label="for IsGroup, IsString"/>
  <Returns>the element of <A>g</A> with underlying word <A>str</A>.
@@ -107,16 +104,15 @@ gap> Size(g2);
  This method automatically calls <Code>InterpolatedString</Code> on the relations, so
  you may use &#36;variable in the relations, and it will be replaced with
  the value of <Code>variable</Code> (but for global variables only).
+<!--AutoDocSource lib/ggi.gd:92-96-->
 <Example><![CDATA[
 gap> gap> g := Group((1,2), (2,3), (3,4), (1,4));;
 gap> GgiElement(g, "r0 r3");
 (1,2,4)
 ]]></Example>
 
-
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Oper Arg="g, str" Name="SimplifiedGgiElement" Label="for IsGroup, IsString"/>
@@ -132,16 +128,14 @@ This acts like GgiElement, except that the word is in reduced form.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/ggi.gd:108-112-->
 <Example><![CDATA[
 gap> g := Ggi([3,3,3], "(r0 r1 r2 r1)^4");;
 gap> SimplifiedGgiElement(g, "(r0 r1)^4");
 r0*r1
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Group_Constructors_Section_Sggis">
 <Heading>Sggis</Heading>
@@ -158,7 +152,7 @@ In the first form, returns the universal Coxeter Group of rank n.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:21-28-->
 <Example><![CDATA[
 gap> g:=UniversalSggi(3);
 <fp group of size infinity on the generators [ r0, r1, r2 ]>
@@ -167,7 +161,6 @@ gap> q:=UniversalSggi([3,4]);
 gap> IsQuotient(g,q);
 true
 ]]></Example>
-
 
 <ManSection Label="Sggi">
 <Heading>Sggi</Heading>
@@ -184,6 +177,7 @@ Returns the sggi defined by the given Schlafli
  This method automatically calls <Code>InterpolatedString</Code> on the relations, so
  you may use &#36;variable in the relations, and it will be replaced with
  the value of <Code>variable</Code> (but for global variables only).
+<!--AutoDocSource lib/sggi.gd:45-54-->
 <Example><![CDATA[
 gap> g := Sggi([4,3,4], "(r0 r1 r2)^3, (r1 r2 r3)^3");;
 gap> h := Sggi([4,4], "r0 = r2");;
@@ -195,7 +189,6 @@ gap> Size(Sggi([4,4], "(r0 r1 r2 r1)^$n"));
 72
 ]]></Example>
 
-
 The second form takes the Schlafli Symbol <A>sym</A>, a list
  of <A>words</A> in the generators r0 etc, and a list of <A>orders</A>.
  It returns the Sggi that is the quotient of the universal
@@ -205,13 +198,12 @@ The second form takes the Schlafli Symbol <A>sym</A>, a list
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:66-70-->
 <Example><![CDATA[
 gap> L := List([1..5], k -> Sggi([4,4], ["r0 r1 r2"], [2*k]));;
 gap> List(L, Size);
 [ 16, 64, 144, 256, 400 ]
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="g" Name="IsGgi" Label="for IsGroup"/>
@@ -223,14 +215,13 @@ gap> List(L, Size);
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:78-83-->
 <Example><![CDATA[
 gap> IsGgi(SymmetricGroup(4));
 false
 gap> IsGgi(Group([(1,2),(2,3)]));
 true
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="g" Name="IsStringy" Label="for IsGroup"/>
@@ -241,14 +232,13 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:88-93-->
 <Example><![CDATA[
 gap> IsStringy(Group((1,2),(2,3),(3,4)));
 true
 gap> IsStringy(Group((1,2),(3,4),(2,3)));
 false
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="g" Name="IsSggi" Label="for IsGroup"/>
@@ -259,7 +249,7 @@ false
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:99-106-->
 <Example><![CDATA[
 gap> IsSggi(SymmetricGroup(4));
 false
@@ -268,7 +258,6 @@ false
 gap> IsSggi(Group((1,2),(2,3),(3,4)));
 true
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="g" Name="IsFixedPointFreeSggi" Label="for IsGroup"/>
@@ -280,14 +269,13 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:113-118-->
 <Example><![CDATA[
 gap> IsFixedPointFreeSggi(Group((1,2)(3,4), (1,3)(2,4) ,(1,4)(2,3)));
 true
 gap> IsFixedPointFreeSggi(Group((1,2)(3,4), (1,2)(3,4), (1,4)(2,3)));
 false
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="g" Name="IsStringRotationGroup" Label="for IsGroup"/>
@@ -298,14 +286,13 @@ false
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:124-129-->
 <Example><![CDATA[
 gap> IsStringRotationGroup(Group((1,2)(3,4), (2,3,4)));
 false
 gap> IsStringRotationGroup(Group((1,3,2), (2,4,3)));
 true
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="G" Name="IsStringC" Label="for IsGroup"/>
@@ -316,14 +303,13 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:134-139-->
 <Example><![CDATA[
 gap> IsStringC(Sggi([4,4], "r0 r1 r2"));
 false
 gap> IsStringC(Sggi([4,4], "(r0 r1 r2)^4"));
 true
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="G" Name="IsStringCPlus" Label="for IsGroup"/>
@@ -334,7 +320,7 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:144-151-->
 <Example><![CDATA[
 gap> IsStringCPlus(Group((1,2)(3,4), (2,3,4)));
 false
@@ -344,7 +330,6 @@ gap> IsStringCPlus(RotationGroup(ToroidalMap44([1,0])));
 false
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="g, str" Name="SggiElement" Label="for IsGroup, IsString"/>
  <Returns>the element of <A>g</A> with underlying word <A>str</A>.
@@ -353,6 +338,7 @@ false
  This method automatically calls <Code>InterpolatedString</Code> on the relations, so
  you may use &#36;variable in the relations, and it will be replaced with
  the value of <Code>variable</Code> (but for global variables only).
+<!--AutoDocSource lib/sggi.gd:159-166-->
 <Example><![CDATA[
 gap> g := Group((1,2),(2,3),(3,4));;
 gap> SggiElement(g, "r0 r1");
@@ -362,12 +348,10 @@ gap> SggiElement(g, "(r0 r1)^$n");
 (1,2,3)
 ]]></Example>
 
-
  For convenience, you can also use a reflexible maniplex M in place
  of g, in which case <Code>AutomorphismGroup(M)</Code> is used for g.
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Oper Arg="g, str" Name="SimplifiedSggiElement" Label="for IsGroup, IsString"/>
@@ -385,13 +369,12 @@ This acts like SggiElement, except that the word is in reduced form.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:182-186-->
 <Example><![CDATA[
 gap> g := AutomorphismGroup(Cube(3));;
 gap> SimplifiedSggiElement(g, "(r0 r1)^5");
 r0*r1
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M, rel" Name="IsRelationOfReflexibleManiplex" Label="for IsManiplex, IsString"/>
@@ -406,7 +389,7 @@ Determines whether the relation given by the string <A>rel</A> holds
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:197-203-->
 <Example><![CDATA[
 gap> M := ReflexibleManiplex([8,6],"(r0 r1)^4 (r1 r2)^3");;
 gap> IsRelationOfReflexibleManiplex(M, "(r0 r1 r2)^3");
@@ -414,7 +397,6 @@ false
 gap> IsRelationOfReflexibleManiplex(M, "(r0 r1 r2)^12");
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="g, str" Name="RotGpElement" Label="for IsGroup, IsString"/>
@@ -424,6 +406,7 @@ true
  This method automatically calls <Code>InterpolatedString</Code> on the relations, so
  you may use &#36;variable in the relations, and it will be replaced with
  the value of <Code>variable</Code> (but for global variables only).
+<!--AutoDocSource lib/sggi.gd:212-217-->
 <Example><![CDATA[
 gap> Order(RotGpElement(Cube(3), "s1"));
 4
@@ -431,12 +414,10 @@ gap> Order(RotGpElement(ToroidalMap44([1,2]), "s2^-1 s1"));
 5
 ]]></Example>
 
-
  For convenience, you can also use a rotary maniplex M in place
  of g, in which case <Code>RotationGroup(M)</Code> is used for g.
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Oper Arg="g, str" Name="SimplifiedRotGpElement" Label="for IsGroup, IsString"/>
@@ -454,12 +435,11 @@ This acts like RotGpElement, except that the word is in reduced form.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:233-236-->
 <Example><![CDATA[
 gap> SimplifiedRotGpElement(ToroidalMap44([1,2]), "s1^6");
 s1^2
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="parent, words" Name="SggiFamily" Label="for IsGroup, IsList"/>
@@ -469,6 +449,7 @@ Given a <A>parent</A> group and a list of strings that
  accepts a list of positive integers L, and returns the quotient of
  <A>parent</A> by the relations that set the order of each <A>words[i]</A>
  to L[i].
+<!--AutoDocSource lib/sggi.gd:247-258-->
 <Example><![CDATA[
 gap> f := SggiFamily(Sggi([4,4]), ["r0 r1 r2 r1"]);
 function( orders ) ... end
@@ -482,13 +463,11 @@ gap> IsQuotient(h,g);
 true
 ]]></Example>
 
-
  One of the advantages of building an SggiFamily is that testing whether
  one member of the family is a quotient of another member can be
  done quite quickly.
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Prop Arg="m" Name="IsCConnected" Label="for IsManiplex"/>
@@ -499,14 +478,13 @@ Determines whether a given maniplex is C-connected (i.e., is the connection grou
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:269-274-->
 <Example><![CDATA[
 gap> IsCConnected(ToroidalMap44([1,0]));
 false
 gap> IsCConnected(Prism(ToroidalMap44([1,0])));
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="g, I" Name="SectionSubgroup" Label="for IsGroup, IsList"/>
@@ -518,7 +496,7 @@ Given an Sggi <A>g</A>, returns the subgroup generated by those generators
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:281-287-->
 <Example><![CDATA[
 gap> g := AutomorphismGroup(Cube(5));;
 gap> SectionSubgroup(g, [0, 2, 3]);
@@ -526,7 +504,6 @@ Group([ r0, r2, r3 ])
 gap> Size(last);
 12
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="g" Name="VertexFigureSubgroup" Label="for IsGroup"/>
@@ -538,14 +515,13 @@ Given an Sggi <A>g</A>, returns the vertex-figure subgroup; that is, the subgrou
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:294-299-->
 <Example><![CDATA[
 gap> VertexFigureSubgroup(AutomorphismGroup(Cube(3)));
 Group([ r1, r2 ])
 gap> Size(last);
 6
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="g" Name="FacetSubgroup" Label="for IsGroup"/>
@@ -557,7 +533,7 @@ Given an Sggi <A>g</A>, returns the facet subgroup; that is, the subgroup
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:306-311-->
 <Example><![CDATA[
 gap> FacetSubgroup(AutomorphismGroup(Cube(3)));
 Group([ r0, r1 ])
@@ -565,9 +541,7 @@ gap> Size(last);
 8
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Group_Constructors_Section_String_rotation_groups">
 <Heading>String rotation groups</Heading>
@@ -579,12 +553,11 @@ gap> Size(last);
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:322-325-->
 <Example><![CDATA[
 gap> UniversalRotationGroup(3);
 <fp group of size infinity on the generators [ s1, s2 ]>
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="sym" Name="UniversalRotationGroup" Label="for IsList"/>
@@ -593,7 +566,7 @@ gap> UniversalRotationGroup(3);
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/sggi.gd:330-335-->
 <Example><![CDATA[
 gap> UniversalRotationGroup([4,4]);
 <fp group of size infinity on the generators [ s1, s2 ]>
@@ -601,9 +574,7 @@ gap> UniversalRotationGroup([3,3,3]);
 <fp group of size 60 on the generators [ s1, s2, s3 ]>
 ]]></Example>
 
-
 </Section>
-
 
 </Chapter>
 

@@ -15,10 +15,6 @@
   as  [3XXa[103X,  with  one  word  for  each  dart in [3Xetain[103X. If [3XXa[103X is a maniplex, the
   operation is applied to its flag graph.[133X
   
-  [1X14.1-2 VoltageOperator[101X
-  
-  [33X[1;0Y[29X[2XVoltageOperator[102X( [3Xarg1[103X, [3Xarg2[103X, [3Xarg3[103X ) [32X operation[133X
-  
   [33X[0;0YThe  Petrial  and the dual can be built using voltage operations. Similarly,
   other  rank  3  operations can be built this way. See "Voltage operations on
   maniplexes" by Hubard, Mochan, and Montero.[133X
@@ -44,7 +40,7 @@
     [4X[28Xtrue[128X[104X
   [4X[32X[104X
   
-  [1X14.1-3 AdmissiblePerms[101X
+  [1X14.1-2 AdmissiblePerms[101X
   
   [33X[1;0Y[29X[2XAdmissiblePerms[102X( [3Xn[103X, [3XI[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsList[110X[133X
@@ -61,7 +57,7 @@
     [4X[28X[ [ 0, 1, 2 ], [ 1, 0, 2 ], [ 1, 2, 0 ] ][128X[104X
   [4X[32X[104X
   
-  [1X14.1-4 WythoffSTG[101X
+  [1X14.1-3 WythoffSTG[101X
   
   [33X[1;0Y[29X[2XWythoffSTG[102X( [3Xn[103X, [3XI[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsEdgeLabeledGraph[110X[133X
@@ -78,7 +74,7 @@
     [4X[28X[ [ [ 1 ], 0 ], [ [ 1 ], 1 ], [ [ 1, 2 ], 2 ], [ [ 2 ], 0 ], [ [ 2 ], 1 ] ][128X[104X
   [4X[32X[104X
   
-  [1X14.1-5 WythoffLabeledEdges[101X
+  [1X14.1-4 WythoffLabeledEdges[101X
   
   [33X[1;0Y[29X[2XWythoffLabeledEdges[102X( [3Xn[103X, [3XI[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsList[110X[133X
@@ -96,7 +92,7 @@
     [4X[28X  [ [ [ 1, 2, 0 ] ], 1 ], [ [ [ 1, 2, 0 ], [ 1, 0, 2 ] ], 2 ] ][128X[104X
   [4X[32X[104X
   
-  [1X14.1-6 Wythoffian[101X
+  [1X14.1-5 Wythoffian[101X
   
   [33X[1;0Y[29X[2XWythoffian[102X( [3XI[103X, [3XM[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsManiplex[110X[133X
@@ -120,7 +116,7 @@
     [4X[28Xtrue[128X[104X
   [4X[32X[104X
   
-  [1X14.1-7 VoltageGraph[101X
+  [1X14.1-6 VoltageGraph[101X
   
   [33X[1;0Y[29X[2XVoltageGraph[102X( [3XG[103X, [3XL[103X, [3XV[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsVoltageGraph[110X[133X
@@ -142,7 +138,7 @@
     [4X[28X[ () ][128X[104X
   [4X[32X[104X
   
-  [1X14.1-8 VoltageGraph[101X
+  [1X14.1-7 VoltageGraph[101X
   
   [33X[1;0Y[29X[2XVoltageGraph[102X( [3XG[103X, [3XP[103X, [3XV[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsVoltageGraph[110X[133X
@@ -163,7 +159,7 @@
     [4X[28Xtrue[128X[104X
   [4X[32X[104X
   
-  [1X14.1-9 VoltageGraph[101X
+  [1X14.1-8 VoltageGraph[101X
   
   [33X[1;0Y[29X[2XVoltageGraph[102X( [3XG[103X, [3XP[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsVoltageGraph[110X[133X
@@ -180,7 +176,7 @@
     [4X[28X[ () ][128X[104X
   [4X[32X[104X
   
-  [1X14.1-10 ChangeVoltage[101X
+  [1X14.1-9 ChangeVoltage[101X
   
   [33X[1;0Y[29X[2XChangeVoltage[102X( [3XVG[103X, [3Xld[103X, [3Xg[103X ) [32X operation[133X
   
@@ -196,7 +192,7 @@
     [4X[28X(1,2)[128X[104X
   [4X[32X[104X
   
-  [1X14.1-11 ChangeVoltage[101X
+  [1X14.1-10 ChangeVoltage[101X
   
   [33X[1;0Y[29X[2XChangeVoltage[102X( [3XVG[103X, [3Xlab[103X, [3Xstartvert[103X, [3Xg[103X ) [32X operation[133X
   
@@ -213,7 +209,7 @@
     [4X[28X(1,2,3)[128X[104X
   [4X[32X[104X
   
-  [1X14.1-12 DerivedGraph[101X
+  [1X14.1-11 DerivedGraph[101X
   
   [33X[1;0Y[29X[2XDerivedGraph[102X( [3XVG[103X ) [32X attribute[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsEdgeLabeledGraph[110X[133X
@@ -234,7 +230,7 @@
     [4X[28X[ 0, 1, 2 ][128X[104X
   [4X[32X[104X
   
-  [1X14.1-13 VoltageOperator[101X
+  [1X14.1-12 VoltageOperator[101X
   
   [33X[1;0Y[29X[2XVoltageOperator[102X( [3XVG[103X, [3XM[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsManiplex[110X[133X
@@ -255,7 +251,7 @@
     [4X[28Xtrue[128X[104X
   [4X[32X[104X
   
-  [1X14.1-14 VoltageOperator[101X
+  [1X14.1-13 VoltageOperator[101X
   
   [33X[1;0Y[29X[2XVoltageOperator[102X( [3XVG[103X, [3XELG[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsManiplex[110X[133X
@@ -276,7 +272,7 @@
     [4X[28Xtrue[128X[104X
   [4X[32X[104X
   
-  [1X14.1-15 VoltageGroup[101X
+  [1X14.1-14 VoltageGroup[101X
   
   [33X[1;0Y[29X[2XVoltageGroup[102X( [3XVG[103X ) [32X attribute[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsGroup[110X[133X
@@ -291,7 +287,7 @@
     [4X[28Xtrue[128X[104X
   [4X[32X[104X
   
-  [1X14.1-16 LabeledDarts[101X
+  [1X14.1-15 LabeledDarts[101X
   
   [33X[1;0Y[29X[2XLabeledDarts[102X( [3XVG[103X ) [32X attribute[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsList[110X[133X
@@ -306,7 +302,7 @@
     [4X[28X6[128X[104X
   [4X[32X[104X
   
-  [1X14.1-17 Voltages[101X
+  [1X14.1-16 Voltages[101X
   
   [33X[1;0Y[29X[2XVoltages[102X( [3XVG[103X ) [32X attribute[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsList[110X[133X
@@ -322,7 +318,7 @@
     [4X[28X[ () ][128X[104X
   [4X[32X[104X
   
-  [1X14.1-18 Premaniplex[101X
+  [1X14.1-17 Premaniplex[101X
   
   [33X[1;0Y[29X[2XPremaniplex[102X( [3XVG[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Y[10XIsPremaniplex[110X[133X

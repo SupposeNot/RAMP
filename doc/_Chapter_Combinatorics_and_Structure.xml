@@ -16,7 +16,6 @@ Synonym: <Code>NumberOfFlags</Code>.
  </Description>
 </ManSection>
 
-
 <ManSection>
   <Attr Arg="M" Name="RankManiplex" Label="for IsPremaniplex"/>
  <Returns>The rank of the premaniplex <A>M</A>.
@@ -26,116 +25,107 @@ Synonym: <Code>NumberOfFlags</Code>.
  </Description>
 </ManSection>
 
-
 </Section>
-
 
 <Section Label="Chapter_Combinatorics_and_Structure_Section_Faces">
 <Heading>Faces</Heading>
 
 <ManSection>
-  <Oper Arg="M, i" Name="NumberOfIFaces" Label="for IsManiplex, IsInt"/>
+  <Oper Arg="M, i" Name="NumberOfIFaces" Label="for IsPremaniplex, IsInt"/>
  <Description>
  Returns The number of <A>i</A>-faces of <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:8-11-->
 <Example><![CDATA[
 gap> NumberOfIFaces(Dodecahedron(),1);
 30
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="NumberOfVertices" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="NumberOfVertices" Label="for IsPremaniplex"/>
  <Description>
  Returns the number of vertices of <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:16-19-->
 <Example><![CDATA[
 gap> NumberOfVertices(HemiDodecahedron());
 10
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="NumberOfEdges" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="NumberOfEdges" Label="for IsPremaniplex"/>
  <Description>
  Returns the number of edges of <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:24-27-->
 <Example><![CDATA[
 gap> NumberOfEdges(HemiIcosahedron());
 15
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="NumberOfFacets" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="NumberOfFacets" Label="for IsPremaniplex"/>
  <Description>
  Returns the number of facets of <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:32-35-->
 <Example><![CDATA[
 gap> NumberOfFacets(Bk2l(4,6));
 4
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="NumberOfRidges" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="NumberOfRidges" Label="for IsPremaniplex"/>
  <Description>
  Returns the number of ridges ((n-2)-faces) of <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:40-43-->
 <Example><![CDATA[
 gap> NumberOfRidges(CrossPolytope(5));
 80
 ]]></Example>
 
-
 <ManSection>
-  <Oper Arg="M, I" Name="NumberOfChains" Label="for IsManiplex, IsCollection"/>
+  <Oper Arg="M, I" Name="NumberOfChains" Label="for IsPremaniplex, IsCollection"/>
  <Description>
  Returns the number of chains of type I of <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:48-51-->
 <Example><![CDATA[
 gap> NumberOfChains(Pyramid(5), [0,2]);
 20
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="Fvector" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="Fvector" Label="for IsPremaniplex"/>
  <Description>
  Returns the f-vector of <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:56-59-->
 <Example><![CDATA[
 gap> Fvector(HemiIcosahedron());
 [ 6, 15, 10 ]
 ]]></Example>
 
-
 <ManSection Label="Sections">
 <Heading>Section(s)</Heading>
-  <Oper Arg="M, j, i" Name="Section" Label="for IsManiplex, IsInt, IsInt"/>
-  <Oper Arg="M, j, i, k" Name="Section" Label="for IsManiplex, IsInt, IsInt, IsInt"/>
-  <Oper Arg="M, j, i" Name="Sections" Label="for IsManiplex, IsInt, IsInt"/>
+  <Oper Arg="M, j, i" Name="Section" Label="for IsPremaniplex, IsInt, IsInt"/>
+  <Oper Arg="M, j, i, k" Name="Section" Label="for IsPremaniplex, IsInt, IsInt, IsInt"/>
+  <Oper Arg="M, j, i" Name="Sections" Label="for IsPremaniplex, IsInt, IsInt"/>
  <Description>
  <Code>Section(M,j,i)</Code> returns the section <Code>F_j / F_i</Code>, where <Code>F_j</Code> is the <Math>j</Math>-face of the base flag of <A>M</A> and
  <Code>F_i</Code> is the <Math>i</Math>-face of the base flag.
@@ -145,7 +135,7 @@ gap> Fvector(HemiIcosahedron());
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:79-88-->
 <Example><![CDATA[
 gap> Section(ToroidalMap44([2,2]),3,0);
 Pgon(4)
@@ -157,12 +147,11 @@ gap> Sections(Cuboctahedron(),2,-1);
 [ Pgon(4), Pgon(3) ]
 ]]></Example>
 
-
 <ManSection Label="Facet">
 <Heading>Facet(s)</Heading>
-  <Attr Arg="M" Name="Facets" Label="for IsManiplex"/>
-  <Oper Arg="M, k" Name="Facet" Label="for IsManiplex, IsInt"/>
-  <Attr Arg="M" Name="Facet" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="Facets" Label="for IsPremaniplex"/>
+  <Oper Arg="M, k" Name="Facet" Label="for IsPremaniplex, IsInt"/>
+  <Attr Arg="M" Name="Facet" Label="for IsPremaniplex"/>
  <Description>
  Returns the facet-types of <A>M</A> (i.e. the maniplexes corresponding to the facets).
  Returns the facet of <A>M</A> that contains the flag number <A>k</A> (that is, the maniplex corresponding to the facet).
@@ -170,7 +159,7 @@ gap> Sections(Cuboctahedron(),2,-1);
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:108-115-->
 <Example><![CDATA[
 gap> Facets(Cuboctahedron());
 [ Pgon(4), Pgon(3) ]
@@ -180,12 +169,11 @@ gap> Facet(Cuboctahedron());
 Pgon(4)
 ]]></Example>
 
-
 <ManSection Label="VertexFigure">
 <Heading>Vertex Figure(s)</Heading>
-  <Attr Arg="M" Name="VertexFigures" Label="for IsManiplex"/>
-  <Oper Arg="M, k" Name="VertexFigure" Label="for IsManiplex, IsInt"/>
-  <Attr Arg="M" Name="VertexFigure" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="VertexFigures" Label="for IsPremaniplex"/>
+  <Oper Arg="M, k" Name="VertexFigure" Label="for IsPremaniplex, IsInt"/>
+  <Attr Arg="M" Name="VertexFigure" Label="for IsPremaniplex"/>
  <Description>
  Returns the types of vertex-figures of <A>M</A> (i.e. the maniplexes corresponding to the vertex-figures).
  Returns the vertex-figure of <A>M</A> that contains flag number <A>k</A>.
@@ -193,7 +181,7 @@ Pgon(4)
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:134-143-->
 <Example><![CDATA[
 gap> p:=Dual(SmallRhombicosidodecahedron());
 Dual(3-maniplex)
@@ -205,9 +193,8 @@ gap> VertexFigure(p);
 Pgon(5)
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="VertDegrees" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="VertDegrees" Label="for IsPremaniplex"/>
  <Returns>IsList
 </Returns>
  <Description>
@@ -216,7 +203,7 @@ Returns a list that describes how many vertices <A>M</A> has of each valency.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:151-158-->
 <Example><![CDATA[
 gap> VertDegrees(Pyramid(5));
 [ [ 3, 5 ], [ 5, 1 ] ]
@@ -226,9 +213,8 @@ gap> VertDegrees(Prism(5));
 [ [ 3, 10 ] ]
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="FaceSizes" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="FaceSizes" Label="for IsPremaniplex"/>
  <Returns>IsList
 </Returns>
  <Description>
@@ -237,7 +223,7 @@ Returns a list that describes how many 2-faces <A>M</A> has of each size.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:165-172-->
 <Example><![CDATA[
 gap> FaceSizes(Cube(3));
 [ [ 4, 6 ] ]
@@ -247,9 +233,8 @@ gap> FaceSizes(Prism(Dodecahedron()));
 [ [ 4, 30 ], [ 5, 24 ] ]
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="FacetList" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="FacetList" Label="for IsPremaniplex"/>
  <Returns>list
 </Returns>
  <Description>
@@ -257,7 +242,7 @@ Lists the facets of the maniplex <A>M</A> as lists of flags.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:179-187-->
 <Example><![CDATA[
 gap> m:=Cuboctahedron();;
 gap> FacetList(m);
@@ -268,9 +253,8 @@ gap> FacetList(m);
 [ 63, 72, 73, 82, 83, 89 ], [ 76, 81, 85, 88, 91, 93 ], [ 79, 84, 87, 90, 92, 94, 95, 96 ] ]
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="VertexList" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="VertexList" Label="for IsPremaniplex"/>
  <Returns>list
 </Returns>
  <Description>
@@ -278,7 +262,7 @@ Lists the vertices of the maniplex <A>M</A> as lists of flags.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:193-202-->
 <Example><![CDATA[
 gap> m:=Cuboctahedron();;
 gap> VertexList(m);
@@ -290,9 +274,8 @@ gap> VertexList(m);
   [ 71, 80, 82, 88, 89, 93, 94, 96 ] ]
 ]]></Example>
 
-
 <ManSection>
-  <Oper Arg="M,n" Name="NFacesList" Label="for IsManiplex,IsInt"/>
+  <Oper Arg="M,n" Name="NFacesList" Label="for IsPremaniplex,IsInt"/>
  <Returns>list
 </Returns>
  <Description>
@@ -300,7 +283,7 @@ Lists the <A>n</A>-faces of the maniplex <A>M</A> as lists of flags.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:208-219-->
 <Example><![CDATA[
 gap> m:=Cuboctahedron();;
 gap> NFacesList(m,2)=FacetList(m);
@@ -314,17 +297,15 @@ gap> NFacesList(m,1);
   [ 78, 86, 87, 92 ], [ 83, 89, 90, 94 ], [ 91, 93, 95, 96 ] ]
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Combinatorics_and_Structure_Section_Flatness">
 <Heading>Flatness</Heading>
 
 <ManSection Label="IsFlat">
 <Heading>Flatness</Heading>
-  <Prop Arg="M" Name="IsFlat" Label="for IsManiplex"/>
-  <Oper Arg="M, i, j" Name="IsFlat" Label="for IsManiplex, IsInt, IsInt"/>
+  <Prop Arg="M" Name="IsFlat" Label="for IsPremaniplex"/>
+  <Oper Arg="M, i, j" Name="IsFlat" Label="for IsPremaniplex, IsInt, IsInt"/>
  <Returns><K>true</K> or <K>false</K>
 </Returns>
  <Description>
@@ -335,7 +316,7 @@ gap> NFacesList(m,1);
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:237-242-->
 <Example><![CDATA[
 gap> IsFlat(HemiCube(3));
 true
@@ -343,15 +324,13 @@ gap> IsFlat(Simplex(3),0,2);
 false
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Combinatorics_and_Structure_Section_Schlafli_symbol">
 <Heading>Schlafli symbol</Heading>
 
 <ManSection>
-  <Attr Arg="M" Name="SchlafliSymbol" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="SchlafliSymbol" Label="for IsPremaniplex"/>
  <Description>
  Returns the Schlafli symbol of the maniplex <A>M</A>.
  Each entry is either an integer or a set of integers,
@@ -362,15 +341,14 @@ false
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:259-262-->
 <Example><![CDATA[
 gap> SchlafliSymbol(SmallRhombicosidodecahedron());
 [ [ 3, 4, 5 ], 4 ]
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="PseudoSchlafliSymbol" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="PseudoSchlafliSymbol" Label="for IsPremaniplex"/>
  <Description>
  Sometimes when we make a maniplex, we know that the
  Schlafli symbol must be a quotient of some symbol.
@@ -384,7 +362,7 @@ gap> SchlafliSymbol(SmallRhombicosidodecahedron());
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:275-283-->
 <Example><![CDATA[
 gap> M := ReflexibleManiplex([4,4], "(r0 r1)^2");;
 gap> PseudoSchlafliSymbol(M);
@@ -395,9 +373,8 @@ gap> PseudoSchlafliSymbol(M);
 [2, 4]
 ]]></Example>
 
-
 <ManSection>
-  <Prop Arg="M" Name="IsEquivelar" Label="for IsManiplex"/>
+  <Prop Arg="M" Name="IsEquivelar" Label="for IsPremaniplex"/>
  <Returns>the the maniplex <A>M</A> is equivelar; i.e.,  whether its Schlafli Symbol consists of integers at each
   position (no lists).
 </Returns>
@@ -406,15 +383,14 @@ gap> PseudoSchlafliSymbol(M);
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:291-294-->
 <Example><![CDATA[
 gap> IsEquivelar(Bk2l(6,18));
 true
 ]]></Example>
 
-
 <ManSection>
-  <Prop Arg="M" Name="IsDegenerate" Label="for IsManiplex"/>
+  <Prop Arg="M" Name="IsDegenerate" Label="for IsPremaniplex"/>
  <Returns><K>true</K> or <K>false</K>
 </Returns>
  <Description>
@@ -424,12 +400,11 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:301-304-->
 <Example><![CDATA[
 gap> IsDegenerate(ARP([5,2,4]));
 true
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="P" Name="IsTight" Label="for IsManiplex"/>
@@ -444,15 +419,14 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:313-316-->
 <Example><![CDATA[
 gap> IsTight(ToroidalMap44([2,0]));
 true
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="EulerCharacteristic" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="EulerCharacteristic" Label="for IsPremaniplex"/>
  <Returns>The Euler characteristic of the maniplex, given by  <Math>f_0 - f_1 + f_2 - \cdots + (-1)^{n-1} f_{n-1}</Math>.
 </Returns>
  <Description>
@@ -460,15 +434,14 @@ true
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:323-326-->
 <Example><![CDATA[
 gap> EulerCharacteristic(Bk2lStar(3,10));
 -10
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="Genus" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="Genus" Label="for IsPremaniplex"/>
  <Returns>The genus of the given 3-maniplex.
 </Returns>
  <Description>
@@ -476,18 +449,18 @@ gap> EulerCharacteristic(Bk2lStar(3,10));
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/faces.gd:331-334-->
 <Example><![CDATA[
 gap> Genus(Bk2lStar(3,10));
 6
 ]]></Example>
 
-
 <ManSection>
-  <Prop Arg="M" Name="IsSpherical" Label="for IsManiplex"/>
+  <Prop Arg="M" Name="IsSpherical" Label="for IsPremaniplex"/>
  <Returns>Whether the 3-maniplex <A>M</A> is spherical, which is to say, whether the Euler characteristic is  equal to 2. 
 </Returns>
  <Description>
+<!--AutoDocSource lib/faces.gd:340-349-->
 <Example><![CDATA[
 gap> IsSpherical(Simplex(3));
 true
@@ -499,16 +472,15 @@ gap> IsSpherical(CubicTiling(2));
 false
 ]]></Example>
 
-
  </Description>
 </ManSection>
 
-
 <ManSection>
-  <Prop Arg="M" Name="IsLocallySpherical" Label="for IsManiplex"/>
+  <Prop Arg="M" Name="IsLocallySpherical" Label="for IsPremaniplex"/>
  <Returns>Whether the 4-maniplex <A>M</A> is locally spherical, which is to say, whether its facets and vertex-figures  are both spherical.
 </Returns>
  <Description>
+<!--AutoDocSource lib/faces.gd:357-366-->
 <Example><![CDATA[
 gap> IsLocallySpherical(Simplex(4));
 true
@@ -520,16 +492,15 @@ gap> IsLocallySpherical(Pyramid(Cube(3)));
 true
 ]]></Example>
 
-
  </Description>
 </ManSection>
 
-
 <ManSection>
-  <Prop Arg="M" Name="IsToroidal" Label="for IsManiplex"/>
+  <Prop Arg="M" Name="IsToroidal" Label="for IsPremaniplex"/>
  <Returns>Whether the 3-maniplex <A>M</A> is toroidal, which is to say, whether the Euler characteristic is  equal to 0. 
 </Returns>
  <Description>
+<!--AutoDocSource lib/faces.gd:374-381-->
 <Example><![CDATA[
 gap> IsToroidal(Simplex(3));
 false
@@ -539,16 +510,15 @@ gap> IsToroidal(Pyramid(5));
 false
 ]]></Example>
 
-
  </Description>
 </ManSection>
 
-
 <ManSection>
-  <Prop Arg="M" Name="IsLocallyToroidal" Label="for IsManiplex"/>
+  <Prop Arg="M" Name="IsLocallyToroidal" Label="for IsPremaniplex"/>
  <Returns>Whether the 4-maniplex <A>M</A> is locally toroidal, which is to say, whether it has at least one toroidal facet  or vertex-figure, and all of its facets and vertex-figures are either spherical or toroidal.
 </Returns>
  <Description>
+<!--AutoDocSource lib/faces.gd:389-396-->
 <Example><![CDATA[
 gap> IsLocallyToroidal(Simplex(4));
 false
@@ -558,19 +528,16 @@ gap> IsLocallyToroidal(AbstractRegularPolytope([4,4,4],"(r0 r1 r2 r1)^2, (r1 r2 
 true
 ]]></Example>
 
-
  </Description>
 </ManSection>
 
-
 </Section>
-
 
 <Section Label="Chapter_Combinatorics_and_Structure_Section_Orientability">
 <Heading>Orientability</Heading>
 
 <ManSection>
-  <Prop Arg="M" Name="IsOrientable" Label="for IsManiplex"/>
+  <Prop Arg="M" Name="IsOrientable" Label="for IsPremaniplex"/>
  <Returns><K>true</K> or <K>false</K>
 </Returns>
  <Description>
@@ -578,14 +545,13 @@ A maniplex is orientable if its flag graph is bipartite.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/orientable.gd:9-14-->
 <Example><![CDATA[
 gap> IsOrientable(HemiCube(3));
 false
 gap> IsOrientable(Cube(3));
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M, I" Name="IsIOrientable" Label="for IsManiplex, IsList"/>
@@ -596,12 +562,11 @@ For a subset I of {0, ..., n-1}, a maniplex is I-orientable
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/orientable.gd:21-24-->
 <Example><![CDATA[
 gap> IsIOrientable(HemiCube(3),[1,2]);
 true
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="M" Name="IsVertexBipartite" Label="for IsManiplex"/>
@@ -614,12 +579,11 @@ A maniplex is vertex-bipartite if its 1-skeleton is
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/orientable.gd:31-34-->
 <Example><![CDATA[
 gap> IsVertexBipartite(HemiCube(4));
 true
 ]]></Example>
-
 
 <ManSection>
   <Prop Arg="M" Name="IsFacetBipartite" Label="for IsManiplex"/>
@@ -632,12 +596,11 @@ A maniplex is facet-bipartite if the 1-skeleton of its
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/orientable.gd:41-44-->
 <Example><![CDATA[
 gap> IsFacetBipartite(HemiCube(4));
 false
 ]]></Example>
-
 
 <ManSection>
   <Attr Arg="M" Name="OrientableCover" Label="for IsManiplex"/>
@@ -646,12 +609,11 @@ Returns the minimal <Emph>orientable cover</Emph> of the maniplex <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/orientable.gd:49-52-->
 <Example><![CDATA[
 gap> OrientableCover(HemiCube(3))=Cube(3);
 true
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M, I" Name="IOrientableCover" Label="for IsManiplex, IsList"/>
@@ -660,21 +622,19 @@ Returns the minimal <Emph>I-orientable cover</Emph> of the maniplex <A>M</A>.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/orientable.gd:57-60-->
 <Example><![CDATA[
 gap> SchlafliSymbol(IOrientableCover(Cube(3), [2]));
 [ 4, 6 ]
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Combinatorics_and_Structure_Section_Zigzags_and_holes">
 <Heading>Zigzags and holes</Heading>
 
 <ManSection>
-  <Oper Arg="M, j" Name="ZigzagLength" Label="for IsManiplex, IsInt"/>
+  <Oper Arg="M, j" Name="ZigzagLength" Label="for IsPremaniplex, IsInt"/>
  <Returns>The length(s) of <A>j</A>-zigzags of the 3-maniplex <A>M</A>.
 </Returns>
  <Description>
@@ -684,7 +644,7 @@ This corresponds to the lengths of orbits under r0 (r1 r2)^j.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/zigzag.gd:12-19-->
 <Example><![CDATA[
 gap> ZigzagLength(Pyramid(8),1);
 32
@@ -694,9 +654,8 @@ gap> ZigzagLength(Pyramid(8),3);
 [ 2, 16 ]
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="ZigzagVector" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="ZigzagVector" Label="for IsPremaniplex"/>
  <Returns>The list [ZigzagLength(M,1), ..., ZigzagLength(M,k)], where  k = Floor(q/2), with q the maximum vertex degree.
 </Returns>
  <Description>
@@ -704,15 +663,14 @@ gap> ZigzagLength(Pyramid(8),3);
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/zigzag.gd:25-28-->
 <Example><![CDATA[
 gap> ZigzagVector(Pyramid(8));
 [ 32, 4, [ 2, 16 ], 16 ]
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="PetrieLength" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="PetrieLength" Label="for IsPremaniplex"/>
  <Returns>The length(s) of the Petrie polygons of the maniplex <A>M</A>.  When M has rank 3, this is the same as the length of the 1-zigzags.
   Returns a single integer if all Petrie polygons have the same length;
   otherwise returns a list of the lengths.
@@ -722,7 +680,7 @@ gap> ZigzagVector(Pyramid(8));
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/zigzag.gd:36-43-->
 <Example><![CDATA[
 gap> PetrieLength(Cube(3));
 6
@@ -731,7 +689,6 @@ gap> PetrieLength(Cube(4));
 gap> M := SmallChiralPolytopes([240..240])[1];; PetrieLength(M);
 [ 4, 6 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="i, j" Name="PetrieRelation" Label="for IsInt, IsInt"/>
@@ -743,7 +700,7 @@ Returns the string "(r0 ... r(i-1))^j", which represents the j-th power of the P
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/zigzag.gd:50-57-->
 <Example><![CDATA[
 gap> p := PetrieRelation(3,3);
 "(r0 r1 r2)^3"
@@ -753,9 +710,8 @@ gap> Size(q);
 24
 ]]></Example>
 
-
 <ManSection>
-  <Oper Arg="M, j" Name="HoleLength" Label="for IsManiplex, IsInt"/>
+  <Oper Arg="M, j" Name="HoleLength" Label="for IsPremaniplex, IsInt"/>
  <Returns>The lengths of <A>j</A>-holes of the 3-maniplex <A>M</A>.
 </Returns>
  <Description>
@@ -766,7 +722,7 @@ This corresponds to the lengths of orbits under r0 (r1 r2)^(j-1) r1.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/zigzag.gd:66-71-->
 <Example><![CDATA[
 gap> HoleLength(ToroidalMap44([3,0]),2);
 3
@@ -774,9 +730,8 @@ gap> HoleLength(ToroidalMap44([2,0],[0,3]),2);
 [ 2, 3 ]
 ]]></Example>
 
-
 <ManSection>
-  <Attr Arg="M" Name="HoleVector" Label="for IsManiplex"/>
+  <Attr Arg="M" Name="HoleVector" Label="for IsPremaniplex"/>
  <Returns>The list [HoleLength(M,2), ..., HoleLength(M,k)], where  k = Floor((q+1)/2), with q the maximum vertex degree.
 </Returns>
  <Description>
@@ -784,15 +739,13 @@ gap> HoleLength(ToroidalMap44([2,0],[0,3]),2);
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/zigzag.gd:77-80-->
 <Example><![CDATA[
 gap> HoleVector(Pyramid(6));
 [ 6, [ 2, 4 ] ]
 ]]></Example>
 
-
 </Section>
-
 
 </Chapter>
 

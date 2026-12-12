@@ -16,7 +16,7 @@ Returns the Heawood graph, as described at https://www.distanceregular.org/graph
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphfamilies.gd:9-15-->
 <Example><![CDATA[
 gap> h := HeawoodGraph();;
 gap> Length(Vertices(h));
@@ -24,7 +24,6 @@ gap> Length(Vertices(h));
 gap> Length(UndirectedEdges(h));
 21
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="" Name="PetersenGraph" />
@@ -35,7 +34,7 @@ Returns the Petersen graph, as described at https://www.gap-system.org/Manuals/p
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphfamilies.gd:20-26-->
 <Example><![CDATA[
 gap> p := PetersenGraph();;
 gap> Length(Vertices(p));
@@ -43,7 +42,6 @@ gap> Length(Vertices(p));
 gap> Length(UndirectedEdges(p));
 15
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="n, L" Name="CirculantGraph" Label="for IsInt,IsList"/>
@@ -55,7 +53,7 @@ Given an integer <A>n</A> and a list <A>L</A>, this returns the circulant graph 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphfamilies.gd:33-41-->
 <Example><![CDATA[
 gap> c := CirculantGraph(6, [1,2]);;
 gap> Length(Vertices(c));
@@ -66,7 +64,6 @@ gap> IsConnectedGraph(c);
 true
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="n, m" Name="CompleteBipartiteGraph" Label="for IsInt,IsInt"/>
  <Returns><Code>IsGraph</Code>
@@ -76,7 +73,7 @@ Given two integers <A>n</A> and <A>m</A>, this returns the complete bipartite gr
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphfamilies.gd:47-55-->
 <Example><![CDATA[
 gap> k := CompleteBipartiteGraph(3,4);;
 gap> Length(Vertices(k));
@@ -87,9 +84,7 @@ gap> IsBipartite(k);
 true
 ]]></Example>
 
-
 </Section>
-
 
 <Section Label="Chapter_Graphs_for_Maniplexes_Section_Graph_constructors_for_maniplexes">
 <Heading>Graph constructors for maniplexes</Heading>
@@ -104,8 +99,8 @@ Given a list of vertices and a list of directed edges, represented as ordered pa
  </Description>
 </ManSection>
 
-
  Here we build a directed cycle on 3 vertices.
+<!--AutoDocSource lib/graphs.gd:12-21-->
 <Example><![CDATA[
 gap> g := DirectedGraphFromListOfEdges([1,2,3],[[1,2],[2,3],[3,1]]);
 rec( adjacencies := [ [ 2 ], [ 3 ], [ 1 ] ], group := Group(()), 
@@ -117,7 +112,6 @@ gap> Length(DirectedEdges(g));
 3
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="list, list" Name="GraphFromListOfEdges" Label="for IsList,IsList"/>
  <Returns><Code>IsGraph</Code>. Note this returns an undirected graph.
@@ -127,8 +121,8 @@ Given a list of vertices and a list of edges, represented as pairs, this outputs
  </Description>
 </ManSection>
 
-
  Here we build a complete graph on 4 vertices.
+<!--AutoDocSource lib/graphs.gd:28-38-->
 <Example><![CDATA[
 gap> g := GraphFromListOfEdges([1,2,3,4],[[1,2],[2,3],[3,1],[1,4],[2,4],[3,4]]);
 rec( adjacencies := [ [ 2, 3, 4 ], [ 1, 3, 4 ], [ 1, 2, 4 ], [ 1, 2, 3 ] ], 
@@ -141,7 +135,6 @@ gap> Length(UndirectedEdges(g));
 6
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="group" Name="UnlabeledFlagGraph" Label="for IsGroup"/>
  <Returns><Code>IsGraph</Code>. Note this returns an undirected graph.
@@ -151,8 +144,8 @@ Given a group, assumed to be the connection group of a maniplex, this outputs th
  </Description>
 </ManSection>
 
-
  Here we build the flag graph for the cube from its connection group.
+<!--AutoDocSource lib/graphs.gd:45-51-->
 <Example><![CDATA[
 gap> g := UnlabeledFlagGraph(ConnectionGroup(Cube(3)));;
 gap> Length(Vertices(g));
@@ -161,9 +154,8 @@ gap> Length(UndirectedEdges(g));
 72
 ]]></Example>
 
-
 <ManSection>
-  <Oper Arg="maniplex" Name="UnlabeledFlagGraph" Label="for IsManiplex"/>
+  <Oper Arg="maniplex" Name="UnlabeledFlagGraph" Label="for IsPremaniplex"/>
  <Returns><Code>IsGraph</Code>. Note this returns an undirected graph.
 </Returns>
  <Description>
@@ -171,8 +163,8 @@ Given a maniplex, this outputs the simple underlying flag graph.
  </Description>
 </ManSection>
 
-
  Here we build the flag graph for the cube.
+<!--AutoDocSource lib/graphs.gd:58-64-->
 <Example><![CDATA[
 gap> g := UnlabeledFlagGraph(Cube(3));;
 gap> Length(Vertices(g));
@@ -180,7 +172,6 @@ gap> Length(Vertices(g));
 gap> Length(UndirectedEdges(g));
 72
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="group" Name="FlagGraphWithLabels" Label="for IsGroup"/>
@@ -194,8 +185,8 @@ Given a group, assumed to be the connection group of a maniplex, this outputs a 
  </Description>
 </ManSection>
 
-
  Here we build the flag graph for the cube from its connection group, keeping track of the labels.
+<!--AutoDocSource lib/graphs.gd:74-82-->
 <Example><![CDATA[
 gap> f := FlagGraphWithLabels(ConnectionGroup(Cube(3)));;
 gap> Length(Vertices(f[1]));
@@ -206,9 +197,8 @@ gap> Set(f[3]);
 [ 0, 1, 2 ]
 ]]></Example>
 
-
 <ManSection>
-  <Oper Arg="maniplex" Name="FlagGraphWithLabels" Label="for IsManiplex"/>
+  <Oper Arg="maniplex" Name="FlagGraphWithLabels" Label="for IsPremaniplex"/>
  <Returns>a triple [<Code>IsGraph</Code>, <Code>IsList</Code>, <Code>IsList</Code>].
 </Returns>
  <Description>
@@ -216,8 +206,8 @@ Given a maniplex, this outputs a triple <Code>[graph, edges, labels]</Code> cont
  </Description>
 </ManSection>
 
-
  Here we build the labeled flag graph data for the cube.
+<!--AutoDocSource lib/graphs.gd:89-95-->
 <Example><![CDATA[
 gap> f := FlagGraphWithLabels(Cube(3));;
 gap> Length(Vertices(f[1]));
@@ -225,7 +215,6 @@ gap> Length(Vertices(f[1]));
 gap> Set(f[3]);
 [ 0, 1, 2 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="group, int, int" Name="LayerGraph" Label="for IsGroup, IsInt, IsInt"/>
@@ -237,8 +226,8 @@ Given a group, assumed to be the connection group of a maniplex, and two ranks <
  </Description>
 </ManSection>
 
-
  Here we build the incidence graph of the 6 faces and 12 edges of a cube from its connection group.
+<!--AutoDocSource lib/graphs.gd:108-114-->
 <Example><![CDATA[
 gap> g := LayerGraph(ConnectionGroup(Cube(3)),2,1);;
 gap> Length(Vertices(g));
@@ -247,9 +236,8 @@ gap> Length(UndirectedEdges(g));
 24
 ]]></Example>
 
-
 <ManSection>
-  <Oper Arg="maniplex, int, int" Name="LayerGraph" Label="for IsManiplex, IsInt, IsInt"/>
+  <Oper Arg="maniplex, int, int" Name="LayerGraph" Label="for IsPremaniplex, IsInt, IsInt"/>
  <Returns><Code>IsGraph</Code>. Note this returns an undirected graph.
 </Returns>
  <Description>
@@ -257,8 +245,8 @@ Given a maniplex and two ranks <Code>i</Code> and <Code>j</Code>, this outputs t
  </Description>
 </ManSection>
 
-
  Here we build the incidence graph of the 6 faces and 12 edges of a cube.
+<!--AutoDocSource lib/graphs.gd:121-136-->
 <Example><![CDATA[
 gap> g := LayerGraph(Cube(3),2,1);
 rec( adjacencies := [ [ 7, 9, 10, 14 ], [ 8, 10, 16, 17 ], [ 7, 12, 13, 18 ], 
@@ -276,9 +264,8 @@ gap> Length(UndirectedEdges(g));
 24
 ]]></Example>
 
-
 <ManSection>
-  <Oper Arg="maniplex" Name="Skeleton" Label="for IsManiplex"/>
+  <Oper Arg="maniplex" Name="Skeleton" Label="for IsPremaniplex"/>
  <Returns><Code>IsGraph</Code>. Note this returns an undirected graph.
 </Returns>
  <Description>
@@ -286,8 +273,8 @@ Given a maniplex, this outputs the 0-1 skeleton. The vertices are the 0-faces, a
  </Description>
 </ManSection>
 
-
  Here we build the skeleton of the dodecahedron.
+<!--AutoDocSource lib/graphs.gd:143-149-->
 <Example><![CDATA[
 gap> g := Skeleton(Dodecahedron());;
 gap> Length(Vertices(g));
@@ -296,9 +283,8 @@ gap> Length(UndirectedEdges(g));
 30
 ]]></Example>
 
-
 <ManSection>
-  <Oper Arg="maniplex" Name="CoSkeleton" Label="for IsManiplex"/>
+  <Oper Arg="maniplex" Name="CoSkeleton" Label="for IsPremaniplex"/>
  <Returns><Code>IsGraph</Code>. Note this returns an undirected graph.
 </Returns>
  <Description>
@@ -306,8 +292,8 @@ Given a maniplex, this outputs the <Code>(n-1)</Code>-<Code>(n-2)</Code> skeleto
  </Description>
 </ManSection>
 
-
  Here we build the co-skeleton of the dodecahedron and check that it is isomorphic to the skeleton of the icosahedron.
+<!--AutoDocSource lib/graphs.gd:156-164-->
 <Example><![CDATA[
 gap> g := CoSkeleton(Dodecahedron());;
 gap> Length(Vertices(g));
@@ -318,9 +304,8 @@ gap> IsIsomorphicGraph(g,Skeleton(Icosahedron()));
 true
 ]]></Example>
 
-
 <ManSection>
-  <Oper Arg="maniplex" Name="SkeletonEdges" Label="for IsManiplex"/>
+  <Oper Arg="maniplex" Name="SkeletonEdges" Label="for IsPremaniplex"/>
  <Returns>a record <Code>rec(order, edges)</Code>.
 </Returns>
  <Description>
@@ -328,8 +313,8 @@ Given a maniplex, this outputs the skeleton as an edge multiset. The record's <C
  </Description>
 </ManSection>
 
-
  For the dodecahedron the skeleton is simple, so the multiset has no repeats and matches <Code>Skeleton</Code>.
+<!--AutoDocSource lib/graphs.gd:171-181-->
 <Example><![CDATA[
 gap> s := SkeletonEdges(Dodecahedron());;
 gap> s.order;
@@ -342,8 +327,8 @@ gap> IsIsomorphicGraph(GraphFromListOfEdges([1..s.order], s.edges), Skeleton(Dod
 true
 ]]></Example>
 
-
  The hosohedron <Code>{2,3}</Code> has a skeleton with three parallel edges, which <Code>Skeleton</Code> collapses to one.
+<!--AutoDocSource lib/graphs.gd:183-193-->
 <Example><![CDATA[
 gap> s := SkeletonEdges(ReflexibleManiplex([2,3]));;
 gap> s.order;
@@ -356,7 +341,6 @@ gap> Length(UndirectedEdges(Skeleton(ReflexibleManiplex([2,3]))));
 1
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="group" Name="SkeletonEdges" Label="for IsGroup"/>
  <Returns>a record <Code>rec(order, edges)</Code>.
@@ -366,9 +350,8 @@ Given a group, assumed to be the connection group of a maniplex, this outputs th
  </Description>
 </ManSection>
 
-
 <ManSection>
-  <Oper Arg="maniplex" Name="CoSkeletonEdges" Label="for IsManiplex"/>
+  <Oper Arg="maniplex" Name="CoSkeletonEdges" Label="for IsPremaniplex"/>
  <Returns>a record <Code>rec(order, edges)</Code>.
 </Returns>
  <Description>
@@ -376,8 +359,8 @@ Given a maniplex, this outputs the co-skeleton as an edge multiset, i.e. the ske
  </Description>
 </ManSection>
 
-
  For the dodecahedron the co-skeleton is simple, so the multiset has no repeats and matches <Code>CoSkeleton</Code>.
+<!--AutoDocSource lib/graphs.gd:205-213-->
 <Example><![CDATA[
 gap> s := CoSkeletonEdges(Dodecahedron());;
 gap> s.order;
@@ -388,8 +371,8 @@ gap> Length(Set(List(s.edges, Set)));
 30
 ]]></Example>
 
-
  The co-skeleton of the dihedron <Code>{3,2}</Code> has three parallel edges, which <Code>CoSkeleton</Code> collapses to one.
+<!--AutoDocSource lib/graphs.gd:215-221-->
 <Example><![CDATA[
 gap> s := CoSkeletonEdges(ReflexibleManiplex([3,2]));;
 gap> s.order;
@@ -397,7 +380,6 @@ gap> s.order;
 gap> Collected(List(s.edges, Set));
 [ [ [ 1, 2 ], 3 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="group" Name="CoSkeletonEdges" Label="for IsGroup"/>
@@ -407,7 +389,6 @@ gap> Collected(List(s.edges, Set));
 Given a group, assumed to be the connection group of a maniplex, this outputs the co-skeleton edge multiset, as for the maniplex method above.
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Oper Arg="maniplex" Name="Hasse" Label="for IsManiplex"/>
@@ -419,8 +400,8 @@ Given a maniplex, this outputs its Hasse diagram as a directed graph.
  </Description>
 </ManSection>
 
-
  Here we build the Hasse diagram of a 3-simplex.
+<!--AutoDocSource lib/graphs.gd:234-240-->
 <Example><![CDATA[
 gap> g := Hasse(Simplex(3));;
 gap> Length(Vertices(g));
@@ -428,7 +409,6 @@ gap> Length(Vertices(g));
 gap> Length(DirectedEdges(g));
 32
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="object, list, list, list" Name="QuotientByLabel" Label="for IsObject,IsList, IsList, IsList"/>
@@ -439,8 +419,8 @@ Given a graph, its edges, its edge labels, and a sublist of labels, this creates
  </Description>
 </ManSection>
 
-
  Here we start with the flag graph of the 3-cube, whose edge labels are <Code>0,1,2</Code>, and identify vertices connected by labels other than <Code>0</Code>.
+<!--AutoDocSource lib/graphs.gd:247-256-->
 <Example><![CDATA[
 gap> f := FlagGraphWithLabels(Cube(3));;
 gap> Q := QuotientByLabel(f[1],f[2],f[3],[0]);;
@@ -452,7 +432,6 @@ gap> IsBipartite(Q);
 true
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="list, list, list" Name="EdgeLabeledGraphFromEdges" Label="for IsList, IsList,IsList"/>
  <Returns><Code>IsEdgeLabeledGraph</Code>.
@@ -462,8 +441,8 @@ Given a list of vertices, a list of edges, and a list of edge labels, this repre
  </Description>
 </ManSection>
 
-
  Here we build an edge-labeled cycle graph with 6 vertices and edge labels alternating <Code>0,1</Code>.
+<!--AutoDocSource lib/graphs.gd:267-276-->
 <Example><![CDATA[
 gap> V := [1..6];;
 gap> Ed := [[1,2],[2,3],[3,4],[4,5],[5,6],[6,1]];;
@@ -475,7 +454,6 @@ gap> Labels(gamma);
 [ 0, 1, 0, 1, 0, 1 ]
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="list" Name="EdgeLabeledGraphFromLabeledEdges" Label="for IsList"/>
  <Returns><Code>IsEdgeLabeledGraph</Code>.
@@ -485,7 +463,7 @@ Given a list of labeled edges, this represents the edge-labeled multigraph with 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:282-289-->
 <Example><![CDATA[
 gap> L := [[[1],0],[[2],0],[[1,2],1]];;
 gap> gamma := EdgeLabeledGraphFromLabeledEdges(L);;
@@ -494,7 +472,6 @@ gap> Verts(gamma);
 gap> Labels(gamma);
 [ 0, 0, 1 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="group" Name="FlagGraph" Label="for IsGroup"/>
@@ -505,8 +482,8 @@ Given a group, assumed to be a connection group, this outputs the labeled flag g
  </Description>
 </ManSection>
 
-
  Here we build the flag graph of the 3-simplex from its connection group.
+<!--AutoDocSource lib/graphs.gd:296-304-->
 <Example><![CDATA[
 gap> gamma := FlagGraph(ConnectionGroup(Simplex(3)));;
 gap> Length(Verts(gamma));
@@ -517,7 +494,6 @@ gap> Set(Labels(gamma));
 [ 0, 1, 2 ]
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="premaniplex" Name="FlagGraph" Label="for IsPremaniplex"/>
  <Returns><Code>IsEdgeLabeledGraph</Code>.
@@ -527,7 +503,7 @@ Given a premaniplex, this outputs its labeled flag graph.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:310-316-->
 <Example><![CDATA[
 gap> gamma := FlagGraph(Simplex(3));;
 gap> Length(Verts(gamma));
@@ -535,7 +511,6 @@ gap> Length(Verts(gamma));
 gap> Set(Labels(gamma));
 [ 0, 1, 2 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="edge-labeled-graph" Name="UnlabeledSimpleGraph" Label="for IsEdgeLabeledGraph"/>
@@ -546,8 +521,8 @@ Given an edge-labeled multigraph, this returns the underlying simple graph, with
  </Description>
 </ManSection>
 
-
  Here we build the underlying simple graph for the flag graph of the cube.
+<!--AutoDocSource lib/graphs.gd:323-329-->
 <Example><![CDATA[
 gap> g := UnlabeledSimpleGraph(FlagGraph(Cube(3)));;
 gap> Length(Vertices(g));
@@ -555,7 +530,6 @@ gap> Length(Vertices(g));
 gap> Length(UndirectedEdges(g));
 72
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="edge-labeled-graph" Name="EdgeLabelPreservingAutomorphismGroup" Label="for IsEdgeLabeledGraph"/>
@@ -566,14 +540,13 @@ Given an edge-labeled multigraph, this returns its automorphism group preserving
  </Description>
 </ManSection>
 
-
  Here we compute the label-preserving automorphism group of the flag graph of the 3-simplex.
+<!--AutoDocSource lib/graphs.gd:336-340-->
 <Example><![CDATA[
 gap> g := EdgeLabelPreservingAutomorphismGroup(FlagGraph(Simplex(3)));;
 gap> Size(g);
 31104
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="edge-labeled-graph" Name="Simple" Label="for IsEdgeLabeledGraph"/>
@@ -584,7 +557,7 @@ Given an edge-labeled multigraph, this returns another edge-labeled graph where 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:346-353-->
 <Example><![CDATA[
 gap> gamma := EdgeLabeledGraphFromLabeledEdges([[[1],0],[[1,1],1],[[1,2],2],[[1,2],3],[[2,3],0]]);;
 gap> s := Simple(gamma);;
@@ -593,7 +566,6 @@ gap> Edges(s);
 gap> Labels(s);
 [ 0, 1, 2, 0 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="edge-labeled-graph, list" Name="ConnectedComponents" Label="for IsEdgeLabeledGraph, IsList"/>
@@ -604,8 +576,8 @@ Given an edge-labeled multigraph and a list of labels, this returns the connecte
  </Description>
 </ManSection>
 
-
  Here we remove edges of label <Code>1</Code> from the flag graph of the cube.
+<!--AutoDocSource lib/graphs.gd:360-366-->
 <Example><![CDATA[
 gap> comps := ConnectedComponents(FlagGraph(Cube(3)),[1]);;
 gap> Length(comps);
@@ -613,7 +585,6 @@ gap> Length(comps);
 gap> Set(List(comps,Length));
 [ 4 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="edge-labeled-graph" Name="ConnectedComponents" Label="for IsEdgeLabeledGraph"/>
@@ -624,12 +595,11 @@ Given an edge-labeled multigraph, this returns the connected components of the g
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:372-375-->
 <Example><![CDATA[
 gap> Length(ConnectedComponents(FlagGraph(Cube(3))));
 1
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="group" Name="PRGraph" Label="for IsGroup"/>
@@ -640,8 +610,8 @@ Given a permutation group, this returns the permutation representation graph for
  </Description>
 </ManSection>
 
-
  Here we build the CPR graph of the automorphism group of a cube, acting on its 8 vertices.
+<!--AutoDocSource lib/graphs.gd:382-391-->
 <Example><![CDATA[
 gap> G := AutomorphismGroup(Cube(3));;
 gap> H := Group(G.2,G.3);;
@@ -653,7 +623,6 @@ gap> Set(Labels(gamma));
 [ 0, 1, 2 ]
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="group, subgroup" Name="CPRGraphFromGroups" Label="for IsGroup,IsGroup"/>
  <Returns><Code>IsEdgeLabeledGraph</Code>.
@@ -663,7 +632,7 @@ Given a group and a subgroup, this returns the graph of the action of the first 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:397-405-->
 <Example><![CDATA[
 gap> G := AutomorphismGroup(Cube(3));;
 gap> H := Group(G.2,G.3);;
@@ -674,7 +643,6 @@ gap> Set(Labels(gamma));
 [ 0, 1, 2 ]
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="EdgeLabeledGraph, vertex" Name="AdjacentVertices" Label="for IsEdgeLabeledGraph, IsObject"/>
  <Returns><Code>IsList</Code>.
@@ -684,13 +652,12 @@ Takes in an edge-labeled graph and a vertex, and outputs a list of the adjacent 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:411-415-->
 <Example><![CDATA[
 gap> gamma := EdgeLabeledGraphFromEdges([1,2,3],[[1,2],[2,3],[3],[1]],[0,1,2,1]);;
 gap> AdjacentVertices(gamma,2);
 [ 1, 3 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="EdgeLabeledGraph, vertex" Name="LabeledAdjacentVertices" Label="for IsEdgeLabeledGraph, IsObject"/>
@@ -701,13 +668,12 @@ Takes in an edge-labeled graph and a vertex, and outputs two lists: the list of 
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:421-425-->
 <Example><![CDATA[
 gap> gamma := EdgeLabeledGraphFromEdges([1,2,3],[[1,2],[2,3],[3],[1]],[0,1,2,1]);;
 gap> LabeledAdjacentVertices(gamma,2);
 [ [ 1, 3 ], [ 0, 1 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Attr Arg="EdgeLabeledGraph" Name="SemiEdges" Label="for IsEdgeLabeledGraph"/>
@@ -718,13 +684,12 @@ Takes in an edge-labeled graph and outputs a list of semi-edges.
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:431-435-->
 <Example><![CDATA[
 gap> gamma := EdgeLabeledGraphFromEdges([1,2,3],[[1,2],[2,3],[3],[1]],[0,1,2,1]);;
 gap> SemiEdges(gamma);
 [ [ 3 ], [ 1 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Attr Arg="EdgeLabeledGraph" Name="LabeledSemiEdges" Label="for IsEdgeLabeledGraph"/>
@@ -735,13 +700,12 @@ Takes in an edge-labeled graph and outputs two lists: the semi-edges and their l
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:441-445-->
 <Example><![CDATA[
 gap> gamma := EdgeLabeledGraphFromEdges([1,2,3],[[1,2],[2,3],[3],[1]],[0,1,2,1]);;
 gap> LabeledSemiEdges(gamma);
 [ [ [ 3 ], [ 1 ] ], [ 2, 1 ] ]
 ]]></Example>
-
 
 <ManSection>
   <Attr Arg="EdgeLabeledGraph" Name="LabeledDarts" Label="for IsEdgeLabeledGraph"/>
@@ -752,13 +716,12 @@ Takes in an edge-labeled graph and outputs the labeled darts. Ordinary edges con
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:451-455-->
 <Example><![CDATA[
 gap> gamma := EdgeLabeledGraphFromEdges([1,2,3],[[1,2],[2,3],[3],[1]],[0,1,2,1]);;
 gap> Length(LabeledDarts(gamma));
 6
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="list, list, list" Name="DerivedGraph" Label="for IsList,IsList,IsList"/>
@@ -770,8 +733,8 @@ Given a premaniplex, entered as its vertices and labeled darts, and a list of vo
  </Description>
 </ManSection>
 
-
  Here we build the flag graph of a 3-orbit polyhedron.
+<!--AutoDocSource lib/graphs.gd:463-475-->
 <Example><![CDATA[
 gap> V := [1,2,3];;
 gap> Ed := [[1],[1],[1,2],[2],[2,3],[3],[3]];;
@@ -786,7 +749,6 @@ gap> Set(Labels(D));
 [ 0, 1, 2 ]
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="G, software_name" Name="ViewGraph" Label="for IsObject, IsString"/>
  <Returns>nothing.
@@ -795,7 +757,6 @@ gap> Set(Labels(D));
 Given a Graph or EdgeLabeledGraph <A>G</A>, prints code to view the graph in other software. Currently Mathematica and Sage are supported. If the software is not specified it will print Mathematica code.
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Attr Arg="F" Name="ConnectionGroup" Label="for IsEdgeLabeledGraph"/>
@@ -806,7 +767,7 @@ Constructs the connection group from an edge-labeled graph. Loops, semi-edges, a
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:486-493-->
 <Example><![CDATA[
 gap> gamma := FlagGraph(Simplex(3));;
 gap> G := ConnectionGroup(gamma);;
@@ -815,24 +776,6 @@ gap> Size(G);
 gap> Length(GeneratorsOfGroup(G));
 3
 ]]></Example>
-
-
-<ManSection>
-  <Oper Arg="M" Name="FlagGraph" Label="for IsPremaniplex"/>
- <Returns>edgelabeledgraph
-</Returns>
- <Description>
-Returns the flag graph of a premaniplex <A>M</A>.
- </Description>
-</ManSection>
-
-
-<Example><![CDATA[
-gap> STG3(4,1);;
- gap> FlagGraph(last);
-Edge labeled graph with 3 vertices, and edge labels [ 0, 1, 2, 3 ]
-]]></Example>
-
 
 <ManSection>
   <Attr Arg="M" Name="LabeledDarts" Label="for IsPremaniplex"/>
@@ -843,7 +786,7 @@ Given a Premaniplex <A>M</A>, returns the list of labeled darts from its flag gr
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:509-515-->
 <Example><![CDATA[
 gap> P := STG2(5,[2,4]);;
 gap> Length(LabeledDarts(P));
@@ -851,7 +794,6 @@ gap> Length(LabeledDarts(P));
 gap> Set(List(LabeledDarts(P),x -> x[2]));
 [ 0, 1, 2, 3, 4 ]
 ]]></Example>
-
 
 <ManSection>
   <Oper Arg="M, label, startvert" Name="LabeledDart" Label="for IsPremaniplex, IsInt,IsInt"/>
@@ -862,7 +804,7 @@ Given a premaniplex <A>M</A>, a label, and a start vertex, returns the labeled d
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/graphs.gd:521-527-->
 <Example><![CDATA[
 gap> P := STG2(5,[2,4]);;
 gap> LabeledDart(P,1,1);
@@ -871,9 +813,7 @@ gap> LabeledDart(P,1,0);
 fail
 ]]></Example>
 
-
 </Section>
-
 
 </Chapter>
 

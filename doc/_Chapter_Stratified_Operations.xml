@@ -18,7 +18,6 @@ Elements are ordered pairs of the form [perm, list], where the elements of list 
  </Description>
 </ManSection>
 
-
 <ManSection>
   <Oper Arg="element, integer" Name="ChunkPower" Label="for IsList,IsInt"/>
  <Returns>element
@@ -27,7 +26,6 @@ Elements are ordered pairs of the form [perm, list], where the elements of list 
 Given an element compatible with the ChunkMultiply operation, this function will compute the product of element with itself integer times.
  </Description>
 </ManSection>
-
 
 <ManSection>
   <Oper Arg="list, group" Name="ChunkGeneratedGroupElements" Label="for IsList, IsGroup"/>
@@ -38,7 +36,7 @@ Given a list of generators compatible with the ChunkMultiply operation, this fun
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/stratified.gd:21-39-->
 <Example><![CDATA[
 gap> g:=AutomorphismGroup(Simplex(2));
 <fp group of size 6 on the generators [ r0, r1 ]>
@@ -59,7 +57,6 @@ gap> ChunkGeneratedGroupElements([s0,s1],g);
   [ (1,2,3), [ r0*r1, r1*r0, r1*r0 ] ], [ (1,3), [ r0*r1*r0, r0*r1*r0, r0*r1*r0 ] ] ]
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="list, group" Name="ChunkGeneratedGroup" Label="for IsList, IsPermGroup"/>
  <Returns>permGroup
@@ -69,7 +66,7 @@ Given a list of generators compatible with the ChunkMultiply operation, this fun
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/stratified.gd:46-70-->
 <Example><![CDATA[
 gap> p:=Simplex(2); a:=AutomorphismGroup(p);
 Pgon(3)
@@ -95,7 +92,6 @@ gap> Size(last);
 1296
 ]]></Example>
 
-
 <ManSection>
   <Oper Arg="list, group" Name="FullyStratifiedGroup" Label="for IsList, IsGroup"/>
  <Returns>IsPermGroup
@@ -106,7 +102,7 @@ Implements fully stratified operations on maniplexes from <Cite Key="CunPelWil22
  </Description>
 </ManSection>
 
-
+<!--AutoDocSource lib/stratified.gd:78-97-->
 <Example><![CDATA[
 gap> p:=Simplex(2);; a:=AutomorphismGroup(p);
 <fp group of size 6 on the generators [ r0, r1 ]>
@@ -128,9 +124,7 @@ gap> Maniplex(FullyStratifiedGroup(gens,a))=Prism(Simplex(2));
 true
 ]]></Example>
 
-
 </Section>
-
 
 </Chapter>
 
